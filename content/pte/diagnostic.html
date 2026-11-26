@@ -2059,5 +2059,52 @@ async function showAttempt(rec){
 /* ---------- boot ---------- */
 screenIntro();
 </script>
+<script>
+/* Pioneer: remember what the student has filled in, so the back button, a
+ * reload, or a phone dropping the tab does not empty the page. Boxes are
+ * keyed by their position on the page and namespaced per lesson. Values are
+ * only written into the boxes; no events are fired, so the lesson's own
+ * marking behaves exactly as it always did. Everything is wrapped in
+ * try/catch: with site data blocked the page works as before, just without
+ * remembering. Cleared by the lesson's own reset, or by clearing site data. */
+(function () {
+  try {
+    var KEY = "pec_form_" + location.pathname;
+    function els() {
+      return [].slice.call(document.querySelectorAll("input,textarea,select"));
+    }
+    function save() {
+      try {
+        var o = {};
+        els().forEach(function (e, i) {
+          if (e.type === "radio" || e.type === "checkbox") { if (e.checked) o["i" + i] = 1; }
+          else if (e.value) o["i" + i] = e.value;
+        });
+        if (Object.keys(o).length) localStorage.setItem(KEY, JSON.stringify(o));
+        else localStorage.removeItem(KEY);
+      } catch (e) {}
+    }
+    function load() {
+      try {
+        var o = JSON.parse(localStorage.getItem(KEY) || "null");
+        if (!o) return;
+        els().forEach(function (e, i) {
+          var v = o["i" + i];
+          if (v === undefined) return;
+          if (e.type === "radio" || e.type === "checkbox") e.checked = !!v;
+          else e.value = v;
+        });
+      } catch (e) {}
+    }
+    var t = null;
+    function later() { clearTimeout(t); t = setTimeout(save, 400); }
+    document.addEventListener("input", later, true);
+    document.addEventListener("change", later, true);
+    window.addEventListener("pagehide", save);
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", load);
+    else load();
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>

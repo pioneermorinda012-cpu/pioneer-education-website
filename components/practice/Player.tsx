@@ -136,6 +136,30 @@ export default function Player(
   const audioRef = useRef<HTMLAudioElement>(null);
   const isReading = test.mode === "reading";
 
+  /* An attempt in progress, kept in this browser. Without it the back button,
+   * a reload, or a phone dropping the tab throws away every answer. It is
+   * cleared when the paper is handed in, and when the student chooses to
+   * start again — never on its own. */
+  const saveKey = `pec_test_${test.id}`;
+  type Stash = {
+    answers: Answers; left: number; current: number;
+    hls: Record<number, HL[]>; notes: Note[]; at: number;
+  };
+  const [resume, setResume] = useState<Stash | null>(null);
+  const clearSaved = useCallback(() => {
+    try { window.localStorage.removeItem(saveKey); } catch { /* storage off */ }
+  }, [saveKey]);
+  /* Read after mount, never while rendering: the server has no localStorage,
+   * and a first render that differed from the server's would break hydration. */
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(saveKey);
+      if (!raw) return;
+      const s = JSON.parse(raw) as Stash;
+      if (s && s.answers && Object.keys(s.answers).length) setResume(s);
+    } catch { /* storage off: the paper still works, it just cannot resume */ }
+  }, [saveKey]);
+
   const set = useCallback((n: number | string, v: string | string[]) => {
     setAnswers((a) => ({ ...a, [String(n)]: v }));
   }, []);
@@ -187,7 +211,7 @@ export default function Player(
       }
     }
 
-    if (!marked) { setDone(true); window.scrollTo(0, 0); return; }
+    if (!marked) { clearSaved(); setDone(true); window.scrollTo(0, 0); return; }
     setSending(true);
     setError(null);
     try {
@@ -198,6 +222,7 @@ export default function Player(
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Marking failed.");
+      clearSaved();
       setResult(data as Marked);
       audioRef.current?.pause();
       window.scrollTo(0, 0);
@@ -206,7 +231,7 @@ export default function Player(
     } finally {
       setSending(false);
     }
-  }, [answers, sending, result, test.id, test.sections, marked, warned, left, test.minutes]);
+  }, [answers, sending, result, test.id, test.sections, marked, warned, left, test.minutes, clearSaved]);
 
   /* ---- timer ---- */
   useEffect(() => {
@@ -219,6 +244,36 @@ export default function Player(
     // Time is up: hand it in exactly as it stands, blanks and all.
     if (started && left === 0 && !result && !done) void submit(true);
   }, [left, started, result, done, submit]);
+
+  /* Save on every change, every ten seconds so the clock stays honest, and
+   * when the page is hidden — which is what the back button does. The writer
+   * is kept in a ref and refreshed after each render, so the interval and the
+   * pagehide handler always see the current answers without being rebuilt. */
+  const stash = useRef<() => void>(() => {});
+  useEffect(() => {
+    stash.current = () => {
+      /* This effect has no dependency list, so it is rebuilt after every
+       * render and always sees the current result/done. That closes the gap
+       * where the ten-second timer could write the paper back a moment after
+       * it was handed in, and offer a resume for a finished test. */
+      if (result || done) return;
+      try {
+        window.localStorage.setItem(
+          saveKey, JSON.stringify({ answers, left, current, hls, notes, at: Date.now() }));
+      } catch { /* storage off */ }
+    };
+  });
+  useEffect(() => {
+    if (!started || result || done) return;
+    stash.current();
+  }, [started, result, done, answers, current, hls, notes]);
+  useEffect(() => {
+    if (!started || result || done) return;
+    const t = setInterval(() => stash.current(), 10000);
+    const bye = () => stash.current();
+    window.addEventListener("pagehide", bye);
+    return () => { clearInterval(t); window.removeEventListener("pagehide", bye); };
+  }, [started, result, done]);
 
   const covers = useMemo(
     () => test.sections.map((s) => coverageIn(s)),
@@ -291,12 +346,48 @@ export default function Player(
             ))}
           </ul>
 
-          <button
-            className="btn btn-coral" type="button"
-            onClick={() => setStarted(true)}
-          >
-            Start test →
-          </button>
+          {/* An unfinished attempt is offered back, never forced and never
+              thrown away: the student decides whether to carry on or wipe it. */}
+          {resume ? (
+            <>
+              <div className="pr-note" style={{ marginTop: 0, marginBottom: 18 }}>
+                <b>You have an unfinished attempt.</b>{" "}
+                {Object.values(resume.answers).filter((v) => (Array.isArray(v) ? v.length : v)).length}{" "}
+                of {test.total} answered, {mmss(resume.left)} left on the clock.
+                Carry on where you left off, or wipe it and sit the paper from the start.
+              </div>
+              <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                <button
+                  className="btn btn-coral" type="button"
+                  onClick={() => {
+                    setAnswers(resume.answers);
+                    setLeft(resume.left);
+                    setCurrent(resume.current ?? 0);
+                    setHls(resume.hls ?? {});
+                    setNotes(resume.notes ?? []);
+                    /* carry on numbering notes above the highest one restored */
+                    noteSeq.current = Math.max(0, ...(resume.notes ?? []).map((x) => x.id)) + 1;
+                    setStarted(true);
+                  }}
+                >
+                  Continue where you left off →
+                </button>
+                <button
+                  className="btn btn-outline" type="button"
+                  onClick={() => { clearSaved(); setResume(null); }}
+                >
+                  Start again
+                </button>
+              </div>
+            </>
+          ) : (
+            <button
+              className="btn btn-coral" type="button"
+              onClick={() => setStarted(true)}
+            >
+              Start test →
+            </button>
+          )}
         </div>
       </div>
     );

@@ -17,6 +17,7 @@
 /.next/
 # any alternate build output (a build run with a different distDir)
 /.next-*/
+/tmp/
 /out/
 
 # production
