@@ -15,7 +15,7 @@ LOCATIONS:
 
 PLANS (every course is sold in these three plans, for 1 month or 3 months):
 1. Self-Study & Material Access – full access to the study material and practice tests, recorded lectures (watchable while enrolled), flexible timings, practice quizzes. No live classes.
-2. Group Class (Most Popular) – live classes 5 days/week, maximum 10 students per batch, online + offline, weekly progress feedback, certificate on completion
+2. Group Class (Most Popular) – live classes 5 days/week, maximum 10 students per batch, live online classes only (not at the centre), weekly progress feedback, certificate on completion
 3. 1-to-1 Intensive Class (Premium) – dedicated personal sessions, curriculum built around the student, flexible timings, interview preparation, priority WhatsApp support
 
 FEES (in rupees; Self-Study / Group Class). Quote only these figures, never guess others:

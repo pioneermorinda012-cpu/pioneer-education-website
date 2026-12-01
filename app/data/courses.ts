@@ -63,7 +63,7 @@ const FEATS = {
   group: [
     "Live classes 5 days a week",
     "Maximum 10 students per batch",
-    "Online and offline both",
+    "Live online classes — join from anywhere",
     "Weekly progress feedback",
     "Study material and practice tests included",
   ],
