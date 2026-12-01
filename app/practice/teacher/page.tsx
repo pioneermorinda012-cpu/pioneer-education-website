@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { feeStatus, needsAttention, feeSummary, whenText } from "@/lib/fees";
 import { byType } from "@/lib/qtypes";
 import SkillCards from "@/components/practice/SkillCards";
 import { summarise } from "@/lib/skill-summary";
@@ -81,7 +82,8 @@ export default function TeacherPage() {
   const [q, setQ] = useState("");
   const [until, setUntilMap] = useState<Record<string, Record<string, string>>>({});
   const [editing, setEditing] = useState<{ id: string; areas: string[]; clear: string[] } | null>(null);
-  const [tab, setTab] = useState<"results" | "sent" | "writing" | "people">("results");
+  const [tab, setTab] = useState<"results" | "sent" | "writing" | "people" | "fees">("results");
+  const [payFor, setPayFor] = useState<{ id: string; areas: string[]; months: 1 | 3 } | null>(null);
   type Sent = { id: string; student_id: string; submitted_at: string; title: string; score: string; name: string; code: string; batch: string | null };
   const [sent, setSent] = useState<Sent[] | null>(null);
   type Wr = {
@@ -261,6 +263,29 @@ export default function TeacherPage() {
   }
 
   const live = students.filter((s) => s.active).length;
+
+  /* ---- fees: who is about to run out, and who already has ----
+     The end dates already exist: a paid module carries one, written by the
+     Razorpay webhook. These two maps are what the page was already given, so
+     nothing extra is fetched — they are only reshaped into the row that
+     lib/fees.ts reads. */
+  const feeRows = Object.fromEntries(students.map((st) => [st.id, {
+    access: (access[st.id] ?? []) as never,
+    until: (until[st.id] ?? {}) as never,
+    payments: [] as string[],
+  }]));
+  const chase = needsAttention(students, feeRows, Date.now());
+  const feeCount = feeSummary(students, feeRows, Date.now());
+  const nOver = chase.filter((c) => c.status.state === "overdue").length;
+  const nDue = chase.length - nOver;
+
+  async function recordPayment() {
+    if (!payFor) return;
+    if (await post({ action: "extendPaid", id: payFor.id, areas: payFor.areas, months: payFor.months })) {
+      setPayFor(null);
+      await load();
+    }
+  }
 
   /* ---- course filter and search, shared by both student lists ---- */
   const areasOf = (g: Group) => GROUPS.find((x) => x.key === g)?.areas as readonly string[] | undefined;
@@ -482,6 +507,33 @@ export default function TeacherPage() {
         <span className="meta">{live} active · {attempts.length} attempt{attempts.length === 1 ? "" : "s"} recorded</span>
       </div>
 
+      {/* Fees, first thing on the screen. Nothing shows when nobody is due,
+          so this never becomes wallpaper the teacher learns to ignore. */}
+      {chase.length > 0 && (
+        <div className="pr-note" style={{
+          borderColor: nOver ? "#dc2626" : "#d9780b",
+          background: nOver ? "#fef2f2" : "#fff8ec",
+        }}>
+          <b>
+            {nOver > 0 && `${nOver} student${nOver === 1 ? "" : "s"} overdue`}
+            {nOver > 0 && nDue > 0 && " · "}
+            {nDue > 0 && `${nDue} finishing within a week`}
+          </b>
+          {" — "}
+          {chase.slice(0, 4).map((c, i) => (
+            <span key={c.student.id}>
+              {i > 0 && ", "}
+              {c.student.full_name} ({whenText(c.status.days)})
+            </span>
+          ))}
+          {chase.length > 4 && ` and ${chase.length - 4} more`}
+          .{" "}
+          <a onClick={() => setTab("fees")} style={{ cursor: "pointer", fontWeight: 700 }}>
+            Open the fees list →
+          </a>
+        </div>
+      )}
+
       {weakCode && (
         <div className="pr-note" style={{ borderColor: "#dc2626", background: "#fef2f2" }}>
           <b>Your teacher code is too short to be safe.</b> It opens every student&apos;s details. In Vercel → Settings →
@@ -499,6 +551,8 @@ export default function TeacherPage() {
            style={{ cursor: "pointer" }}>Writing to check</a>
         <a onClick={() => setTab("people")} aria-current={tab === "people" ? "page" : undefined}
            style={{ cursor: "pointer" }}>Students</a>
+        <a onClick={() => setTab("fees")} aria-current={tab === "fees" ? "page" : undefined}
+           style={{ cursor: "pointer" }}>Fees{chase.length ? ` (${chase.length})` : ""}</a>
       </nav>
 
       {justMade && (
@@ -909,6 +963,157 @@ export default function TeacherPage() {
           </section>
         </>
       )}
+
+      {tab === "fees" && (
+        <>
+          <div className="pr-stats">
+            <div className="pr-stat"><span className="v" style={{ color: "#c92a2a" }}>{feeCount.overdue}</span>
+              <span className="k">Overdue</span></div>
+            <div className="pr-stat"><span className="v" style={{ color: "#b8860b" }}>{feeCount.due}</span>
+              <span className="k">Due in 7 days</span></div>
+            <div className="pr-stat"><span className="v" style={{ color: "#1f8a4c" }}>{feeCount.ok}</span>
+              <span className="k">Paid up</span></div>
+          </div>
+
+          <div className="pr-note">
+            A date comes from a paid plan — one month or three, set when the payment goes through and
+            pushed forward when they renew. {feeCount.open > 0 && (
+              <>{feeCount.open} student{feeCount.open === 1 ? " has a module" : "s have modules"} you
+              opened by hand, with no end date; {feeCount.open === 1 ? "it is" : "they are"} not
+              counted above. </>
+            )}Recording a payment here adds the months on exactly as an online payment does.
+          </div>
+
+          <section className="pr-set">
+            <h2>Needs chasing{chase.length ? ` — ${chase.length}` : ""}</h2>
+            <div className="pr-rows">
+              {chase.length === 0 && (
+                <div className="pr-row"><div>
+                  <div className="nm">Nobody is due this week.</div>
+                  <div className="fx">Everyone on a paid plan has more than seven days left.</div>
+                </div></div>
+              )}
+              {chase.map(({ student: st, status }) => (
+                <div className="pr-row" key={st.id}>
+                  <div>
+                    <div className="nm">{st.full_name} <span style={{ color: "var(--grey)", fontWeight: 400 }}>
+                      · {st.code}{st.batch ? ` · ${st.batch}` : ""}</span></div>
+                    <div className="fx">
+                      <span>{status.state === "overdue" ? "Ran out" : "Runs out"} {whenText(status.days)}</span>
+                      <span>{status.date ? new Date(status.date).toLocaleDateString("en-GB",
+                        { day: "numeric", month: "short", year: "numeric" }) : ""}</span>
+                      {status.expired.length > 0 && <span>ended: {status.expired.join(", ")}</span>}
+                      {status.running.length > 0 && <span>running: {status.running.join(", ")}</span>}
+                    </div>
+                    {st.phone && <div className="fx"><span>{st.phone}</span>
+                      <span><a href={`https://wa.me/${st.phone.replace(/\D/g, "").replace(/^0+/, "")}`}
+                        target="_blank" rel="noopener">WhatsApp</a></span></div>}
+                  </div>
+                  <span className={"pr-band " + (status.state === "overdue" ? "lo" : "mid")}>
+                    <span className="lb">{status.state === "overdue" ? "overdue" : "due"}</span>
+                    {status.days !== null ? Math.abs(status.days) : ""}
+                    <span className="lb">d</span>
+                  </span>
+                  <div className="go">
+                    <button className="btn btn-coral" type="button" disabled={busy}
+                      onClick={() => setPayFor({ id: st.id, areas: access[st.id] ?? [], months: 1 })}>
+                      Record payment
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="pr-set">
+            <h2>Everyone else</h2>
+            <div className="pr-rows">
+              {students.filter((st) => st.active)
+                .map((st) => ({ st, status: feeStatus(feeRows[st.id], Date.now()) }))
+                .filter((x) => x.status.state !== "overdue" && x.status.state !== "due")
+                .sort((a, b) => (a.status.days ?? 1e9) - (b.status.days ?? 1e9))
+                .map(({ st, status }) => (
+                  <div className="pr-row" key={st.id}>
+                    <div>
+                      <div className="nm">{st.full_name} <span style={{ color: "var(--grey)", fontWeight: 400 }}>
+                        · {st.code}</span></div>
+                      <div className="fx">
+                        {status.state === "ok" && <span>paid until {new Date(status.date!)
+                          .toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</span>}
+                        {status.state === "open" && <span>no end date — opened by you</span>}
+                        {status.state === "none" && <span>no modules set</span>}
+                        {status.open.length > 0 && status.state !== "open" &&
+                          <span>also open: {status.open.join(", ")}</span>}
+                      </div>
+                    </div>
+                    <span className={"pr-band " + (status.state === "ok" ? "hi" : "none")}>
+                      {status.state === "ok" ? `${status.days}d` : "—"}
+                    </span>
+                    <div className="go">
+                      <button className="btn ghost" type="button" disabled={busy}
+                        onClick={() => setPayFor({ id: st.id, areas: access[st.id] ?? [], months: 1 })}>
+                        Record payment
+                      </button>
+                    </div>
+                  </div>
+                ))}
+            </div>
+          </section>
+        </>
+      )}
+
+      {payFor && (() => {
+        const who = students.find((x) => x.id === payFor.id);
+        return (
+          <div className="pr-form" style={{ marginTop: 18 }}>
+            <div style={{ gridColumn: "1 / -1" }}>
+              <h2 style={{ margin: "0 0 4px" }}>Record a payment — {who?.full_name}</h2>
+              <p style={{ color: "var(--grey)", fontSize: ".88rem", margin: "0 0 10px" }}>
+                For cash or UPI taken at the centre. This adds the months to whatever time is left,
+                so renewing early never loses days.
+              </p>
+            </div>
+            <div style={{ gridColumn: "1 / -1" }}>
+              <label>Months paid for</label>
+              <div className="pr-chips">
+                {[1, 3].map((m) => (
+                  <button key={m} type="button"
+                    className={payFor.months === m ? "on" : ""}
+                    onClick={() => setPayFor({ ...payFor, months: m as 1 | 3 })}>
+                    {m} month{m === 1 ? "" : "s"}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div style={{ gridColumn: "1 / -1" }}>
+              <label>Which modules</label>
+              <div className="pr-access">
+                {AREAS.map((a) => (
+                  <label key={a.key}>
+                    <input type="checkbox" checked={payFor.areas.includes(a.key)}
+                      onChange={(e) => setPayFor({
+                        ...payFor,
+                        areas: e.target.checked
+                          ? [...payFor.areas, a.key]
+                          : payFor.areas.filter((k) => k !== a.key),
+                      })} />
+                    {a.label}
+                  </label>
+                ))}
+              </div>
+            </div>
+            <div className="pr-form-go">
+              <button className="btn btn-coral" type="button" disabled={busy || !payFor.areas.length}
+                onClick={recordPayment}>
+                {busy ? "Saving…" : `Add ${payFor.months} month${payFor.months === 1 ? "" : "s"}`}
+              </button>
+            </div>
+            <div className="pr-form-go">
+              <button className="btn ghost" type="button" onClick={() => setPayFor(null)}>Cancel</button>
+            </div>
+          </div>
+        );
+      })()}
     </div>
   );
 }

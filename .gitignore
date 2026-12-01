@@ -18,6 +18,7 @@
 # any alternate build output (a build run with a different distDir)
 /.next-*/
 /tmp/
+/.feetest/
 /out/
 
 # production

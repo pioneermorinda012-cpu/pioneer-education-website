@@ -4,7 +4,8 @@ import {
 } from "@/lib/students";
 import { recentAttempts, attemptsForStudent } from "@/lib/attempts";
 import { getCatalogue } from "@/lib/catalogue";
-import { allAccess, cleanAreas, setAccess } from "@/lib/access";
+import { allAccess, cleanAreas, setAccess, addPaidTime, getAccessRow, saveAccessRow }
+  from "@/lib/access";
 import { paymentsMissing } from "@/lib/razorpay";
 import { esc, letter, mailReady, sendMail, siteUrl } from "@/lib/mail";
 import { audience, pushReady, sendEach } from "@/lib/push";
@@ -354,6 +355,33 @@ export async function POST(req: NextRequest) {
     if (action === "active") {
       await setStudentActive(String(body.id ?? ""), Boolean(body.active));
       return NextResponse.json({ ok: true });
+    }
+
+    /* A payment taken in cash or by UPI. Pushes the module's end date on by
+     * the months paid for, using exactly the same function the Razorpay
+     * webhook uses, so an online payment and a counter payment behave
+     * identically — including renewing early, which adds to the time left
+     * instead of throwing it away.
+     *
+     * The payment id is stamped with the minute it was recorded. That makes a
+     * double-click harmless: addPaidTime ignores a payment id it has already
+     * seen, so the second press within the same minute adds nothing. */
+    if (action === "extendPaid") {
+      const id = String(body.id ?? "");
+      const months = Number(body.months);
+      const areas = cleanAreas(body.areas);
+      if (!id) return NextResponse.json({ error: "No student." }, { status: 400 });
+      if (![1, 3].includes(months)) {
+        return NextResponse.json({ error: "Months must be 1 or 3." }, { status: 400 });
+      }
+      if (!areas.length) {
+        return NextResponse.json({ error: "Choose at least one module." }, { status: 400 });
+      }
+      const row = (await getAccessRow(id)) ?? { access: [], until: {}, payments: [] };
+      const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
+      const r = addPaidTime(row, areas, months, `counter:${id}:${stamp}`);
+      if (!r.already) await saveAccessRow(id, r.row);
+      return NextResponse.json({ ok: true, already: r.already, until: r.until });
     }
 
     if (action === "resetPin") {
