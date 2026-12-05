@@ -290,7 +290,68 @@
   ],
   "minutes": 20,
   "minWords": 150,
-  "chartType": "Line graph"
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Sales peaked at almost 350 million dirhams in March",
+     "kw": [
+      "march",
+      "(?<![\\d.])350(?![\\d]|\\.\\d)",
+      "peak|highest|maximum|top",
+      "dirham",
+      "(?<![\\d.])200(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "Sales fell to about 100 million in July, rose in August and fell again in September",
+     "kw": [
+      "july",
+      "august",
+      "september",
+      "(?<![\\d.])100(?![\\d]|\\.\\d)",
+      "fluctuat|fell|drop|plummet"
+     ]
+    },
+    {
+     "label": "Overall, sales ended the year close to the January level",
+     "kw": [
+      "overall",
+      "december|end of the year",
+      "unchanged|similar|same|close",
+      "(?<![\\d.])2,?002(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below gives information about Dubai gold sales in 2002. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "gold",
+    "sales",
+    "dubai",
+    "dirhams",
+    "million",
+    "month",
+    "months",
+    "year",
+    "march",
+    "july"
+   ]
+  },
+  "phrases": [
+   "The diagram illustrates how gold sales in Dubai changed over a period of 12 months.",
+   "Overall, gold sales remained relatively unchanged at the end of the year despite fluctuations.",
+   "This was followed by another increase, although much steeper, in March.",
+   "However, this upward trend was suddenly broken and sales plummeted…",
+   "…as figures nearly doubled",
+   "…after which the figure levelled off"
+  ],
+  "sampleText": "SAMPLE ANSWER (from the Pioneer handout; one figure corrected — March sales reached about 350 million, not 350 million higher)\n\nThe diagram illustrates how gold sales in Dubai changed over a period of 12 months.\n\nOverall, gold sales in Dubai remained relatively unchanged at the end of 2002 despite violent fluctuations throughout the year. Besides, they were at their highest in March, while the weakest sales figures could be observed in July and September.\n\nIn the first month of 2002, they stood at 200 million dirhams and rose slightly to reach about 225 million in February. This was followed by another increase, although much steeper, in March, when sales reached almost 350 million dirhams. However, this upward trend was suddenly broken and sales plummeted dramatically over the next 4 months to reach a little over 100 million dirhams in July. August sales saw a significant rise back to January levels as figures nearly doubled, but they dropped again in September to the same level as they were in July. There was a small increase of about 60 million dirhams in October, after which the figure levelled off and remained relatively static over the last two months of 2002.\n\n(178 words)"
  },
  {
   "id": "w1-46",
@@ -300,7 +361,70 @@
   ],
   "minutes": 20,
   "minWords": 150,
-  "chartType": "Line graph"
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Beef was the most popular at first (about 220 g) but fell to about half",
+     "kw": [
+      "beef",
+      "(?<![\\d.])220(?![\\d]|\\.\\d)",
+      "half|(?<![\\d.])100(?![\\d]|\\.\\d)|(?<![\\d.])110(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Chicken rose to about 250 g and overtook beef",
+     "kw": [
+      "chicken",
+      "(?<![\\d.])250(?![\\d]|\\.\\d)",
+      "(?<![\\d.])150(?![\\d]|\\.\\d)|(?<![\\d.])140(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Lamb declined to about 55 g; fish stayed lowest at about 50-60 g",
+     "kw": [
+      "lamb",
+      "fish",
+      "(?<![\\d.])55(?![\\d]|\\.\\d)",
+      "(?<![\\d.])60(?![\\d]|\\.\\d)|(?<![\\d.])50(?![\\d]|\\.\\d)",
+      "lowest|least"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the consumption of fish and some different kinds of meat in a European country between 1979 and 2004. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "meat",
+    "fish",
+    "beef",
+    "lamb",
+    "chicken",
+    "consumption",
+    "consumed",
+    "grams",
+    "person",
+    "week",
+    "european",
+    "country"
+   ]
+  },
+  "phrases": [
+   "The diagram shows how much of different kinds of meat and fish was consumed…",
+   "Overall, although beef was the most popular type of meat at first, it was replaced by chicken.",
+   "This figure then experienced a sudden plunge of about 40 grams.",
+   "…decreased dramatically to around half its original level in 2004",
+   "However, while the former declined…, the latter saw considerable growth.",
+   "…and outstripped beef consumption in 1989"
+  ],
+  "sampleText": "SAMPLE ANSWER (from the Pioneer handout; grammar corrected)\n\nThe diagram shows how much of different kinds of meat and fish was consumed in a country in Europe from 1979 to 2004.\n\nOverall, although beef was the most popular type of meat at first, it was replaced by chicken towards the end of the period. In contrast, fish remained the least significant throughout.\n\nIn the first year, beef was the most popular, with a consumption of about 220 grams per person per week. This figure then experienced a sudden plunge of about 40 grams before surging to about 230 in 1984. Following this, there were some fluctuations until 1989, after which it decreased dramatically to around half its original level in 2004.\n\nThe figure for lamb was initially almost as high as that for chicken (around 150 grams per person per week). However, while the former declined gradually and significantly to approximately 55 in the last year, the latter saw considerable growth and outstripped beef consumption in 1989, peaking at about 250 in 2004.\n\nFish consumption was originally approximately 60 grams and experienced a small fall of about 10 over the period.\n\n(183 words)"
  },
  {
   "id": "w1-47",
@@ -3632,5 +3756,2038 @@
    "…had been extended / had been converted into…"
   ],
   "sampleText": "The maps show how the village of Stokeford, which lies on the east bank of the River Stoke, changed between 1930 and 2010.\n\nOverall, Stokeford developed from a small farming village into a much larger residential area. Almost all the farmland was replaced by housing, and the large house became a retirement home.\n\nIn 1930, the village consisted of a small number of houses along the main road, which ran south from a bridge over the river. There were two shops and a post office on the western side of the road and a primary school to the east. To the south-east of the school stood a large house surrounded by gardens, and the rest of the area was farmland.\n\nBy 2010, the farmland had disappeared. Many new houses had been built along the main road, especially to the south, and new side roads lined with houses had been added to the west and east, including a loop road to the west. The shops had gone, although the post office remained. The primary school had been extended, and the large house had been enlarged and converted into a retirement home, with smaller grounds, as housing had taken over the western part of the gardens.\n\n(About 200 words. It uses the past perfect passive (had been built, had been converted) for changes completed by 2010, and compass directions for locations.)"
+ },
+ {
+  "id": "w1-107",
+  "title": "The graph below shows radio and television audiences throughout the day in 1992.",
+  "images": [
+   "t1-line-radio-tv.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Radio peaks in the morning (about 27% at 8 am), then falls",
+     "kw": [
+      "radio",
+      "morning",
+      "(?<![\\d.])27(?![\\d]|\\.\\d)",
+      "8(\\.30)? ?am|breakfast",
+      "peak|highest|maximum|top",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Television is low all day, then peaks in the evening (about 46%)",
+     "kw": [
+      "television|tv",
+      "evening|night",
+      "(?<![\\d.])46(?![\\d]|\\.\\d)",
+      "7(\\.30)? ?pm|8 ?pm",
+      "peak|highest|maximum|top",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Both audiences are lowest in the early hours",
+     "kw": [
+      "early hours|night|2 ?am|4 ?am|midnight",
+      "lowest|low point|minimum|bottom|trough",
+      "both",
+      "(?<![\\d.])2(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows radio and television audiences throughout the day in 1992. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "radio",
+    "television",
+    "tv",
+    "audience",
+    "audiences",
+    "day",
+    "morning",
+    "evening",
+    "percentage",
+    "population"
+   ]
+  },
+  "phrases": [
+   "The line graph compares the percentage of the population who…",
+   "Overall, television attracted a much larger audience than radio, especially in the evening.",
+   "Radio listening rose rapidly to a peak of just under 27% at around 8.30 am.",
+   "After that, it declined steadily for the rest of the day.",
+   "…climbed sharply from 4 pm to a peak of around 46% at 7.30 pm",
+   "…before plunging to just 2% by 2 am"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph compares the percentage of the UK population aged over four who listened to the radio or watched television at different times of the day and night between October and December 1992.\n\nOverall, television attracted a much larger audience than radio, especially in the evening, while radio was more popular in the morning. Both audiences were at their lowest in the early hours of the morning.\n\nRadio listening rose rapidly from about 6% at 6 am to a peak of just under 27% at around 8.30 am. After that, it declined steadily for the rest of the day, apart from a slight rise to about 14% at 4 pm, and had fallen to around 7% by 8 pm. It reached its lowest point of 1–2% between 2 am and 4 am.\n\nBy contrast, only around 6% of people watched television in the morning, and the figure dipped below 5% at 11 am. It then rose to about 15% by 1 pm, overtaking radio, and climbed sharply from 4 pm to a peak of around 46% at 7.30 pm. The television audience stayed above 40% until about 10 pm, before plunging to just 2% by 2 am.\n\n(198 words)"
+ },
+ {
+  "id": "w1-108",
+  "title": "The graph below shows the quantities of goods transported in the UK between 1974 and 2002 by four different modes of transport.",
+  "images": [
+   "t1-line-goods-transported.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Road carried the most goods, rising from about 70 to almost 100 million tonnes",
+     "kw": [
+      "road",
+      "(?<![\\d.])70(?![\\d]|\\.\\d)",
+      "(?<![\\d.])98(?![\\d]|\\.\\d)|(?<![\\d.])100(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth",
+      "largest|most|highest"
+     ]
+    },
+    {
+     "label": "Water rose sharply in the late 1970s and pipeline grew steadily from a low base",
+     "kw": [
+      "water",
+      "pipeline",
+      "(?<![\\d.])60(?![\\d]|\\.\\d)",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "(?<![\\d.])22(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Rail stayed at about 40 million tonnes",
+     "kw": [
+      "rail",
+      "(?<![\\d.])40(?![\\d]|\\.\\d)",
+      "stable|steady|unchanged|constant|levell|plateau|flat|remained|same|similar"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the quantities of goods transported in the UK between 1974 and 2002 by four different modes of transport. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "goods",
+    "transport",
+    "transported",
+    "road",
+    "rail",
+    "water",
+    "pipeline",
+    "tonnes",
+    "million",
+    "uk"
+   ]
+  },
+  "phrases": [
+   "The graph illustrates the quantities of goods transported in the UK by…",
+   "Over this span of 28 years,…",
+   "…has remained almost constant at about 40 million tonnes",
+   "…rising to almost 60 million tonnes, after which it plateaued",
+   "It is also interesting to note that…",
+   "…road remains the most popular method of transporting goods"
+  ],
+  "sampleText": "SAMPLE ANSWER — written by a candidate who achieved a Band 8 score (Cambridge IELTS 8, Test 4). Printed exactly as in the book.\n\nThe graph illustrates the quantities of goods transported in the United Kingdom by four different modes of transport between the time period of 1974 and 2002. Over this span of 28 years, the quantities of goods transported by road, water and pipeline have all increased while the quantity transported by rail has remained almost constant at about 40 million tonnes.\n\nThe largest quantity of goods transported both in 1974 and 2002 was by road (70 million tonnes and 98 million tonnes respectively) while the lowest both in 1974 and 2002 was by pipeline (about 5 million tonnes and 22 million tonnes respectively). The amount of goods transported by water was constant from 1974 to 1978, where it showed an exponential growth, rising to almost 60 million tonnes after which it plateaued for about 20 years before starting to rise gradually again.\n\nThe amount of goods transported by rail is almost constant at 40 million tonnes in 1974 and 2002, with decreases in quantity in between the years. It is also interesting to note that almost all showed a decrease in 1994 in amount of goods transported except for the pipeline, which actually peaked in that year.\n\nIn conclusion the road remains the most popular method of transporting goods in the UK while water and pipelines are becoming increasingly used, have not become more popular as a method of transport.\n\n(229 words)\n\nEXAMINER'S COMMENT\nThis answer covers all the relevant information in the task, and clearly highlights the main trends and comparisons. The only thing that would improve this answer is an introduction to the topic that is not so closely copied from the prompt.\nThe message is easy to follow because paragraphing is logical and information is clearly linked across the whole answer. A wide range of vocabulary is used accurately and effectively, although there are some rare imprecise choices and some repetitions. Similarly, a wide range of grammatical structures and sentence forms is used accurately and effectively, with only one significant error where punctuation is omitted in the final paragraph. Overall, most sentences are accurate."
+ },
+ {
+  "id": "w1-109",
+  "title": "The graph below gives information from a 2008 report about consumption of energy in the USA since 1980, with projections until 2030.",
+  "images": [
+   "t1-line-us-energy.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Petrol and oil dominate, rising from 35 to a projected 47 quadrillion units",
+     "kw": [
+      "petrol|oil",
+      "(?<![\\d.])35(?![\\d]|\\.\\d)",
+      "(?<![\\d.])47(?![\\d]|\\.\\d)",
+      "(?<![\\d.])42(?![\\d]|\\.\\d)",
+      "dominant|largest|most|highest",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Natural gas and coal are similar; coal is expected to rise to 31",
+     "kw": [
+      "gas",
+      "coal",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "(?<![\\d.])15(?![\\d]|\\.\\d)",
+      "(?<![\\d.])31(?![\\d]|\\.\\d)",
+      "(?<![\\d.])24(?![\\d]|\\.\\d)|(?<![\\d.])25(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "Nuclear, hydro and solar/wind stay small (about 4 units)",
+     "kw": [
+      "nuclear",
+      "hydro",
+      "solar|wind",
+      "(?<![\\d.])4(?![\\d]|\\.\\d)",
+      "small|low|insignificant|least"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below gives information from a 2008 report about consumption of energy in the USA since 1980, with projections until 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "energy",
+    "consumption",
+    "usa",
+    "us",
+    "oil",
+    "petrol",
+    "gas",
+    "coal",
+    "nuclear",
+    "solar",
+    "wind",
+    "hydro",
+    "projected"
+   ]
+  },
+  "phrases": [
+   "The graph shows energy consumption in the US from 1980 to 2012, and projected consumption to 2030.",
+   "Petrol and oil are the dominant fuel sources throughout this period.",
+   "Despite some initial fluctuation, from 1995 there was a steady increase.",
+   "This is expected to continue, reaching 47q in 2030.",
+   "Coal is predicted to increase steadily to 31q in 2030, whereas…",
+   "Overall, the US will continue to rely on fossil fuels."
+  ],
+  "sampleText": "MODEL ANSWER — prepared by an examiner as an example of a very good answer (Cambridge IELTS 9, Test 4).\n\nThe graph shows energy consumption in the US from 1980 to 2012, and projected consumption to 2030.\n\nPetrol and oil are the dominant fuel sources throughout this period, with 35 quadrillion (35q) units used in 1980, rising to 42q in 2012. Despite some initial fluctuation, from 1995 there was a steady increase. This is expected to continue, reaching 47q in 2030.\n\nConsumption of energy derived from natural gas and coal is similar over the period. From 20q and 15q respectively in 1980, gas showed an initial fall and coal a gradual increase, with the two fuels equal between 1985 and 1990. Consumption has fluctuated since 1990 but both now provide 24q. Coal is predicted to increase steadily to 31q in 2030, whereas after 2014, gas will remain stable at 25q.\n\nIn 1980, energy from nuclear, hydro- and solar/wind power was equal at only 4q. Nuclear has risen by 3q, and solar/wind by 2. After slight increases, hydropower has fallen back to the 1980 figure. It is expected to maintain this level until 2030, while the others should rise slightly after 2025.\n\nOverall, the US will continue to rely on fossil fuels, with sustainable and nuclear energy sources remaining relatively insignificant.\n\n(202 words)"
+ },
+ {
+  "id": "w1-110",
+  "title": "The graph below shows the number of shops that closed and the number of new shops that opened in one country between 2011 and 2018.",
+  "images": [
+   "t1-line-shops.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Closures fluctuated around 6,000, fell dramatically to about 700 in 2015, then rose to over 5,000",
+     "kw": [
+      "clos",
+      "(?<![\\d.])6,?400(?![\\d]|\\.\\d)|(?<![\\d.])6,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])700(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?015(?![\\d]|\\.\\d)",
+      "(?<![\\d.])5,?000(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge|rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Openings fell from about 8,500 to under 4,000 in 2012, recovered, then fell to 3,000 in 2018",
+     "kw": [
+      "open",
+      "(?<![\\d.])8,?500(?![\\d]|\\.\\d)",
+      "(?<![\\d.])4,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?018(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Overall: openings show a downward trend; closures mostly between 5,000 and 7,000",
+     "kw": [
+      "overall",
+      "downward|declin|fell",
+      "range|between",
+      "(?<![\\d.])7,?000(?![\\d]|\\.\\d)",
+      "trend"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the number of shops that closed and the number of new shops that opened in one country between 2011 and 2018. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "shops",
+    "shop",
+    "closed",
+    "closures",
+    "opened",
+    "openings",
+    "new",
+    "number",
+    "country"
+   ]
+  },
+  "phrases": [
+   "The line graph shows trends in shop closures and openings of new shops in…",
+   "The number of closures fluctuated over the next four years until…",
+   "…when there was a dramatic fall in closures to roughly 700 shops",
+   "…but rebounded by roughly 50% by 2014",
+   "The last recorded year, 2018, saw a further fall to…",
+   "In contrast, new shop openings have shown a wider range of figures."
+  ],
+  "sampleText": "SAMPLE ANSWER — written by a candidate who achieved a Band 7.5 score. Printed as in the book.\n\nThe line graph shows trends in shop closures and openings of new shops in a particular country between the years 2011 and 2018.\n\nIn 2011 approximately 6,400 shops closed. The number of closures fluctuated over the next four years until 2015, when there was a dramatic fall in closures to roughly 700 shops. The following year the number of shops closing their doors rose sharply, reaching over 5,000. The figures remained steady for the next two years, with just over 5,000 closures in 2018.\n\nThe number of new shops opening decreased dramatically between 2011 (approximately 8,500) and 2012 (just under 4,000) but rebounded by roughly 50% by 2014. In 2015, the number of openings then fell to the 2012 level, but remained stable for the next two years. The last recorded year, 2018, saw a further fall to 3,000 new openings, the lowest point in this seven year period.\n\nOverall, the number of shop closures has remained within the 5,000 to 7,000 range (with the exception of 2015). In contrast, new shop openings have shown a wider range of figures, but generally indicate a downward trend over the same period.\n\n(190 words)\n\nEXAMINER'S COMMENT\nThis is a strong response which provides a clear overview in the final paragraph. Data is presented and key features are highlighted appropriately. Closures are dealt with first, and the details are clearly presented, including the [dramatic fall] key feature. Shop openings are dealt with separately, in similar detail. Key peaks and low points are appropriately flagged.\nFor the highest task score, there could be more detail provided during the periods of [fluctuation] between 2011 to 2014 and 2016 to 2018.\nIdeas are logically organised, taking each line on the graph in turn, and paragraphing is used appropriately, apart from the single sentence first paragraph. Cohesion is well managed.\nThe range of vocabulary is wide, with some skilful use [rebounded by roughly | further fall | exception of]. The grammar includes a variety of complex structures, with numerous long sentences containing a number of clauses. This is a good example of a higher-level response to this Task 1 question."
+ },
+ {
+  "id": "w1-111",
+  "title": "The charts below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019.",
+  "images": [
+   "t1-line-appliances-housework.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Refrigerators rose fastest, from 3% to 100% by 1980",
+     "kw": [
+      "refrigerator|fridge",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)",
+      "(?<![\\d.])100(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?980(?![\\d]|\\.\\d)",
+      "(?<![\\d.])90(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Vacuum cleaners rose steadily to 100%; washing machines rose more slowly to about 75%",
+     "kw": [
+      "vacuum",
+      "washing",
+      "(?<![\\d.])30(?![\\d]|\\.\\d)",
+      "(?<![\\d.])40(?![\\d]|\\.\\d)",
+      "(?<![\\d.])75(?![\\d]|\\.\\d)",
+      "(?<![\\d.])65(?![\\d]|\\.\\d)",
+      "(?<![\\d.])70(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "Housework fell from 50 to about 12 hours a week",
+     "kw": [
+      "housework|hours",
+      "(?<![\\d.])50(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "(?<![\\d.])15(?![\\d]|\\.\\d)",
+      "(?<![\\d.])12(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The charts below show the changes in ownership of electrical appliances and amount of time spent doing housework in households in one country between 1920 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "appliances",
+    "appliance",
+    "households",
+    "household",
+    "ownership",
+    "housework",
+    "hours",
+    "washing",
+    "machine",
+    "refrigerator",
+    "fridge",
+    "vacuum",
+    "cleaner"
+   ]
+  },
+  "phrases": [
+   "The first graph shows…, while the second shows…",
+   "Overall, ownership of all three appliances rose considerably, while…",
+   "Refrigerator ownership grew most dramatically, reaching 90% by 1960.",
+   "Vacuum cleaners followed a similar but slower path.",
+   "…dipped slightly to 65% in 1980 and finished at around 75%",
+   "The decline then slowed, with the figure levelling off at 15 hours."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe first graph shows the percentage of households in one country that owned three electrical appliances between 1920 and 2019, while the second shows how many hours per week were spent on housework over the same period.\n\nOverall, ownership of all three appliances rose considerably, with refrigerators and vacuum cleaners eventually found in every household, while the time spent on housework fell steadily.\n\nIn 1920, washing machines were the most common appliance, owned by 40% of households, compared with 30% for vacuum cleaners and just 3% for refrigerators. Refrigerator ownership then grew most dramatically, reaching 90% by 1960 and 100% by 1980. Vacuum cleaners followed a similar but slower path, rising steadily to 100% by 2000. Washing machines, by contrast, rose to 70% in 1960, dipped slightly to 65% in 1980 and finished at around 75% in 2019.\n\nMeanwhile, the number of hours spent on housework each week dropped sharply from 50 in 1920 to 20 in 1960. The decline then slowed, with the figure levelling off at 15 hours between 1980 and 2000, before falling to about 12 hours in 2019.\n\n(182 words)"
+ },
+ {
+  "id": "w1-112",
+  "title": "The graph shows average annual expenditures on cell phone and residential phone services between 2001 and 2010.",
+  "images": [
+   "t1-line-phone-spending.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Cell phone spending rose from about $200 to about $760",
+     "kw": [
+      "cell|mobile",
+      "(?<![\\d.])200(?![\\d]|\\.\\d)",
+      "(?<![\\d.])760(?![\\d]|\\.\\d)|(?<![\\d.])750(?![\\d]|\\.\\d)",
+      "(?<![\\d.])450(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Residential spending fell from about $690 to about $400",
+     "kw": [
+      "residential|landline",
+      "(?<![\\d.])690(?![\\d]|\\.\\d)|(?<![\\d.])700(?![\\d]|\\.\\d)",
+      "(?<![\\d.])400(?![\\d]|\\.\\d)",
+      "(?<![\\d.])570(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "The two were equal in 2006 (about $530)",
+     "kw": [
+      "(?<![\\d.])2,?006(?![\\d]|\\.\\d)",
+      "(?<![\\d.])530(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|cross"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph shows average annual expenditures on cell phone and residential phone services between 2001 and 2010. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "cell",
+    "phone",
+    "phones",
+    "mobile",
+    "residential",
+    "landline",
+    "spending",
+    "expenditure",
+    "services",
+    "annual",
+    "average"
+   ]
+  },
+  "phrases": [
+   "The line graph illustrates the average amount that American consumers spent each year on…",
+   "Spending on the two services reached the same level in 2006.",
+   "…more than doubled to around $450",
+   "In 2006, cell phones caught up with landlines…",
+   "…almost four times the initial figure in 2001",
+   "…fell steeply in 2007 and went on decreasing steadily"
+  ],
+  "sampleText": "SAMPLE ANSWER (from the Pioneer handout; figures and grammar corrected to match the graph)\n\nThe line graph illustrates the average amount that American consumers spent each year on mobile and landline phone services over the ten-year period from 2001 to 2010.\n\nOverall, spending on residential phone services declined steadily, while spending on mobile services increased sharply over the decade. Spending on the two services reached the same level in 2006.\n\nIn 2001, spending on cell phone services began at only about $200, while annual expenditure on residential phone services was around $690. Over the following four years, expenditure on landline services gradually dropped below $600, to about $570 in 2005, whereas expenditure on cell phone services more than doubled to around $450.\n\nIn 2006, cell phones caught up with landlines, with customers' annual expenditure on each at about $530. Cell phone expenses then continued to rise, to approximately $760 in 2010, almost four times the initial figure in 2001. Meanwhile, spending on residential phone services fell steeply in 2007 and went on decreasing steadily for the rest of the period, ending at around $400.\n\n(170 words)"
+ },
+ {
+  "id": "w1-113",
+  "title": "The graph below shows the differences in wheat exports over three different areas.",
+  "images": [
+   "t1-line-wheat-exports.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "The European Community's exports rose overall, to about 21 million tonnes in 1990",
+     "kw": [
+      "european|ec\\b|eu\\b",
+      "(?<![\\d.])17(?![\\d]|\\.\\d)",
+      "(?<![\\d.])21(?![\\d]|\\.\\d)",
+      "(?<![\\d.])15(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Australia's exports fell to about 12 million tonnes",
+     "kw": [
+      "australia",
+      "(?<![\\d.])12(?![\\d]|\\.\\d)",
+      "(?<![\\d.])16(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Canada fluctuated most: peak of 25 in 1988, then a sharp fall to about 14",
+     "kw": [
+      "canada",
+      "(?<![\\d.])25(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?988(?![\\d]|\\.\\d)",
+      "(?<![\\d.])14(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "fluctuat"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the differences in wheat exports over three different areas. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "wheat",
+    "exports",
+    "exported",
+    "australia",
+    "canada",
+    "european",
+    "community",
+    "tonnes",
+    "million"
+   ]
+  },
+  "phrases": [
+   "The line graph compares the quantity of wheat that … exported between 1985 and 1990.",
+   "Although the exports of all three areas fluctuated, Canada had the most noticeable changes.",
+   "…and remained steady in 1988",
+   "Exports surged in the next two years…",
+   "…before declining continuously in the subsequent years",
+   "However, in 1989 they plunged to around 14 million tonnes."
+  ],
+  "sampleText": "MODEL ANSWER (Model Answer 3 from the Pioneer handout; two slips corrected to match the graph)\n\nThe line graph compares the quantity of wheat that Australia, Canada and the European Community exported between 1985 and 1990, in million tonnes.\n\nOverall, the European Community's wheat exports increased over the period, while Australia experienced a downward trend. Although the exports of all three areas fluctuated, Canada had the most noticeable changes throughout the period.\n\nThe European Community exported approximately 17 million tonnes of wheat in 1985, and its exports fell below 15 million tonnes in the following year. They then increased to 15 million tonnes in 1987 and remained steady in 1988. Exports surged in the next two years, and in 1990 they reached about 21 million tonnes.\n\nAustralia's wheat exports in 1985, at 15 million tonnes, were the lowest of the three regions. In 1986 they rose by about 1 million tonnes, before declining continuously in the subsequent years to just 12 million tonnes in 1989 and 1990.\n\nCanada's exports were the highest of the three in 1985, at nearly 20 million tonnes. They fell to about 17 million tonnes in 1986, before increasing significantly over the next two years to a peak of 25 million tonnes in 1988. However, in 1989 they plunged to around 14 million tonnes, about 5 million below their 1985 figure, and recovered to roughly 18 million tonnes by the end of the period.\n\n(222 words)"
+ },
+ {
+  "id": "w1-114",
+  "title": "The line graphs below show the production and demand for steel in million tonnes and the number of workers employed in the steel industry in the UK in 2010.",
+  "images": [
+   "t1-line-steel-1.png",
+   "t1-line-steel-2.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Production was higher than demand for most of the year, then fell sharply to about 800",
+     "kw": [
+      "production|produced|output",
+      "demand",
+      "(?<![\\d.])4,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])5,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])800(?![\\d]|\\.\\d)",
+      "exceed|higher|more than|above"
+     ]
+    },
+    {
+     "label": "Demand overtook production only in December",
+     "kw": [
+      "december",
+      "demand",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|higher|first time",
+      "(?<![\\d.])2,?000(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "Employment fell from about 5 million to 1 million",
+     "kw": [
+      "workers|employ|workforce",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graphs below show the production and demand for steel in million tonnes and the number of workers employed in the steel industry in the UK in 2010. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "steel",
+    "production",
+    "demand",
+    "workers",
+    "employed",
+    "employment",
+    "industry",
+    "uk",
+    "tonnes",
+    "million",
+    "month",
+    "months"
+   ]
+  },
+  "phrases": [
+   "The first line graph shows…, while the second shows…",
+   "Overall, production exceeded demand for almost the whole year.",
+   "Production began the year at… and peaked at… in February.",
+   "…before falling sharply to only about 800 by December",
+   "…overtaking output for the first time",
+   "The workforce followed a similar downward pattern."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe first line graph shows the amount of steel produced in the UK and the actual demand for steel in each month of 2010, measured in million tonnes, while the second shows the number of people employed in the steel industry over the same year.\n\nOverall, production exceeded demand for almost the whole year, and both production and employment fell considerably towards December. December was the only month in which demand was higher than output.\n\nProduction began the year at 4,000 million tonnes and peaked at almost 5,000 in February. It then remained fairly stable at around 4,000 until July, dipped to about 3,200 in August and jumped back to nearly 4,900 in September, before falling sharply to only about 800 by December. Demand fluctuated between roughly 1,700 and 3,000 million tonnes for most of the year, generally well below production. It dropped to almost zero in November but rose to 2,000 in December, overtaking output for the first time.\n\nThe workforce followed a similar downward pattern. It rose from 5 million in January to about 5.6 million in February, then fell to roughly 3 million in March. After a small increase to 3.5 million in August, employment declined steadily to just 1 million in December, one fifth of the January figure.\n\n(212 words)"
+ },
+ {
+  "id": "w1-115",
+  "title": "The graph below shows the number of tourists visiting Malaysia and Dubai from 1995 to 2003 (in thousands).",
+  "images": [
+   "t1-line-malaysia-dubai.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Malaysia had more tourists until 2000 (100,000 in 1995, 200,000 in 1998)",
+     "kw": [
+      "malaysia",
+      "(?<![\\d.])100(?![\\d]|\\.\\d)",
+      "(?<![\\d.])200(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?995(?![\\d]|\\.\\d)",
+      "more|higher|double"
+     ]
+    },
+    {
+     "label": "The two were almost equal in 2000-2001 (about 325,000)",
+     "kw": [
+      "(?<![\\d.])2,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?001(?![\\d]|\\.\\d)",
+      "(?<![\\d.])325(?![\\d]|\\.\\d)",
+      "identical|equal|same|similar"
+     ]
+    },
+    {
+     "label": "Dubai overtook Malaysia, reaching 400,000 in 2003",
+     "kw": [
+      "dubai",
+      "(?<![\\d.])400(?![\\d]|\\.\\d)|0\\.4",
+      "(?<![\\d.])2,?003(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|more|higher|reverse"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the number of tourists visiting Malaysia and Dubai from 1995 to 2003 (in thousands). Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "tourists",
+    "tourist",
+    "visitors",
+    "malaysia",
+    "dubai",
+    "thousand",
+    "number",
+    "visited"
+   ]
+  },
+  "phrases": [
+   "The line graph compares the number of travellers who visited…",
+   "To look at the details,…",
+   "…more than double the number of tourists in Dubai at the same time",
+   "Interestingly, the numbers… became almost identical…",
+   "A reverse trend followed during the next few years.",
+   "…compared with less than 0.25 million in Malaysia"
+  ],
+  "sampleText": "SAMPLE ANSWER (Sample Answer 1 from the Pioneer handout; grammar corrected)\n\nThe line graph compares the number of travellers who visited Malaysia and Dubai from 1995 to 2003. Overall, more tourists visited Malaysia from 1995 to 2000, but afterwards Dubai attracted more visitors.\n\nTo look at the details, 100 thousand tourists visited Malaysia in 1995, more than double the number of tourists in Dubai at the same time. The following year, visitors to Malaysia increased, while the number fell in Dubai. Afterwards, the number of tourists in both Malaysia and Dubai increased rapidly, and in 1998, 200 thousand people went to Malaysia compared with over 150 thousand in Dubai. Interestingly, the numbers of holidaymakers to the two places became almost identical and reached over a quarter of a million in 2000. The next year, both countries saw a rise in their tourist numbers, which stood at around 325 thousand. A reverse trend followed during the next few years, with more tourists in Dubai than in Malaysia. In 2002 Dubai received more visitors, and this trend continued in the next year, when 0.4 million holidaymakers visited Dubai compared with less than 0.25 million in Malaysia.\n\n(183 words)"
+ },
+ {
+  "id": "w1-116",
+  "title": "The graphs below show the average monthly expenditure on children's sports and participation in different sports in the UK from 2008 to 2014.",
+  "images": [
+   "t1-line-children-sport-1.png",
+   "t1-line-children-sport-2.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Monthly spending rose steadily from £20 million to about £32 million",
+     "kw": [
+      "spending|spent|expenditure",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "(?<![\\d.])32(?![\\d]|\\.\\d)|(?<![\\d.])31(?![\\d]|\\.\\d)",
+      "(?<![\\d.])25(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Football was the most popular sport throughout (about 8 to 9 million)",
+     "kw": [
+      "football",
+      "(?<![\\d.])8(?![\\d]|\\.\\d)",
+      "(?<![\\d.])9(?![\\d]|\\.\\d)",
+      "most popular|highest|most widely"
+     ]
+    },
+    {
+     "label": "Athletics jumped between 2010 and 2012 to about 5 million; swimming rose to about 3.8 million",
+     "kw": [
+      "athletics",
+      "swimming",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3\\.8(?!\\d)|(?<![\\d.])4(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?012(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graphs below show the average monthly expenditure on children's sports and participation in different sports in the UK from 2008 to 2014. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "children",
+    "sport",
+    "sports",
+    "spending",
+    "expenditure",
+    "football",
+    "athletics",
+    "swimming",
+    "uk",
+    "million",
+    "monthly",
+    "participation"
+   ]
+  },
+  "phrases": [
+   "The line graphs depict average monthly spending on… and the number of children who…",
+   "Overall, monthly spending on children's sports increased over the period.",
+   "…and this figure went up continually in the following years",
+   "…making football the most widely played sport in the UK",
+   "After a sharp rise between 2010 and 2012, athletics…",
+   "It is worth noting that…"
+  ],
+  "sampleText": "SAMPLE ANSWER (from the Pioneer handout; three figures corrected to match the graphs)\n\nThe line graphs depict average monthly spending on children's sporting activities and the number of children who took part in football, athletics and swimming in the United Kingdom between 2008 and 2014. Overall, monthly spending on children's sports increased over the period, and football was the most popular sport among British children.\n\nAccording to the first line graph, 20 million pounds was spent per month, on average, on British children's sporting activities in 2008, and this figure went up continually in the following years. Expenditure reached about 25 million pounds in 2011, and in 2014 it was as high as 32 million pounds approximately.\n\nIn 2008, roughly 8 million children played football, while about 2 million went swimming and fewer than 1 million did athletics, making football the most widely played sport in the UK. However, the popularity of swimming grew, and in 2014 roughly 3.8 million children took part in this activity. After a sharp rise between 2010 and 2012, athletics was taken up by nearly 5 million children. The number of football participants ranged from about 8 to 9 million during this period, considerably higher than the figures for the other two activities. It is worth noting that more children took part in all three sports in 2014 than in 2008.\n\n(213 words)"
+ },
+ {
+  "id": "w1-117",
+  "title": "The graph below shows the number of enquiries received by the Tourist Information Office in one city over a six-month period in 2011.",
+  "images": [
+   "t1-line-tourist-enquiries.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "In-person enquiries rose most, from 450 to 1,900",
+     "kw": [
+      "in person",
+      "(?<![\\d.])450(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?900(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?250(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Telephone enquiries rose from about 900 to 1,600",
+     "kw": [
+      "telephone|phone",
+      "(?<![\\d.])900(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?600(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?400(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "Letter/email enquiries fell from 750 to about 350",
+     "kw": [
+      "letter|email|e-mail",
+      "(?<![\\d.])750(?![\\d]|\\.\\d)",
+      "(?<![\\d.])350(?![\\d]|\\.\\d)",
+      "(?<![\\d.])550(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the number of enquiries received by the Tourist Information Office in one city over a six-month period in 2011. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "enquiries",
+    "inquiries",
+    "tourist",
+    "information",
+    "office",
+    "person",
+    "telephone",
+    "letter",
+    "email",
+    "month",
+    "months"
+   ]
+  },
+  "phrases": [
+   "The line graph shows how many enquiries the Tourist Information Office received…",
+   "By June, enquiries in person had become the most common type, despite…",
+   "…dipped slightly to 800 in February",
+   "Enquiries in person grew far more dramatically.",
+   "…more than four times the January figure",
+   "…remaining at that level in June"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows how many enquiries the Tourist Information Office in one city received in person, by letter or email, and by telephone each month between January and June 2011.\n\nOverall, enquiries made in person and by telephone increased considerably over the six months, whereas those sent by letter or email declined. By June, enquiries in person had become the most common type, despite being the least common in January.\n\nIn January, the office received about 900 telephone enquiries, around 750 by letter or email and only 450 in person. Telephone enquiries dipped slightly to 800 in February, then rose to 1,000 in March and stayed at that level in April, before climbing to 1,400 in May and 1,600 in June.\n\nEnquiries in person grew far more dramatically. They rose steadily to 800 in March, overtook telephone enquiries in April with 1,250, and reached a peak of 1,900 in June, more than four times the January figure.\n\nIn contrast, letter and email enquiries fell gradually from 750 to 700 in February and March, then dropped to 550 in April and to about 350 in May, remaining at that level in June.\n\n(192 words)"
+ },
+ {
+  "id": "w1-118",
+  "title": "The graph below shows the proportion of the population aged 65 and over between 1940 and 2040 in three different countries.",
+  "images": [
+   "t1-line-over-65.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "In 1940 all three were between 5% and 10% (USA highest, Japan lowest)",
+     "kw": [
+      "(?<![\\d.])1,?940(?![\\d]|\\.\\d)",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)",
+      "(?<![\\d.])9(?![\\d]|\\.\\d)",
+      "(?<![\\d.])7(?![\\d]|\\.\\d)",
+      "japan"
+     ]
+    },
+    {
+     "label": "The USA and Sweden rose steadily to about 15% by 2000",
+     "kw": [
+      "usa|united states|us\\b",
+      "sweden",
+      "(?<![\\d.])15(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?000(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Japan stays low, then rises sharply to the highest figure (about 27%) by 2040",
+     "kw": [
+      "japan",
+      "(?<![\\d.])27(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?040(?![\\d]|\\.\\d)",
+      "sharp|rapid|dramatic|steep",
+      "peak|highest|maximum|top"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the proportion of the population aged 65 and over between 1940 and 2040 in three different countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "population",
+    "aged",
+    "65",
+    "elderly",
+    "older",
+    "proportion",
+    "percentage",
+    "usa",
+    "sweden",
+    "japan"
+   ]
+  },
+  "phrases": [
+   "The line graph depicts the percentage of…, and also gives projections up to 2040.",
+   "A glance at the graph makes it clear that…",
+   "…despite having the smallest proportion of this group in the 1940s",
+   "…and is heading towards 25% in 2040",
+   "In contrast, the aged population in Japan remained the lowest,…",
+   "…almost one in every four citizens…"
+  ],
+  "sampleText": "SAMPLE ANSWER — Sample Band 8.0 (from the Pioneer handout; two inaccurate phrases corrected)\n\nThe line graph depicts the percentage of senior citizens, who are older than 65 years, over a century in three countries, namely the United States, Sweden and Japan, from 1940, and also gives projections up to 2040. A glance at the graph makes it clear that Japan will have the highest percentage of elderly people in the future, despite having the smallest proportion of this group in the 1940s, and that around a quarter of the population in each of these countries will be over 65 in 2040.\n\nThe illustration shows that the elderly population in 1940 was between 5 and 10 percent in all three countries, and the USA had the highest percentage of aged people, while it was lowest in Japan. The ageing population in the USA grew steadily and reached 15% in the year 2000. It is expected to reach nearly 25% in 2040. Similarly, in Sweden, the percentage of aged people grew from about 7% in 1940 to 15% in 2000 and is heading towards 25% in 2040. In contrast, the aged population in Japan remained the lowest, at around 5% or less until 2000, and is expected to grow and reach the highest point, about 27 percent, in 2040. The graph clearly reveals that the proportion of elderly people will increase, and almost one in every four citizens in these three countries will be over 65 years old in 2040.\n\n(235 words)"
+ },
+ {
+  "id": "w1-119",
+  "title": "The graph below shows the unemployment rates in the US and Japan between March 1993 and March 1999.",
+  "images": [
+   "t1-line-unemployment-us-japan.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "US unemployment fell from about 7% to 5%",
+     "kw": [
+      "us\\b|usa|united states|america",
+      "(?<![\\d.])7(?![\\d]|\\.\\d)",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Japan's rate rose from 2.5% to about 5%",
+     "kw": [
+      "japan",
+      "(?<![\\d.])2\\.5(?!\\d)",
+      "doubl",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "By March 1999 both countries had about 5%",
+     "kw": [
+      "both",
+      "(?<![\\d.])1,?999(?![\\d]|\\.\\d)",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "same|equal|similar|converge"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the unemployment rates in the US and Japan between March 1993 and March 1999. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "unemployment",
+    "unemployed",
+    "rate",
+    "rates",
+    "us",
+    "usa",
+    "japan",
+    "percent",
+    "percentage",
+    "workforce"
+   ]
+  },
+  "phrases": [
+   "The graph compares the unemployment rates in… between… and…",
+   "…which might not seem high until compared with Japan, where…",
+   "…began declining slowly from March 1993",
+   "…their unemployment rate doubled in three years",
+   "…although there were minor falls and rises",
+   "As a result, in March 1999, both…"
+  ],
+  "sampleText": "SAMPLE ANSWER — written by a candidate who achieved a Band 7 score (Cambridge IELTS 3, Test 4). Printed exactly as in the book, including the candidate's errors.\n\nAccording to the results of the labour-force research published recently, the following conclusions can be drawn from it:\n\nIn March, 1993, United States had seven percent of their workforce which might not seem disastrous until compared with Japan, where 2.5% were unemployed. However, the unemployment rate in United States began declining slowly since March 1993, and reached 5% mark in the middle of 1996. Japan turned out to be less lucky, as their unemployment rate doubled in three years. From then on, the percentage of unemployed workforce in United States remained roughly the same — about 5% until March 99, although there were minor falls and rises in the unemployment rate. As for Japan, the percentage of unemployed fell rapidly by 0.5—0.6% after March 1996, but from summer 1996 and onwards it grew steadily and without any falls to reach 5.0% boundary in March 1999.\n\nThe major conclusion that I've drawn using the graph, is that number of unemployed in USA decreased by about 2.0% in the course of six years, while in Japan it actually increased by 2.5% percent. As a result, in March 99, both Japan and US had about 5% of their work force unemployed.\n\n(198 words)\n\nEXAMINER'S COMMENT\nThis is a good account of the information presented in the graph, although occasionally the organisation of the data is slightly unusual. The writer grasps all the key points, however, and supports these with figures, before providing a summary of the main points. Sentence structures are more than adequate, although the writer has some problems with the use of tenses and prepositions. There are minor examples of unsuitable register (e.g. 'turned out', 'disastrous', and one contracted verb form), but as there are only a few instances of this, the candidate has not been penalised."
+ },
+ {
+  "id": "w1-120",
+  "title": "The graph and table below give information about water use worldwide and water consumption in two different countries.",
+  "images": [
+   "t1-line-water-use.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Two charts (mixed)",
+  "check": {
+   "bullets": [
+    {
+     "label": "Agriculture used the most water, rising from about 500 to 3,000 km³",
+     "kw": [
+      "agricultur",
+      "(?<![\\d.])500(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?000(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Industrial use rose to about 1,300 km³ and domestic to about 400 km³",
+     "kw": [
+      "industr",
+      "domestic|household|home",
+      "(?<![\\d.])1,?300(?![\\d]|\\.\\d)",
+      "(?<![\\d.])400(?![\\d]|\\.\\d)",
+      "1940|1960"
+     ]
+    },
+    {
+     "label": "Brazil used 359 m³ per person, the Congo only 8 m³",
+     "kw": [
+      "brazil",
+      "congo",
+      "(?<![\\d.])359(?![\\d]|\\.\\d)",
+      "(?<![\\d.])8(?![\\d]|\\.\\d)",
+      "(?<![\\d.])176(?![\\d]|\\.\\d)",
+      "(?<![\\d.])26,?500(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph and table below give information about water use worldwide and water consumption in two different countries. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "water",
+    "use",
+    "consumption",
+    "agriculture",
+    "industrial",
+    "domestic",
+    "brazil",
+    "congo",
+    "irrigated",
+    "land",
+    "population",
+    "person"
+   ]
+  },
+  "phrases": [
+   "The line graph shows…, and the table compares…",
+   "Overall, worldwide water use rose in all three sectors, with agriculture consuming by far the most.",
+   "Agricultural use doubled to 1,000 km³ by 1940 and then rose steeply.",
+   "…less than half the agricultural figure",
+   "According to the table,…",
+   "…a mere 8 m³ per person, about 45 times less than in Brazil"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows global water use by agriculture, industry and households between 1900 and 2000, and the table compares water consumption in Brazil and the Democratic Republic of Congo.\n\nOverall, worldwide water use rose in all three sectors, with agriculture consuming by far the most. The table shows that Brazil used far more water per person than the Congo.\n\nIn 1900, agriculture used about 500 km³ of water, compared with around 100 km³ for industry and less than 100 km³ for homes. Agricultural use doubled to 1,000 km³ by 1940 and then rose steeply, reaching around 3,000 km³ in 2000. Industrial use stayed low until 1940 but then climbed to about 1,300 km³, less than half the agricultural figure. Domestic use grew most slowly, reaching only about 400 km³ in 2000.\n\nAccording to the table, Brazil had a population of 176 million and 26,500 km² of irrigated land, and each person consumed 359 m³ of water. In contrast, the Congo had just 5.2 million people and only 100 km² of irrigated land, and water consumption was a mere 8 m³ per person, about 45 times less than in Brazil.\n\n(190 words)"
+ },
+ {
+  "id": "w1-121",
+  "title": "The graph below shows the number of tourists visiting a particular Caribbean island between 2010 and 2017.",
+  "images": [
+   "t1-line-caribbean-tourists.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "The total rose from 1 million to about 3.5 million",
+     "kw": [
+      "total",
+      "(?<![\\d.])1(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3\\.5(?!\\d)|(?<![\\d.])3500,?000(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "Cruise ship visitors fluctuated, then rose steadily to the largest group by 2017",
+     "kw": [
+      "cruise",
+      "(?<![\\d.])0\\.25(?!\\d)|(?<![\\d.])250,?000(?![\\d]|\\.\\d)|quarter",
+      "(?<![\\d.])2(?![\\d]|\\.\\d)|(?<![\\d.])2000,?000(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|steadily|increase"
+     ]
+    },
+    {
+     "label": "Visitors staying on the island rose to 1.5 million and levelled off",
+     "kw": [
+      "on the island|on island|island",
+      "(?<![\\d.])0\\.75(?!\\d)|(?<![\\d.])750,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1\\.5(?!\\d)|(?<![\\d.])1500,?000(?![\\d]|\\.\\d)",
+      "stable|steady|unchanged|constant|levell|plateau|flat|remained"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the number of tourists visiting a particular Caribbean island between 2010 and 2017. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "tourists",
+    "visitors",
+    "caribbean",
+    "island",
+    "cruise",
+    "ships",
+    "staying",
+    "total",
+    "million"
+   ]
+  },
+  "phrases": [
+   "The graph shows the number of tourists who visited… between 2010 and 2017.",
+   "Overall, the total number of visitors rose steadily over the period.",
+   "…while the number staying on the island remained the same",
+   "…which adds up to a total of…",
+   "…for three years in a row",
+   "…overtook the number staying on the island"
+  ],
+  "sampleText": "SAMPLE ANSWER — written by a candidate who achieved a Band 7.0 score (Cambridge IELTS 15, Test 2). Printed as in the book, including the candidate's errors.\n\nThe graph displays the statistics of (the number at tourists visiting a particular carribean island between (the years) 2010 and 2017) in the year 2010, there were a quarter of a million visitors that stayed on cruise ships, while another 750000 visitors were staying on island that totals up to a million of visitors during that year. The following year, which is 2011, half a million visitors stayed on cruise ships for the visitors who were staying on the island, the graph doesn't show and decrease or an increase because the number was the same as the previous year, which is 750000 visitors. Total visitors for that year was 1 million and a quarter visitors. Moving on, the number of visitors staying on cruise ships decreased to 250000 visitors in the year 2012 while the number of visitors staying on island increased to 1250000 people. This sums up to an amount of 1500000 visitors that year.\n\nIn the year 2013, 500000 visitors stayed on cruise ships while 1500000 visitors stayed on island that adds up to 2 million visitors that year. During the next year which is 2014, a total at one million visitors stayed on cruise ships while the same number of visitors staying on island remained consistent which is 1500000 people, totalling up to two million and a half visitors that year. For the year 2015, 1250000 visitors were staying on cruise ships and 1500000 tourists were staying on island, showing no changes from the previous year. The total of tourists in that year increased to 2750000 visitors. The total number of visitors remained the same in the following year which is 2016 where it summed up 1500000 visitors staying on cruise ships and 1250000 visitors staying on island. In the final year, 2017, the number of visitors staying on cruise ships and staying on island increase to three and a half million of visitors. The graph showed an increase of half a million for the number of visitors staying on cruise ships which totals up to two million visitors. As for the number of visitors staying on island, the graph also increased for a quarter million which adds up to a total of 1500000 visitors that year.\n\nThrough the years, the number of visitors staying on cruise ships showed an unstable increase and decrease for the first four years, but continued to increase in the next year onwards. As for the number of visitors staying on island, there was no progress of increase or decrease in the first two years which are 2010 and 2011 but the graph rose until it remained constant for three consecutive years in a row. The number of visitors then slacked off in the year 2016, but managed to increase to the same level as the year before the previous in 2017. All in all, the graph showed an outstanding performance for the total number of visitors throughout 2011 to 2017, where it increased gradually every single year except from 2015 to 2016 where it remained constant.\n\n(505 words)\n\nEXAMINER'S COMMENT\nThis is a full and detailed description of the data contained in the graph, supplemented by a comparison of the variations in the numbers for the two types of visitors (staying on cruise ships or staying on the island). There is a clear overview at the end of the description. Organisation is fairly clear and progresses logically across the time period, although it could be improved by subdividing the rather long second paragraph. The range of vocabulary is wide enough to show some variety of expression [adds up to | totals up to] and some use of collocation [three … years in a row]. There is a high level of accuracy in grammatical control, in both simple and complex structures, but there is an omission of a full stop between the first and second sentences and no capital letter to indicate the beginning of the new sentence."
+ },
+ {
+  "id": "w1-122",
+  "title": "The chart below shows the changes that took place in three different areas of crime in Newport city centre from 2003 to 2012.",
+  "images": [
+   "t1-line-newport-crime.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Burglary peaked at about 3,750 in 2004, then fell to about 1,100 in 2008",
+     "kw": [
+      "burglar",
+      "(?<![\\d.])3,?400(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3,?750(?![\\d]|\\.\\d)|(?<![\\d.])3,?700(?![\\d]|\\.\\d)|(?<![\\d.])3,?800(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?100(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?008(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Car theft dipped to about 2,050 in 2006, then rose to about 2,700 and became the most common",
+     "kw": [
+      "car theft",
+      "(?<![\\d.])2,?800(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?050(?![\\d]|\\.\\d)|(?<![\\d.])2,?000(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?700(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|most"
+     ]
+    },
+    {
+     "label": "Robbery stayed far lower, between about 500 and 850",
+     "kw": [
+      "robber",
+      "(?<![\\d.])500(?![\\d]|\\.\\d)",
+      "(?<![\\d.])850(?![\\d]|\\.\\d)|(?<![\\d.])800(?![\\d]|\\.\\d)",
+      "(?<![\\d.])650(?![\\d]|\\.\\d)",
+      "lowest|least|lower"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The chart below shows the changes that took place in three different areas of crime in Newport city centre from 2003 to 2012. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "crime",
+    "crimes",
+    "burglary",
+    "burglaries",
+    "car",
+    "theft",
+    "thefts",
+    "robbery",
+    "robberies",
+    "newport",
+    "city",
+    "centre",
+    "cases"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the number of… in Newport city centre between 2003 and 2012.",
+   "Overall, burglary fell considerably over the period, whereas…",
+   "…and it peaked at about 3,750 the following year",
+   "…before recovering slightly and fluctuating between…",
+   "It then rose gradually, overtaking burglary in 2007.",
+   "Robbery, meanwhile, fluctuated between about 500 and 850 cases."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the number of burglaries, car thefts and robberies in Newport city centre between 2003 and 2012.\n\nOverall, burglary fell considerably over the period, whereas car theft ended close to its starting level. Robbery remained much less common than the other two crimes throughout.\n\nBurglary was the most common crime at the start, at around 3,400 cases in 2003, and it peaked at about 3,750 the following year. It then declined sharply to a low of roughly 1,100 in 2008, before recovering slightly and fluctuating between about 1,300 and 1,450 for the rest of the period.\n\nCar theft stood at about 2,800 in 2003 and remained stable until 2005, after which it dropped to approximately 2,050 in 2006. It then rose gradually, overtaking burglary in 2007 and reaching about 2,700 by 2012, which made it the most frequent crime at the end of the period. Robbery, meanwhile, fluctuated between about 500 and 850 cases, with its lowest point of 500 in 2008, and finished at around 650.\n\n(170 words)"
+ },
+ {
+  "id": "w1-123",
+  "title": "The graphs below provide information on global population figures and figures for urban populations in different world regions.",
+  "images": [
+   "t1-line-world-population-urban.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Two charts (mixed)",
+  "check": {
+   "bullets": [
+    {
+     "label": "World population grew slowly until 1950, then rapidly",
+     "kw": [
+      "(?<![\\d.])1,?800(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?950(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2\\.5(?!\\d)",
+      "billion",
+      "slow",
+      "rapid|sharp|increase"
+     ]
+    },
+    {
+     "label": "Growth is forecast to peak around 2050 and fall to about 7 billion by 2100",
+     "kw": [
+      "(?<![\\d.])2,?050(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?100(?![\\d]|\\.\\d)",
+      "(?<![\\d.])7(?![\\d]|\\.\\d)",
+      "peak|highest|maximum|top|declin|fall"
+     ]
+    },
+    {
+     "label": "Urban population will rise in developing regions (2.2 to 4 billion) but stay at about 1.3 billion in developed regions",
+     "kw": [
+      "developing",
+      "developed",
+      "(?<![\\d.])2\\.2(?!\\d)",
+      "(?<![\\d.])4(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1\\.3(?!\\d)",
+      "stable|steady|unchanged|constant|levell|plateau|flat|remained"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graphs below provide information on global population figures and figures for urban populations in different world regions. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "population",
+    "world",
+    "global",
+    "urban",
+    "cities",
+    "billion",
+    "developing",
+    "developed",
+    "regions"
+   ]
+  },
+  "phrases": [
+   "The first graph shows…, while the second graph gives predicted…",
+   "Between 1800 and 1950, the population grew quite slowly from… to…",
+   "After that, the rate increased…",
+   "However, forecasters predict that this growth will peak in about 2050.",
+   "On the other hand, the urban population of developed regions is predicted to remain steady.",
+   "…will not occur evenly throughout the world"
+  ],
+  "sampleText": "SAMPLE ANSWER (from the book, as printed)\n\nThe first graph shows the trend in world population growth between 1800 and 2100, while the second graph gives predicted urban population figures for the twenty-five years from 2005.\n\nUntil now, the number of people in the world has risen each year. Between 1800 and 1950, the population grew quite slowly from just under 1 billion to 2.5 billion people. After that, the rate increased and currently the figure is around 6 billion. However, forecasters predict that this growth will peak in about 2050, and then decline to around 7 billion by 2100.\n\nIf we look at the population figures for cities, it is predicted that between 2005 and 2030, the figure will rise from 2.2 to 4 billion in developing regions. On the other hand, the urban population of developed regions is predicted to remain steady at about 1.3 billion people.\n\nThe graphs show that the global population increase will not occur evenly throughout the world, but will be greater in some areas than others.\n\n(166 words)"
+ },
+ {
+  "id": "w1-124",
+  "title": "The graph below shows information about the total oil consumption of four major consumers from 2009 to 2030.",
+  "images": [
+   "t1-line-oil-consumption.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "The USA consumes by far the most, peaking at 10 in 2015, then falling",
+     "kw": [
+      "usa|united states|us\\b",
+      "(?<![\\d.])9(?![\\d]|\\.\\d)",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?015(?![\\d]|\\.\\d)",
+      "most|highest|largest",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Western Europe and Japan decline steadily from 4 to under 2",
+     "kw": [
+      "europe",
+      "japan",
+      "(?<![\\d.])4(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2(?![\\d]|\\.\\d)|(?<![\\d.])1\\.9(?!\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "China and the Middle East are expected to rise",
+     "kw": [
+      "china",
+      "middle east",
+      "(?<![\\d.])3\\.5(?!\\d)",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?025(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows information about the total oil consumption of four major consumers from 2009 to 2030. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "oil",
+    "consumption",
+    "consumers",
+    "usa",
+    "china",
+    "middle",
+    "east",
+    "europe",
+    "japan",
+    "projected",
+    "forecast"
+   ]
+  },
+  "phrases": [
+   "The line graph compares total oil consumption in… from 2009 to 2030.",
+   "Overall, the USA consumes far more oil than the other three throughout.",
+   "…whereas consumption in Western Europe and Japan is set to decline steadily",
+   "…which would still be more than twice the figure for any other consumer",
+   "…and is forecast to reach 4 in 2025 before easing to 3.5",
+   "…matching Western Europe and Japan in 2025 and overtaking them by 2030"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph compares total oil consumption in the USA, China, the Middle East, and Western Europe and Japan from 2009 to 2030. No units are given.\n\nOverall, the USA consumes far more oil than the other three throughout, although its consumption is expected to fall. China and the Middle East are predicted to use more oil in future, whereas consumption in Western Europe and Japan is set to decline steadily.\n\nThe USA used about 9 units in 2009, and this figure rose to a peak of 10 in 2015. After that, it is expected to fall to 8 in 2025 and to just under 8 by 2030, which would still be more than twice the figure for any other consumer.\n\nWestern Europe and Japan were the second-largest consumer in 2009, at 4 units, but their consumption had dropped to 3 by 2015 and is projected to fall below 2 by 2030. China, by contrast, rose from 2 to 3 units between 2009 and 2015, and is forecast to reach 4 in 2025 before easing to 3.5. The Middle East is expected to show steady growth, from just under 2 units to 3, matching Western Europe and Japan in 2025 and overtaking them by 2030.\n\n(205 words)"
+ },
+ {
+  "id": "w1-125",
+  "title": "The line graph shows the percentage of the New Zealand population from 1950 to 2050.",
+  "images": [
+   "t1-line-nz-population.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "The over-65 group is the largest, peaking at 70% in 1990, then falling to 55%",
+     "kw": [
+      "65",
+      "(?<![\\d.])60(?![\\d]|\\.\\d)",
+      "(?<![\\d.])70(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?990(?![\\d]|\\.\\d)",
+      "(?<![\\d.])55(?![\\d]|\\.\\d)",
+      "peak|highest|maximum|top|largest"
+     ]
+    },
+    {
+     "label": "The 38-45 group nearly doubles to 49% in 1990, then stays near 40%",
+     "kw": [
+      "38",
+      "(?<![\\d.])25(?![\\d]|\\.\\d)",
+      "(?<![\\d.])49(?![\\d]|\\.\\d)",
+      "(?<![\\d.])40(?![\\d]|\\.\\d)",
+      "doubl|similar"
+     ]
+    },
+    {
+     "label": "The 25-37 group shrinks to 1%, while children 0-14 rise to 20%",
+     "kw": [
+      "25",
+      "0-14|0–14|children|youngest",
+      "(?<![\\d.])1(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph shows the percentage of the New Zealand population from 1950 to 2050. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "new",
+    "zealand",
+    "population",
+    "percentage",
+    "age",
+    "group",
+    "groups",
+    "aged",
+    "children",
+    "projected"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the percentage of the New Zealand population in four age groups…",
+   "Overall, people aged over 65 make up the largest share throughout the period.",
+   "…is predicted to shrink almost to nothing",
+   "…rose steadily to a peak of 70% in 1990",
+   "The youngest group shows the opposite trend.",
+   "…and is forecast to reach 20% in 2050"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the percentage of the New Zealand population in four age groups from 1950 to 2050, including projections for future decades.\n\nOverall, people aged over 65 make up the largest share throughout the period. The proportion of children aged 0–14 is expected to grow, while the 25–37 age group is predicted to shrink almost to nothing.\n\nThe over-65 group accounted for 60% in 1950 and rose steadily to a peak of 70% in 1990. It then fell to 62% in 2000 and is projected to decline gradually to 55% by 2050. The 38–45 group followed a similar pattern: it almost doubled from 25% in 1950 to 49% in 1990, before dropping to 40% in 2000 and remaining at around 37–40% thereafter.\n\nThe 25–37 age group rose slightly from 21% to 25% between 1950 and 1960, but then fell, slowly at first and then sharply after 1990, to 10% in 2000. It is expected to reach just 1% by 2050. The youngest group shows the opposite trend. It shrank from 6% to only 3% between 1950 and 1990, but then rose to 10% in 2000 and is forecast to reach 20% in 2050, overtaking the 25–37 group after 2000.\n\n(201 words)"
+ },
+ {
+  "id": "w1-126",
+  "title": "The line graph shows the production levels of the main fuels in a European country from 1981 to 2000.",
+  "images": [
+   "t1-line-fuel-production.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Petroleum was the main fuel throughout, fluctuating between 100 and 130 million tonnes",
+     "kw": [
+      "petroleum",
+      "(?<![\\d.])100(?![\\d]|\\.\\d)",
+      "(?<![\\d.])130(?![\\d]|\\.\\d)",
+      "(?<![\\d.])120(?![\\d]|\\.\\d)",
+      "fluctuat|most|largest|highest"
+     ]
+    },
+    {
+     "label": "Coal fell from 80 to about 45 million tonnes",
+     "kw": [
+      "coal",
+      "(?<![\\d.])80(?![\\d]|\\.\\d)",
+      "(?<![\\d.])45(?![\\d]|\\.\\d)",
+      "(?<![\\d.])50(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "Natural gas stayed at 40, then rose sharply to 85 and overtook coal",
+     "kw": [
+      "gas",
+      "(?<![\\d.])40(?![\\d]|\\.\\d)",
+      "(?<![\\d.])85(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|double",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph shows the production levels of the main fuels in a European country from 1981 to 2000. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "fuel",
+    "fuels",
+    "production",
+    "produced",
+    "petroleum",
+    "coal",
+    "natural",
+    "gas",
+    "tonnes",
+    "million",
+    "european",
+    "country"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the production of three main fuels…, measured in million tonnes.",
+   "Overall, petroleum was produced in the largest quantities throughout the period.",
+   "…and stayed there for a time, then fell back to…",
+   "It recovered to about 130 million tonnes before easing slightly to…",
+   "After a small recovery to 60 million tonnes, it declined again.",
+   "It then increased, slowly at first and then rapidly,…"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the production of three main fuels, petroleum, coal and natural gas, in a European country between 1981 and 2000, measured in million tonnes.\n\nOverall, petroleum was produced in the largest quantities throughout the period. Coal production declined, whereas natural gas production rose sharply towards the end, overtaking coal.\n\nPetroleum production started at about 100 million tonnes in 1981. It rose to around 130 million tonnes and stayed there for a time, then fell back to 100 million tonnes in the middle of the period. It recovered to about 130 million tonnes before easing slightly to about 120 million tonnes in 2000.\n\nCoal production stood at about 80 million tonnes at first, but then dropped to about 50 million tonnes. After a small recovery to 60 million tonnes, it declined again, ending at about 45 million tonnes in 2000. Natural gas production, by contrast, remained flat at about 40 million tonnes for most of the period. It then increased, slowly at first and then rapidly, to about 85 million tonnes in 2000, almost double the figure for coal.\n\n(181 words)"
+ },
+ {
+  "id": "w1-127",
+  "title": "The graph below shows the price of bananas in four different countries from 1996 to 2004.",
+  "images": [
+   "t1-line-banana-prices.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Japan was generally highest and most changeable, peaking at $3 in 1998",
+     "kw": [
+      "japan",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?998(?![\\d]|\\.\\d)",
+      "peak|highest|maximum|top|fluctuat",
+      "(?<![\\d.])1\\.5(?!\\d)"
+     ]
+    },
+    {
+     "label": "Germany jumped to $2.70 in 1998, then fell back; France stayed at about $2",
+     "kw": [
+      "germany",
+      "france",
+      "(?<![\\d.])2\\.7(?!\\d)|(?<![\\d.])2\\.7(?!\\d)",
+      "(?<![\\d.])1\\.2(?!\\d)|(?<![\\d.])1\\.2(?!\\d)",
+      "stable|steady|around \\$?2"
+     ]
+    },
+    {
+     "label": "The USA was the cheapest throughout (about $1 to $1.30)",
+     "kw": [
+      "usa|united states|us\\b|america",
+      "(?<![\\d.])1(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1\\.3(?!\\d)|(?<![\\d.])1\\.3(?!\\d)",
+      "cheap|lowest|least"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The graph below shows the price of bananas in four different countries from 1996 to 2004. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "bananas",
+    "banana",
+    "price",
+    "prices",
+    "japan",
+    "france",
+    "germany",
+    "usa",
+    "kg",
+    "kilogram",
+    "dollars"
+   ]
+  },
+  "phrases": [
+   "The line graph compares the price of bananas per kilogram in…",
+   "Overall, prices in Japan were generally the highest and the most changeable.",
+   "…climbed to a peak of $3 in 1998",
+   "France's price was the most stable,…",
+   "Germany showed the most dramatic single change:…",
+   "…the lowest figures of the four countries"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph compares the price of bananas per kilogram in Japan, France, Germany and the USA between 1996 and 2004.\n\nOverall, prices in Japan were generally the highest and the most changeable, while bananas were consistently cheapest in the USA. In all four countries, prices at the end of the period were close to those at the start.\n\nJapan's price began at US$2 per kg in 1996 and climbed to a peak of $3 in 1998. It then fluctuated between $2 and $2.50 for several years, fell to a low of $1.50 in 2003, and returned to $2 in 2004. France's price was the most stable, staying at around $2 for most of the period, with a dip to $1.50 in 1999.\n\nGermany showed the most dramatic single change: its price rose sharply from $1.20 in 1997 to $2.70 in 1998, before falling back to $1.20 the following year. It then rose gradually to $2 in 2002 and finished at about $1.70. In the USA, bananas cost only about $1 to $1.30 throughout, the lowest figures of the four countries.\n\n(181 words)"
+ },
+ {
+  "id": "w1-128",
+  "title": "The line graph below shows the percentage of households in Great Britain by the number of cars they owned, from 1961 to 2001.",
+  "images": [
+   "t1-line-car-ownership.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Households with no car fell from 70% to 10%",
+     "kw": [
+      "no car|without a car",
+      "(?<![\\d.])70(?![\\d]|\\.\\d)",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge"
+     ]
+    },
+    {
+     "label": "One-car households rose to 38% in 1971 and then stayed stable",
+     "kw": [
+      "one car|one-car|1 car",
+      "(?<![\\d.])29(?![\\d]|\\.\\d)",
+      "(?<![\\d.])38(?![\\d]|\\.\\d)",
+      "stable|steady|unchanged|constant|levell|plateau|flat|remained"
+     ]
+    },
+    {
+     "label": "Households with two or more cars rose to 48% and became the largest group",
+     "kw": [
+      "two or more|2 or more|two cars|multi",
+      "(?<![\\d.])30(?![\\d]|\\.\\d)",
+      "(?<![\\d.])48(?![\\d]|\\.\\d)",
+      "largest|most|overt[ao]ok|highest"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph below shows the percentage of households in Great Britain by the number of cars they owned, from 1961 to 2001. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "car",
+    "cars",
+    "ownership",
+    "households",
+    "household",
+    "britain",
+    "percentage",
+    "owned"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the percentage of households in Great Britain that had…",
+   "Overall, car ownership increased significantly.",
+   "In 1961, the majority of households (70%) did not have a car.",
+   "…when it equalled the figure for households with no car",
+   "…this figure tripled to 30% in 1971 and kept rising",
+   "As a result,… overtook one-car households during the 1980s."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the percentage of households in Great Britain that had no car, one car, or two or more cars between 1961 and 2001.\n\nOverall, car ownership increased significantly. The proportion of households without a car fell dramatically, while the share with two or more cars rose steadily to become the largest group by the end of the period.\n\nIn 1961, the majority of households (70%) did not have a car. This figure dropped sharply to 38% in 1971 and continued to decline, falling to just 10% in 2001.\n\nThe proportion of households with one car rose from 29% in 1961 to 38% in 1971, when it equalled the figure for households with no car. It then remained fairly stable at between 36% and 38% for the rest of the period. Meanwhile, households with two or more cars made up only 10% in 1961, but this figure tripled to 30% in 1971 and kept rising, to 40% in 1991 and almost half (48%) in 2001. As a result, households with two or more cars overtook one-car households during the 1980s.\n\n(182 words)"
+ },
+ {
+  "id": "w1-129",
+  "title": "The line graph below shows the percentage of different groups of cinema visitors in a particular country from 1978 to 2008.",
+  "images": [
+   "t1-line-cinema-visitors.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "14-24-year-olds went most often; the over-50s least",
+     "kw": [
+      "14",
+      "50",
+      "(?<![\\d.])90(?![\\d]|\\.\\d)",
+      "(?<![\\d.])40(?![\\d]|\\.\\d)",
+      "most|highest|least|lowest"
+     ]
+    },
+    {
+     "label": "All groups fell sharply in 1988, then recovered by 1998",
+     "kw": [
+      "(?<![\\d.])1,?988(?![\\d]|\\.\\d)",
+      "(?<![\\d.])1,?998(?![\\d]|\\.\\d)",
+      "(?<![\\d.])21(?![\\d]|\\.\\d)",
+      "(?<![\\d.])75(?![\\d]|\\.\\d)",
+      "fell|decrease|declin|drop|went down|downward|plummet|plunge",
+      "recover|rose|increase"
+     ]
+    },
+    {
+     "label": "After 2003 the younger groups fell, but the over-50s rose to 49%",
+     "kw": [
+      "(?<![\\d.])2,?003(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?008(?![\\d]|\\.\\d)",
+      "(?<![\\d.])49(?![\\d]|\\.\\d)",
+      "(?<![\\d.])82(?![\\d]|\\.\\d)",
+      "(?<![\\d.])50(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph below shows the percentage of different groups of cinema visitors in a particular country from 1978 to 2008. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "cinema",
+    "visitors",
+    "age",
+    "groups",
+    "group",
+    "percentage",
+    "country",
+    "aged"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the percentage of people in four age groups who…",
+   "Overall, the youngest group… were the most frequent cinema-goers throughout.",
+   "All four groups saw a sharp fall in 1988, followed by a recovery.",
+   "…with the figure for the oldest group almost halving to 21%",
+   "By 1998, all four groups had recovered to roughly their 1978 levels.",
+   "…whereas the 50-plus group rose to 49%, almost equalling…"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the percentage of people in four age groups who visited the cinema in a particular country between 1978 and 2008.\n\nOverall, the youngest group, aged 14 to 24, were the most frequent cinema-goers throughout, while those aged 50 and over were the least frequent. All four groups saw a sharp fall in 1988, followed by a recovery.\n\nIn 1978, 90% of 14–24-year-olds went to the cinema, compared with 80% of 25–34-year-olds, 60% of 35–49-year-olds and 40% of people aged 50 and over. Ten years later, every group had declined by around 15 to 20 percentage points, with the figure for the oldest group almost halving to 21%.\n\nBy 1998, all four groups had recovered to roughly their 1978 levels, except the 25–34 group, which reached only 70%. The figures then stayed almost unchanged until 2003. Over the final five years, however, attendance fell among the three younger groups, to 82%, 65% and 50% respectively, whereas the 50-plus group rose to 49%, almost equalling the 35–49 group.\n\n(170 words)"
+ },
+ {
+  "id": "w1-130",
+  "title": "The line graph below shows the average monthly temperatures in three major cities.",
+  "images": [
+   "t1-line-city-temperatures.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Dubai is the hottest all year, peaking at about 36°C in August",
+     "kw": [
+      "dubai",
+      "(?<![\\d.])36(?![\\d]|\\.\\d)",
+      "august|aug",
+      "(?<![\\d.])19(?![\\d]|\\.\\d)",
+      "hottest|highest|warmest"
+     ]
+    },
+    {
+     "label": "Paris has the same pattern but is much colder (5°C to 20°C)",
+     "kw": [
+      "paris",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "july|summer",
+      "similar|same pattern|coldest|lowest"
+     ]
+    },
+    {
+     "label": "Sydney has the opposite pattern, with its lowest temperature (about 13°C) in July",
+     "kw": [
+      "sydney",
+      "opposite|reverse|contrast",
+      "(?<![\\d.])13(?![\\d]|\\.\\d)",
+      "(?<![\\d.])24(?![\\d]|\\.\\d)|(?<![\\d.])23(?![\\d]|\\.\\d)",
+      "december|january"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph below shows the average monthly temperatures in three major cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "temperature",
+    "temperatures",
+    "monthly",
+    "average",
+    "cities",
+    "city",
+    "paris",
+    "dubai",
+    "sydney",
+    "month"
+   ]
+  },
+  "phrases": [
+   "The line graph compares the average monthly temperatures in…",
+   "Overall, Dubai is the hottest of the three cities all year round.",
+   "…whereas Sydney shows the opposite pattern",
+   "…rises steadily to a peak of about 36°C in August",
+   "Paris shows a similar curve but at a much lower level.",
+   "As a result, Sydney is warmer than Paris from October to May."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph compares the average monthly temperatures in Paris, Dubai and Sydney over a year.\n\nOverall, Dubai is the hottest of the three cities all year round, and Paris is generally the coldest. Paris and Dubai follow the same pattern, with their highest temperatures in July and August, whereas Sydney shows the opposite pattern, being warmest in December and January.\n\nDubai's temperature starts at about 19°C in January and rises steadily to a peak of about 36°C in August. It then falls to around 21–22°C in December. Paris shows a similar curve but at a much lower level: from about 5°C in January, it climbs to a high of 20°C in July and August, before dropping back to 5°C in December.\n\nSydney is warmest at the start and end of the year, at about 23–24°C. Its temperature falls gradually to a low of about 13°C in July and then rises again. As a result, Sydney is warmer than Paris from October to May but colder from June to August, when the two cities' patterns are reversed.\n\n(185 words)"
+ },
+ {
+  "id": "w1-131",
+  "title": "The line graph below gives information about U.S. government spending on research between 1980 and 2008.",
+  "images": [
+   "t1-line-us-research-spending.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Health spending rose dramatically to a peak of $22 billion in 2004",
+     "kw": [
+      "health",
+      "(?<![\\d.])8(?![\\d]|\\.\\d)",
+      "(?<![\\d.])22(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?004(?![\\d]|\\.\\d)",
+      "(?<![\\d.])18(?![\\d]|\\.\\d)",
+      "peak|highest|maximum|top"
+     ]
+    },
+    {
+     "label": "Space rose to over $9 billion; energy stayed near $5 billion with brief rises",
+     "kw": [
+      "space",
+      "energy",
+      "(?<![\\d.])5(?![\\d]|\\.\\d)",
+      "(?<![\\d.])9(?![\\d]|\\.\\d)|(?<![\\d.])9\\.3(?!\\d)",
+      "(?<![\\d.])8(?![\\d]|\\.\\d)|(?<![\\d.])7\\.5(?!\\d)"
+     ]
+    },
+    {
+     "label": "General science was the lowest but doubled, to about $5 billion",
+     "kw": [
+      "general science|science",
+      "(?<![\\d.])2\\.6(?!\\d)",
+      "doubl",
+      "least|lowest|smallest"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph below gives information about U.S. government spending on research between 1980 and 2008. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "research",
+    "spending",
+    "government",
+    "us",
+    "health",
+    "space",
+    "energy",
+    "science",
+    "billion",
+    "dollars"
+   ]
+  },
+  "phrases": [
+   "The line graph shows how much the US government spent on research in…",
+   "Overall, spending on health research rose dramatically and was the largest category.",
+   "After a small dip to $7 billion in 1984,…",
+   "…then jumped to a peak of $22 billion in 2004",
+   "…with brief rises to $8 billion in 1996",
+   "…but its budget doubled from $2.6 billion to just over $5 billion"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows how much the US government spent on research in five areas between 1980 and 2008.\n\nOverall, spending on health research rose dramatically and was the largest category throughout the period. Spending on space and general science also increased, whereas the other categories ended close to where they began.\n\nHealth research received about $8 billion in 1980, slightly more than any other area. After a small dip to $7 billion in 1984, it rose steadily to $16.5 billion in 2000 and then jumped to a peak of $22 billion in 2004, before falling back to $18 billion in 2008.\n\nSpending on space research fell from $6 billion to $5 billion in the early 1980s, but then grew gradually to over $9 billion by 2008. Energy spending stayed at about $5 billion for most of the period, with brief rises to $8 billion in 1996 and $7.5 billion in 2008. General science received the least money in most years, but its budget doubled from $2.6 billion to just over $5 billion. Finally, spending on other areas fluctuated between $5 billion and $8 billion, ending at about $5 billion.\n\n(190 words)"
+ },
+ {
+  "id": "w1-132",
+  "title": "The line graphs below show global population trends as a percentage from 1950 to 2040.",
+  "images": [
+   "t1-line-population-trends.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "The total rises steadily from about 11% to 44%, driven by urban growth (6% to 37%)",
+     "kw": [
+      "total",
+      "urban",
+      "(?<![\\d.])11(?![\\d]|\\.\\d)",
+      "(?<![\\d.])44(?![\\d]|\\.\\d)",
+      "(?<![\\d.])37(?![\\d]|\\.\\d)",
+      "rose|increase|grew|climb|went up|upward|growth"
+     ]
+    },
+    {
+     "label": "The rural figure stays almost flat (3-6%)",
+     "kw": [
+      "rural",
+      "stable|steady|unchanged|constant|levell|plateau|flat|remained",
+      "(?<![\\d.])6(?![\\d]|\\.\\d)",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "The 15-65 group rises to 35%, while the under-15 and over-65 groups stay low",
+     "kw": [
+      "15",
+      "65",
+      "(?<![\\d.])35(?![\\d]|\\.\\d)",
+      "(?<![\\d.])22(?![\\d]|\\.\\d)",
+      "stable|steady|unchanged|constant|levell|plateau|flat|remained|low|little"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graphs below show global population trends as a percentage from 1950 to 2040. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "population",
+    "global",
+    "urban",
+    "rural",
+    "total",
+    "age",
+    "structure",
+    "percentage",
+    "groups",
+    "working"
+   ]
+  },
+  "phrases": [
+   "The two line graphs show…: the first compares…, and the second shows…",
+   "Overall, the total population is expected to rise steadily.",
+   "…this growth comes almost entirely from urban areas",
+   "…and then accelerating to a forecast 37% in 2040",
+   "By contrast, the rural figure remained almost flat.",
+   "…increasing only slightly towards the end"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe two line graphs show global population trends from 1950 to 2040 as percentages: the first compares urban and rural populations with the total, and the second shows the age structure of the population.\n\nOverall, the total population is expected to rise steadily, and this growth comes almost entirely from urban areas and from people of working age (15–65). The rural population and the two other age groups change very little.\n\nIn the first graph, the total figure grew from about 11% in 1950 to 28% in 2000, and it is projected to reach 44% in 2040. The urban population followed a similar upward path, rising from 6% to 18% over the first fifty years and then accelerating to a forecast 37% in 2040. By contrast, the rural figure remained almost flat, at between 3% and 6% throughout.\n\nThe second graph shows a similar pattern. The 15–65 age group rose from 6% in 1950 to 22% in 2000 and is expected to reach 35% by 2040. Meanwhile, the under-15 and over-65 groups stayed at around 2–6% for the whole period, increasing only slightly towards the end.\n\n(186 words)"
+ },
+ {
+  "id": "w1-133",
+  "title": "The line graph below shows people's level of satisfaction with the health care system in four countries in 1991, 1998 and 2007.",
+  "images": [
+   "t1-line-healthcare-satisfaction.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Canada changed dramatically: 55% in 1991, 20% in 1998, 40% in 2007",
+     "kw": [
+      "canada",
+      "(?<![\\d.])55(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "(?<![\\d.])40(?![\\d]|\\.\\d)",
+      "plummet|plunge|fell|drop|dramatic"
+     ]
+    },
+    {
+     "label": "The Netherlands stayed high (47-48%) and was highest in 1998 and 2007",
+     "kw": [
+      "netherlands|dutch",
+      "(?<![\\d.])47(?![\\d]|\\.\\d)",
+      "(?<![\\d.])48(?![\\d]|\\.\\d)",
+      "(?<![\\d.])43(?![\\d]|\\.\\d)",
+      "highest|most"
+     ]
+    },
+    {
+     "label": "The UK rose slightly (23% to 29%); the US stayed lowest (10% to 13%)",
+     "kw": [
+      "uk|united kingdom|britain",
+      "us\\b|usa|united states|america",
+      "(?<![\\d.])23(?![\\d]|\\.\\d)",
+      "(?<![\\d.])29(?![\\d]|\\.\\d)",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)",
+      "(?<![\\d.])13(?![\\d]|\\.\\d)"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph below shows people's level of satisfaction with the health care system in four countries in 1991, 1998 and 2007. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "satisfaction",
+    "satisfied",
+    "health",
+    "care",
+    "system",
+    "canada",
+    "uk",
+    "netherlands",
+    "us",
+    "percentage",
+    "countries"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the percentage of people in… who were satisfied with…",
+   "Overall, Canada saw the most dramatic changes, while…",
+   "…but this figure plummeted to just 20% in 1998",
+   "By 2007, however, it had recovered to 40%.",
+   "…overtaking Canada in 1998 before falling behind it again",
+   "…remaining less than a third of the Dutch figure in 2007"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the percentage of people in Canada, the UK, the Netherlands and the US who were satisfied with their health care system in 1991, 1998 and 2007.\n\nOverall, Canada saw the most dramatic changes, while satisfaction in the other three countries changed only slightly. Throughout the period, the US had by far the lowest level of satisfaction.\n\nIn 1991, Canadians were the most satisfied, at about 55%, but this figure plummeted to just 20% in 1998, the second-lowest figure that year. By 2007, however, it had recovered to 40%, putting Canada back in second place.\n\nThe Netherlands had the second-highest level in 1991, at around 47%, and became the most satisfied country in 1998, at 48%. It then dipped slightly to 43% in 2007, which was still the highest figure. Satisfaction in the UK rose steadily, from 23% to 29% over the period, overtaking Canada in 1998 before falling behind it again. Finally, US satisfaction increased only marginally, from about 10% to 13%, remaining less than a third of the Dutch figure in 2007.\n\n(177 words)"
+ },
+ {
+  "id": "w1-134",
+  "title": "The line graph gives data about the number of users of five different communication services worldwide from 1998 to 2008.",
+  "images": [
+   "t1-line-communication-services.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Line graph",
+  "check": {
+   "bullets": [
+    {
+     "label": "Cellular phone use soared from about 4 to 65, overtaking landlines in 2002",
+     "kw": [
+      "cellular|mobile phone|cell",
+      "(?<![\\d.])4(?![\\d]|\\.\\d)",
+      "(?<![\\d.])65(?![\\d]|\\.\\d)",
+      "(?<![\\d.])2,?002(?![\\d]|\\.\\d)",
+      "overt[ao]ok|overtak|exceed|surpass|caught up|same level|equal|soar|dramatic"
+     ]
+    },
+    {
+     "label": "Landline use stayed fairly stable (15 to about 20); internet rose to about 21",
+     "kw": [
+      "landline",
+      "internet",
+      "(?<![\\d.])15(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)|(?<![\\d.])19(?![\\d]|\\.\\d)",
+      "(?<![\\d.])21(?![\\d]|\\.\\d)"
+     ]
+    },
+    {
+     "label": "Fixed and mobile broadband stayed very low (about 3 by 2008)",
+     "kw": [
+      "broadband",
+      "(?<![\\d.])3(?![\\d]|\\.\\d)|(?<![\\d.])3\\.5(?!\\d)",
+      "(?<![\\d.])2,?004(?![\\d]|\\.\\d)",
+      "low|few|non-existent|small"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "prompt": "The line graph gives data about the number of users of five different communication services worldwide from 1998 to 2008. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "communication",
+    "services",
+    "users",
+    "landline",
+    "internet",
+    "cellular",
+    "phone",
+    "broadband",
+    "mobile",
+    "fixed",
+    "worldwide"
+   ]
+  },
+  "phrases": [
+   "The line graph shows the number of users of five communication services worldwide…",
+   "Overall, the use of all five services increased, but cellular phone service grew by far the most dramatically.",
+   "…overtaking landlines in 2002 at about 17",
+   "It then accelerated, reaching… and soaring to…",
+   "…more than three times the landline figure",
+   "…were almost non-existent until 2004"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the number of users of five communication services worldwide from 1998 to 2008. No units are given on the graph.\n\nOverall, the use of all five services increased, but cellular phone service grew by far the most dramatically and became the most popular service. Landline use remained relatively stable, while broadband services were still used by very few people in 2008.\n\nIn 1998, landline service was the most widely used, at about 15 units, compared with only around 4 for cellular phones and 3 for the internet. Cellular phone use rose steadily, overtaking landlines in 2002 at about 17. It then accelerated, reaching about 42 in 2006 and soaring to around 65 in 2008, more than three times the landline figure.\n\nLandline use, meanwhile, increased only slightly to a peak of 20 in 2006 and then dipped to 19. Internet use grew gradually to about 11 in 2004 before rising sharply to 19 in 2006 and 21 in 2008, overtaking landlines in around 2007. Both fixed and mobile broadband were almost non-existent until 2004 and reached only about 3 to 3.5 by 2008.\n\n(187 words)"
  }
 ]
