@@ -1,3 +1,4 @@
+import ProcessVocab from "@/components/practice/ProcessVocab";
 import { notFound } from "next/navigation";
 import { cookies } from "next/headers";
 import WritingDesk from "@/components/practice/WritingDesk";
@@ -67,6 +68,7 @@ export default async function WritingTaskPage({ params, searchParams }: {
         </VideoNote>
       )}
       {vocab && <TopicVocab title={task.title} v={vocab} />}
+      {task.kind === "task1" && task.chartType === "Process diagram" && <ProcessVocab open={false} />}
       <WritingDesk task={isTeacher ? task : forStudent(task)}
         start={q !== undefined && Number(q) >= 0 && Number(q) < (task.prompts?.length ?? 0) ? Math.floor(Number(q)) : undefined} />
 

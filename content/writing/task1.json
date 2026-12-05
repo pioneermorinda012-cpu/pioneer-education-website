@@ -250,7 +250,70 @@
   ],
   "minutes": 20,
   "minWords": 150,
-  "chartType": "Process diagram"
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Cement: limestone and clay crushed into powder, then mixed",
+     "kw": [
+      "limestone",
+      "clay",
+      "crush",
+      "powder",
+      "mix"
+     ]
+    },
+    {
+     "label": "Rotating heater, grinder, cement packed in bags",
+     "kw": [
+      "rotating|heater",
+      "heat",
+      "grind",
+      "bag"
+     ]
+    },
+    {
+     "label": "Concrete: 15% cement, 10% water, 25% sand, 50% gravel in a concrete mixer",
+     "kw": [
+      "(?<![\\d.])15(?![\\d]|\\.\\d)",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)",
+      "(?<![\\d.])25(?![\\d]|\\.\\d)",
+      "(?<![\\d.])50(?![\\d]|\\.\\d)",
+      "gravel",
+      "sand",
+      "concrete mixer|mixer"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagrams below show the stages and equipment used in the cement-making process, and how cement is used to produce concrete for building purposes. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "cement",
+    "concrete",
+    "making",
+    "process",
+    "building",
+    "purposes",
+    "stages",
+    "equipment",
+    "produce"
+   ]
+  },
+  "phrases": [
+   "The diagrams show how… is produced and how it is then used to make…",
+   "Overall, cement production is a five-stage industrial process, whereas making concrete is much simpler.",
+   "…which turns them into a powder",
+   "This powder is then mixed in a mixer before passing into a rotating heater.",
+   "Gravel makes up the largest proportion of the mixture, at 50%,…",
+   "These ingredients are put into a large rotating concrete mixer."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagrams show how cement is produced and how it is then used to make concrete for building purposes.\n\nOverall, cement production is a five-stage industrial process involving several machines, whereas making concrete is much simpler, requiring only the mixing of four ingredients, of which cement is one.\n\nTo make cement, limestone and clay are first crushed together in a crusher, which turns them into a powder. This powder is then mixed in a mixer before passing into a rotating heater, where it is heated to a high temperature. After that, the heated material is ground in a grinder, and the resulting cement is finally packed into bags.\n\nTo produce concrete, cement is combined with water, sand and small stones called gravel. Gravel makes up the largest proportion of the mixture, at 50%, followed by sand at 25% and cement at 15%, while water accounts for 10%. These ingredients are put into a large rotating concrete mixer, which mixes them to produce concrete.\n\n(163 words)\n\n————————————————\nBOOK SAMPLE — written by a candidate who achieved a Band 6 score (Cambridge IELTS 8, Test 3). Printed as in the book, including the candidate's errors. Compare it with the model above.\n\nThe diagrams show the processes and the equipments used to make cement, and how these are used to produce concrete for building purposes.\n\nThe first step in the cement productios is to introduce limestone clay. These materials pass through a crusher that produces a powder. Then this powder goes into a mixer. After this, the product passes to a rotating heater which works with heat. Afterwards, the mixture goes into a ginder where the cement comes out. At the end of the process, the cement is packed in bags.\n\nReferring to the concret production, the process begins with a combination of 15% cement, 10% water, 25% and sand 50% gravel. These four elements are introduced into a concrete mixer.\n\nAs mentioned above, the concrete production takes fewer steps that the cement production; however, it is necessary to use more materials than the latter process in order to obtain the final product.\n\nThe last difference between both processes is that the concrete mixer does not work with heat.\n\n(167 words)\n\nEXAMINER'S COMMENT\nThis answer presents the information in the two diagrams appropriately. The main differences between the two processes are identified in a clear summary, but other important features could be described more fully. The organisation of information is the strongest feature of this script. The description is well organised and there is a smooth progression across the whole answer that is achieved through good use of linkers and referencing phrases. A range of relevant vocabulary is used, although this is not wide and there are some less suitable word choices. There are a few mistakes in spelling, but these do not make the answer difficult to understand. A mix of sentence forms is used and there are some accurate examples of complex structures, but the many short, simple sentences tend to limit the range."
  },
  {
   "id": "w1-42",
@@ -5789,5 +5852,1001 @@
    "…were almost non-existent until 2004"
   ],
   "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe line graph shows the number of users of five communication services worldwide from 1998 to 2008. No units are given on the graph.\n\nOverall, the use of all five services increased, but cellular phone service grew by far the most dramatically and became the most popular service. Landline use remained relatively stable, while broadband services were still used by very few people in 2008.\n\nIn 1998, landline service was the most widely used, at about 15 units, compared with only around 4 for cellular phones and 3 for the internet. Cellular phone use rose steadily, overtaking landlines in 2002 at about 17. It then accelerated, reaching about 42 in 2006 and soaring to around 65 in 2008, more than three times the landline figure.\n\nLandline use, meanwhile, increased only slightly to a peak of 20 in 2006 and then dipped to 19. Internet use grew gradually to about 11 in 2004 before rising sharply to 19 in 2006 and 21 in 2008, overtaking landlines in around 2007. Both fixed and mobile broadband were almost non-existent until 2004 and reached only about 3 to 3.5 by 2008.\n\n(187 words)"
+ },
+ {
+  "id": "w1-135",
+  "title": "The diagram below shows the manufacturing process for making sugar from sugar cane.",
+  "images": [
+   "t1-proc-sugar-cane.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Growing (12–18 months) and harvesting by hand or machine",
+     "kw": [
+      "grow|grown",
+      "(?<![\\d.])12(?![\\d]|\\.\\d)",
+      "(?<![\\d.])18(?![\\d]|\\.\\d)",
+      "harvest",
+      "hand|manual",
+      "machine|vehicle"
+     ]
+    },
+    {
+     "label": "Crushing the cane and purifying the juice through a limestone filter",
+     "kw": [
+      "crush",
+      "juice",
+      "purif",
+      "limestone",
+      "filter"
+     ]
+    },
+    {
+     "label": "Evaporator makes syrup; centrifuge separates crystals; drying and cooling",
+     "kw": [
+      "evaporat",
+      "syrup",
+      "centrifuge",
+      "crystal",
+      "dr(y|ied)",
+      "cool"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows the manufacturing process for making sugar from sugar cane. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "sugar",
+    "cane",
+    "canes",
+    "process",
+    "manufacturing",
+    "making",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram illustrates the stages involved in producing… from…",
+   "Overall, the process consists of seven stages, beginning with… and ending with…",
+   "…which is by far the longest stage",
+   "The harvested cane is then crushed in order to extract the juice.",
+   "…after which it is heated in an evaporator, where it becomes a thick syrup",
+   "Finally, the crystals are dried and cooled."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram illustrates the stages involved in producing sugar from sugar cane.\n\nOverall, the process consists of seven stages, beginning with the growing and harvesting of the cane and ending with the drying and cooling of sugar crystals. The first two stages take place in the fields, while the remaining five are carried out by machines.\n\nFirst, sugar cane is grown for between 12 and 18 months, which is by far the longest stage. Once it is mature, it is harvested, either by hand or by machine. The harvested cane is then crushed in order to extract the juice.\n\nNext, the juice is purified by passing it through a limestone filter, after which it is heated in an evaporator, where it becomes a thick syrup. In the following stage, the syrup is put into a centrifuge, which separates the sugar crystals from the remaining syrup. Finally, the crystals are dried and cooled, producing sugar that is ready for use.\n\n(159 words)\n\n————————————————\nBOOK SAMPLE — written by a candidate who achieved a Band 6.0 score (Cambridge IELTS, Test 2). Printed as in the book, including the candidate's errors. Compare it with the model above.\n\nThe diagram illustrates the process by which sugar is produced from sugar cane. The process consists of seven steps of various time length, starting by farming sugar canes and ending by dry sugar ready to use.\n\nFirst, sugarcane is farmed and nurished for a period of 12 to 18 months, which is the longest step in the whole process. Second, sugar cane get harvested by the means of two ways, either manually or using specialized vehicles. Third, the harvested sugar cane go through the step of crushing, resulting in liquid form called juice.\n\nThe fourth step involves purifying the juice through Limestone filters. The purified juice now goes through the fifth step, which put it under extreme heat to allow it to evaporate to get syrup out from it. Then the syrup is centrifuged to separate sugar crystals from syrup. Once that happend the sugar is taken into the last phase of drying and cooling, which finalise the process and produce ready-to-use sugar that is packed and ready for sale.\n\n(170 words)\n\nEXAMINER'S COMMENT\nThere is an overview presented in the first paragraph which summarises the process into the farming stages and the drying stages. This summary could be more detailed, e.g. farming, crushing, separating and drying stages. The ideas are presented in three paragraphs and follow the logical sequence of the process. Cohesive devices are basic [First | Second | Third | fourth] and there is some repetition, but there is a clear progression.\nSpelling is generally accurate and the vocabulary conveys the message well, with some range [the longest step | specialized vehicles | liquid]. Grammatical range is weaker and there are a number of errors [get harvested / is harvested] including third-person endings [go through / goes through | put / puts].\nThis response could be improved by a more detailed overview and more accuracy in grammatical structures."
+ },
+ {
+  "id": "w1-136",
+  "title": "The diagram below shows the process for recycling plastic bottles.",
+  "images": [
+   "t1-proc-plastic-bottles.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Collection in bins, transport by truck and sorting at the recycling centre",
+     "kw": [
+      "bin",
+      "collect",
+      "truck|lorry",
+      "recycling cent",
+      "sort"
+     ]
+    },
+    {
+     "label": "Compressing into blocks, crushing and washing",
+     "kw": [
+      "compress",
+      "block",
+      "crush",
+      "wash"
+     ]
+    },
+    {
+     "label": "Pellets heated into raw material, made into new products — and the cycle repeats",
+     "kw": [
+      "pellet",
+      "heat",
+      "raw material",
+      "product",
+      "cycle|again|once more"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows the process for recycling plastic bottles. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "plastic",
+    "bottles",
+    "bottle",
+    "recycling",
+    "recycled",
+    "process",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram shows how… are recycled.",
+   "Overall, the process is a cycle of nine stages, in which…",
+   "The process begins when used plastic bottles are put into recycling bins.",
+   "After sorting, the bottles are compressed into blocks,…",
+   "…these pellets are heated to form a raw material",
+   "Once these products have been used, they can be collected and recycled again."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram shows how plastic bottles are recycled.\n\nOverall, the process is a cycle of nine stages, in which used bottles are collected, sorted and broken down, turned into raw material, and finally made into new products, which can themselves be recycled.\n\nThe process begins when used plastic bottles are put into recycling bins. They are then collected by a truck and taken to a recycling centre, where they are sorted by hand. After sorting, the bottles are compressed into blocks, which are then crushed into small pieces and washed.\n\nIn the next stage, the clean plastic pieces are made into pellets, and these pellets are heated to form a raw material. This raw material is then used to produce a range of new products, such as bottles and other containers, clothing and bags. Once these products have been used, they can be collected and recycled again, so the cycle begins once more.\n\n(153 words)\n\n————————————————\nBOOK SAMPLE — written by a candidate who achieved a Band 5.5 score (Cambridge IELTS, Test 4). Printed as in the book, including the candidate's errors. Compare it with the model above.\n\nPlastic bottles are one of the most materials used in the world, and recycling is a really important subject to try to minimize the waste.\n\nAround the streets, in front off houses and restaurants is possible to see some bins, to collect organic and recycle waste. The yellow in is the correct one to trash recycle things, such as plastic bottles. After trashed, a truck collects at least once a week and leave in a specific place to separate what is recycleble and what is not. For that reason, is really important to separate before trash, this means someone will not spend to many time separating.\n\nRecycling is a big process, after separated the waste should be compressing in blocks to facilitat the crushing and washing process, that should be done because to many durty come with the bottles and crushing it makes easier to produce a new material.\n\nCrushed, washed and then going to the production of plastic pellets, it is can be finally heated to form a raw material.\n\nBut what can be produced using recycled bottles? New bottles, containers, bags, T-shirts, pen, toys and to many other things.\n\nSearching, it is possible to see how big is the waste problem around the world and how not to many governments invests in this situation. Starting into the houses, avoiding to use plastics in excess and separating the correct things in the correct bins, is a good way to keep the environment safe.\n\n(244 words)\n\nEXAMINER'S COMMENT\nIn this process task, the response includes an introduction and covers the main stages of the recycling process. However, there is significant irrelevant detail included, e.g. in the last paragraph, which reduces the score.\nThe stages are set out in order and there is good overall progression with some effective linking devices [such as | For that reason] and cohesion [what is … what is not | that] but the errors reduce the band score here. The candidate tends to use lists rather than a full range of cohesive devices.\nVocabulary is adequate with some original vocabulary [minimize the waste | separated | containers | environment]; however, much is taken directly from the task [compressing | to form a raw material]. There are errors in spelling [in / bin | durty / dirty] but they do not reduce communication.\nGrammatical structures are limited and level of error is high [after separated / after separating | should be compressing / should be compressed | it is can be / it can be]. For a higher score, improved accuracy is needed.\nThe score for this response could be improved by including a summary of the main stages of the process, e.g. plastic bottles are collected, sorted, broken down and made into new products."
+ },
+ {
+  "id": "w1-137",
+  "title": "The diagram below shows how instant noodles are manufactured.",
+  "images": [
+   "t1-proc-instant-noodles.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Flour stored in silos, then mixed with water and oil",
+     "kw": [
+      "flour",
+      "silo",
+      "mix",
+      "water",
+      "oil"
+     ]
+    },
+    {
+     "label": "Dough rolled into sheets, cut into strips and formed into discs",
+     "kw": [
+      "dough",
+      "roll",
+      "sheet",
+      "strip",
+      "disc"
+     ]
+    },
+    {
+     "label": "Cooked in oil and dried, put in cups with vegetables and spices, labelled and sealed",
+     "kw": [
+      "cook",
+      "dr(y|ied)",
+      "cup",
+      "vegetable|spice",
+      "label",
+      "seal"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows how instant noodles are manufactured. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "instant",
+    "noodles",
+    "manufactured",
+    "manufacturing",
+    "process",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram illustrates how… are manufactured.",
+   "Overall, there are eight stages in the process, starting with… and ending with…",
+   "It is then fed into a mixer, where it is combined with…",
+   "…which flatten it into sheets",
+   "After that, the strips are formed into round noodle discs,…",
+   "Finally, labels are put on the cups and the cups are sealed."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram illustrates how instant noodles are manufactured.\n\nOverall, there are eight stages in the process, all carried out along a single production line, starting with the storage of flour and ending with the labelling and sealing of cups of noodles, which are then ready to be sent to shops.\n\nFirst, flour is delivered by truck and stored in silos. It is then fed into a mixer, where it is combined with water and oil to make dough. In the third stage, the dough is passed through rollers, which flatten it into thin sheets, and these sheets are then cut into long, narrow strips.\n\nAfter that, the strips are formed into round noodle discs, which are cooked in oil and then dried. In the seventh stage, the dried discs are placed in cups, and vegetables and spices are added. Finally, labels are put on the cups and the cups are sealed, completing the process.\n\n(154 words)\n\n————————————————\nBOOK SAMPLE — written by a candidate who achieved a Band 6.5 score (Cambridge IELTS 15, Test 3). Printed as in the book, including the candidate's errors. Compare it with the model above.\n\nThe given scheme explains the process of instant noodles production. Moreover it reveals how this product appears on super market shelves. In general, there are eight stages of manufacturing before the final product is being delivered to the store.\n\nThe first operation consists of putting flour into storage silos. Then the flour is mixed with some other ingredients into dough in a special machine. The substance is further stretched into sheets which a cut into thin strips during the fourth stage. The following operation involves the strips too. At this moment the noodles are formed into discs. After that the round-shaped figures are cooked in oil and dried. The seventh stage consists of placing the product into cups and adding some vegetables and spices to it. The final part of production process is mainly about the packaging. At this moment freshly printed lables are added to the cups which are sealed after that. As soon as the product (instant noodles) is ready to leave the factory, it is shipped to a shopping facility.\n\nOverall, it takes a considerably long time for a product to get to a super market.\n\n(189 words)\n\nEXAMINER'S COMMENT\nThis response addresses the task fully and provides a description for each stage of the process, along with supporting details. A stronger overview would help to raise the overall score. Information is logically organised and the reader is guided through the answer by a range of cohesive devices [Moreover | In general | The first operation | Then | further | too | At this moment | After that | The seventh stage | The final part | Overall]. There is also use of reference [this] and substitution [product] to add variety to the description. There is some flexibility in the use of vocabulary [Labelling + sealing → lables / labels are added to the cups which are sealed] and there is good use of less common items [The substance | round-shaped figures | the product | packaging]. There is a variety of complex structures used and most of these are accurate: there is an error in line 6 [which a cut / which are cut]."
+ },
+ {
+  "id": "w1-138",
+  "title": "The diagram below shows how electricity is generated in a hydroelectric power station.",
+  "images": [
+   "t1-proc-hydroelectric-station.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Day: intake open, water flows from the high-level reservoir through the turbines",
+     "kw": [
+      "day",
+      "intake",
+      "open",
+      "high-level|high level",
+      "reservoir",
+      "flow"
+     ]
+    },
+    {
+     "label": "Turbines drive the generator; electricity goes to the national grid",
+     "kw": [
+      "turbine",
+      "generat",
+      "power line",
+      "national grid|grid"
+     ]
+    },
+    {
+     "label": "Night: intake closed, turbines pump water back up to the high-level reservoir",
+     "kw": [
+      "night",
+      "clos",
+      "pump",
+      "low-level|low level",
+      "revers"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows how electricity is generated in a hydroelectric power station. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "electricity",
+    "hydroelectric",
+    "power",
+    "station",
+    "generated",
+    "water",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram shows how… generates electricity, and how it operates differently during the day and at night.",
+   "Overall, the system uses two reservoirs at different heights.",
+   "During the day, the intake at the base of the dam is open, allowing water to flow…",
+   "There, the force of the water drives reversible turbines, which operate a generator.",
+   "At night, the intake is closed and the process is reversed.",
+   "…where it is stored until it is needed to generate electricity again"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram shows how a hydroelectric power station generates electricity, and how it operates differently during the day and at night.\n\nOverall, the system uses two reservoirs at different heights. During the day, water flows downhill to generate electricity, while at night the same turbines are used to pump the water back up, so that the process can be repeated the following day.\n\nRiver water is stored in a high-level reservoir behind a dam. During the day, the intake at the base of the dam is open, allowing water to flow down to the power station. There, the force of the water drives reversible turbines, which operate a generator. The electricity produced is then carried by power lines to the national grid. After passing through the turbines, the water flows into a low-level reservoir.\n\nAt night, the intake is closed and the process is reversed. The reversible turbines pump water from the low-level reservoir back up into the high-level reservoir, where it is stored until it is needed to generate electricity again the next day.\n\n(175 words)\n\n————————————————\nBOOK SAMPLE — written by a candidate who achieved a Band 6.0 score (Cambridge IELTS 14, Test 3). Printed as in the book, including the candidate's errors. Compare it with the model above.\n\nA hydroelectric power station can generate electric power by using the energy of water flowing from high level to low level. It works different functions in day and night.\n\nIn the day time, water in the high-level reservoir go through the intake under the dam which is only open in day time. Then the water flow into the power station in which there is a generator. The generator is operated by a reversible turbines that can transfer the water flowing force to the mechanical force which is the power of the generator. The generated electricity then goes to the national grid through the power lines.\n\nOn the other hand in the night time, the power station works in a reversed way. It pumps water from the low-level reservoir to high-level reservoir to provide the enough water for day time's work. The water is pumped by the same reversible turbines from low-level reservoir. So the power station actually consumes energy at night. But that is in order to generate more power in the day time.\n\nIn a conclusion, a hydroelectric power station can generate power is based on the differce heighth of water level. In day time, it uses the natural water energy. Meanwhile in the night, it transfers the water to create and store the energy for the next day.\n\n(220 words)\n\nEXAMINER'S COMMENT\nThe answer covers the key features of the process and provides an overview of this process in the final paragraph. The detail is not always clear, but the key features are adequately highlighted. Information is arranged coherently and there is a clear overall progression. Cohesive devices are used to signal different stages of the process [Then | On the other hand | So | In a conclusion | Meanwhile], and there is some use of pronouns for reference [It | which | that]. The range of vocabulary is adequate for the task [energy | operated by | transfer | mechanical], in spite of some errors in word form [a reversed way] and spelling [differce heighth]. There is a mix of simple and complex sentence forms and grammatical control is generally adequate, though there are some errors in the use of articles."
+ },
+ {
+  "id": "w1-139",
+  "title": "The diagram below shows how geothermal energy is used to produce electricity.",
+  "images": [
+   "t1-proc-geothermal.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Cold water pumped down the injection well, 4.5 km deep",
+     "kw": [
+      "cold water",
+      "pump",
+      "injection",
+      "4\\.5",
+      "down"
+     ]
+    },
+    {
+     "label": "Water heated by hot rocks in the geothermal zone and pumped up the production well",
+     "kw": [
+      "hot rock|geothermal zone",
+      "heat",
+      "hot water",
+      "production well",
+      "up"
+     ]
+    },
+    {
+     "label": "Condenser makes steam, which turns the turbine and drives the generator",
+     "kw": [
+      "condenser",
+      "steam",
+      "turbine",
+      "generator",
+      "electricity"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows how geothermal energy is used to produce electricity. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "geothermal",
+    "energy",
+    "electricity",
+    "power",
+    "plant",
+    "produce",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram illustrates how a geothermal power plant uses heat from underground to…",
+   "Overall, the process involves five main stages, in which…",
+   "First, cold water is pumped down an injection well to a depth of 4.5 kilometres.",
+   "At the bottom, the water flows through…, where it is heated.",
+   "This steam is used to power a turbine, which in turn drives a generator.",
+   "Finally, the electricity is carried away by power lines."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram illustrates how a geothermal power plant uses heat from underground to produce electricity.\n\nOverall, the process involves five main stages, in which cold water is pumped deep underground, heated by hot rocks, brought back to the surface and turned into steam, which then drives a turbine and a generator.\n\nFirst, cold water is pumped down an injection well to a depth of 4.5 kilometres. At the bottom, the water flows through a geothermal zone of hot rocks, where it is heated. The hot water is then pumped back up to the surface through a second well, known as the production well.\n\nAt the surface, the hot water passes into a condenser, where it is turned into steam. This steam is used to power a turbine, which in turn drives a generator. Finally, the electricity produced by the generator is carried away by power lines to be distributed for use.\n\n(151 words)"
+ },
+ {
+  "id": "w1-140",
+  "title": "The flowchart below shows the process involved in completing the work experience requirement for university students.",
+  "images": [
+   "t1-proc-work-experience.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Application: choose workplaces, arrange interviews, apply; approval by a professor",
+     "kw": [
+      "application|apply",
+      "workplace",
+      "interview",
+      "acceptance letter",
+      "professor",
+      "approv"
+     ]
+    },
+    {
+     "label": "Schedule: at least 10 hours a week for 20 weeks; weekly reports every Friday",
+     "kw": [
+      "schedule",
+      "(?<![\\d.])10(?![\\d]|\\.\\d)",
+      "(?<![\\d.])20(?![\\d]|\\.\\d)",
+      "week",
+      "report",
+      "friday"
+     ]
+    },
+    {
+     "label": "Evaluation meeting with the supervisor; final report before the last week of spring term",
+     "kw": [
+      "evaluat",
+      "supervisor",
+      "final report",
+      "spring",
+      "credit"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "natural": true,
+   "prompt": "The flowchart below shows the process involved in completing the work experience requirement for university students. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "work",
+    "experience",
+    "requirement",
+    "university",
+    "students",
+    "student",
+    "flowchart",
+    "process"
+   ]
+  },
+  "phrases": [
+   "The flowchart presents the steps that… must complete in order to…",
+   "As the flowchart shows, there are six steps, starting with… and ending with…",
+   "The next step is approval: when the student receives…, he or she must…",
+   "After that, the student is required to…",
+   "In the final step, the student must submit…",
+   "With the submission of this report, the requirement is fulfilled."
+  ],
+  "sampleText": "SAMPLE ANSWER (from the Pioneer handout; corrected to match the flowchart, and grammar fixed)\n\nThe flowchart presents the steps that university students must complete in order to fulfil their work experience requirement. As the flowchart shows, there are six steps, starting with the application and ending with the submission of the final report, after which the student is awarded the necessary credits.\n\nThe first step is the application, in which a student chooses potential workplaces from an approved list, arranges interviews and submits applications to the places he or she is interested in. The next step is approval: when the student receives an acceptance letter, he or she must submit it to a professor for approval. After that, the student is required to arrange a schedule to work a minimum of 10 hours per week over 20 weeks. In the fourth stage, the student has to complete a weekly report form and submit it to the professor every Friday.\n\nIn the evaluation step, the student takes part in an evaluation meeting with the work supervisor during the final week of work, and the supervisor then submits an evaluation form. In the final step, the student must submit the final report before the last week of the spring term. With the submission of this report, the work experience requirement is fulfilled.\n\n(206 words)"
+ },
+ {
+  "id": "w1-141",
+  "title": "The diagrams below show the life cycle of the silkworm and the stages in the production of silk cloth.",
+  "images": [
+   "t1-proc-silkworm-1.png",
+   "t1-proc-silkworm-2.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Eggs hatch into larvae after about 10 days; larvae eat mulberry leaves for 4–6 weeks",
+     "kw": [
+      "egg",
+      "\\b(ten|10)\\b",
+      "larva",
+      "mulberry",
+      "\\b(four|4)\\b",
+      "\\b(six|6)\\b"
+     ]
+    },
+    {
+     "label": "Silk thread spun into a cocoon (3–8 days); moth emerges after 16 days",
+     "kw": [
+      "thread",
+      "cocoon",
+      "\\b(three|3)\\b",
+      "\\b(eight|8)\\b",
+      "\\b(16|sixteen)\\b",
+      "moth"
+     ]
+    },
+    {
+     "label": "Cloth: select, boil, unwind (300–900 m), twist, dye, weave",
+     "kw": [
+      "select",
+      "boil",
+      "unwind|unwound",
+      "(?<![\\d.])300(?![\\d]|\\.\\d)",
+      "(?<![\\d.])900(?![\\d]|\\.\\d)",
+      "twist",
+      "dye",
+      "weav|wove"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "natural": true,
+   "prompt": "The diagrams below show the life cycle of the silkworm and the stages in the production of silk cloth. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "silkworm",
+    "silk",
+    "cloth",
+    "life",
+    "cycle",
+    "production",
+    "stages",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagrams show the life cycle of… and the stages involved in producing…",
+   "Overall, the silkworm passes through four main stages, from egg to adult moth,…",
+   "The life cycle begins when a moth lays eggs, which hatch into larvae after about ten days.",
+   "Over the next three to eight days, each larva spins this thread around itself to form a cocoon.",
+   "…and the cycle starts again when it lays eggs",
+   "To produce silk cloth, suitable cocoons are first selected and then boiled in water."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagrams show the life cycle of the silkworm and the stages involved in producing silk cloth.\n\nOverall, the silkworm passes through four main stages, from egg to adult moth, over a period of roughly two to two and a half months, while silk cloth is made from the cocoons in a five-stage process that ends with weaving.\n\nThe life cycle begins when a moth lays eggs, which hatch into larvae after about ten days. The larvae feed on mulberry leaves for four to six weeks, growing steadily, and then begin to produce silk thread. Over the next three to eight days, each larva spins this thread around itself to form a cocoon. After about 16 days inside the cocoon, an adult moth emerges, and the cycle starts again when it lays eggs.\n\nTo produce silk cloth, suitable cocoons are first selected and then boiled in water. Next, the silk thread is unwound from each cocoon, producing a single thread between 300 and 900 metres long. The thread is then twisted and can be dyed, before finally being woven into cloth.\n\n(181 words)"
+ },
+ {
+  "id": "w1-142",
+  "title": "The diagram below shows the life cycle of a salmon, from egg to adult fish.",
+  "images": [
+   "t1-proc-salmon-estuary.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "River: eggs incubated, emergence and freshwater rearing",
+     "kw": [
+      "river",
+      "egg",
+      "incubat",
+      "emerge",
+      "freshwater|fresh water"
+     ]
+    },
+    {
+     "label": "Estuary rearing, then migration to the ocean",
+     "kw": [
+      "estuar",
+      "rear",
+      "migrat",
+      "ocean|sea"
+     ]
+    },
+    {
+     "label": "Growth and maturation in the ocean, then migration back to spawn — the cycle repeats",
+     "kw": [
+      "grow",
+      "matur|adult",
+      "spawn",
+      "cycle|again|anew"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "natural": true,
+   "prompt": "The diagram below shows the life cycle of a salmon, from egg to adult fish. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "salmon",
+    "fish",
+    "life",
+    "cycle",
+    "egg",
+    "adult",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram displays the life cycle of…, from birth to maturity.",
+   "Overall, salmon spend time in three distinct locations during the cycle,…",
+   "The initial stage of the cycle takes place in rivers, where…",
+   "Then, at some point in their development, the fish swim downstream to…",
+   "Following the estuary rearing period, the maturing salmon migrate to the ocean.",
+   "…and the life cycle of the next generation begins anew"
+  ],
+  "sampleText": "SAMPLE ANSWER — Sample Band 9 (from the Pioneer handout; one slip corrected: \"grownup salmons\" → \"grown-up salmon\")\n\nThe provided diagram displays the life cycle of a salmon fish dividing it into different stages, from birth to maturity.\n\nOverall, a salmon fish goes through six main phases to mature adult from the hatching period. Salmon spend time in three distinct locations during the cycle, moving from river to estuary to ocean and then back upstream.\n\nThe initial stage of salmon's growth cycle takes place in rivers, where the adult fish lay and incubate their eggs. After emerging from eggs, the infant salmon spend their next stage being reared in freshwater. Then, at some point in their development, the fish swim downstream to river estuaries where rearing continues.\n\nFollowing the estuary rearing period, the maturing salmon migrate to the ocean. Eventually, they grow into fully mature adults who are then ready to procreate for the propagation of the species. Finally, grown-up salmon move to spawning areas of rivers to lay eggs and the life cycle of the next generation begins anew.\n\n(162 words)\n\nNote: \"six main phases\" is the writer's own grouping of the stages on the diagram; any clear grouping is acceptable if you say how many stages there are."
+ },
+ {
+  "id": "w1-143",
+  "title": "The diagram below shows the procedure for university entry for high school graduates.",
+  "images": [
+   "t1-proc-university-entry.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "High school degree, download and complete the application form, send to admin",
+     "kw": [
+      "high school",
+      "application",
+      "download|website",
+      "admin"
+     ]
+    },
+    {
+     "label": "Reply after 2 weeks: rejection (alternative course or cancel) or provisional acceptance (more documents)",
+     "kw": [
+      "two weeks|2 weeks",
+      "reject",
+      "alternative|different course",
+      "cancel",
+      "provisional",
+      "document"
+     ]
+    },
+    {
+     "label": "Acceptance: complete enrolment, select subject, register with the dean, enter university",
+     "kw": [
+      "accept",
+      "enrol",
+      "subject",
+      "dean",
+      "enter"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "natural": true,
+   "prompt": "The diagram below shows the procedure for university entry for high school graduates. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "university",
+    "entry",
+    "high",
+    "school",
+    "graduates",
+    "procedure",
+    "flowchart",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The flowchart illustrates the steps that… needs to follow to…",
+   "…and the route depends on the reply from the admin office",
+   "Applicants receive a reply two weeks later, and this reply is…",
+   "Candidates who are rejected can either… or…",
+   "On the other hand, a provisional acceptance means that…",
+   "When all these steps are completed, the candidate is ready to enter university."
+  ],
+  "sampleText": "SAMPLE ANSWER (Model Answer 3 from the Pioneer handout; grammar corrected and the missing documentation step added)\n\nThe flowchart illustrates the steps that a high school graduate needs to follow to be admitted to university. As can be seen, there are various steps that a high school graduate has to go through to be accepted as a university student, and the route depends on the reply from the admin office.\n\nOnce students complete high school, they need to fill in an application form, which can be downloaded from the university website. Candidates then send the application to the admin office. Applicants receive a reply two weeks later, and this reply is a rejection, an acceptance or a provisional acceptance.\n\nCandidates who are rejected can either apply for an alternative course or cancel their application. On the other hand, a provisional acceptance means that more documentation is required, which the applicant must compile and send back to the admin office. When a candidate receives a full acceptance and completes enrolment, he or she needs to select a subject and then register with the dean. When all these steps are completed, the candidate is ready to enter university.\n\n(179 words)"
+ },
+ {
+  "id": "w1-144",
+  "title": "The diagram below explains the process of making wood pellets, used to heat buildings.",
+  "images": [
+   "t1-proc-wood-pellets.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Sawdust arrives from the sawmill and is hammered into fibres in a hammer mill",
+     "kw": [
+      "sawdust",
+      "sawmill",
+      "hammer",
+      "fib(er|re)"
+     ]
+    },
+    {
+     "label": "Fibres dampened with steam and forced through holes in a pellet machine",
+     "kw": [
+      "damp",
+      "steam",
+      "forc",
+      "hole",
+      "pellet machine"
+     ]
+    },
+    {
+     "label": "Pellets cooled, dust vacuumed off, packed into 18-kilo bags",
+     "kw": [
+      "cool",
+      "vacuum",
+      "dust",
+      "pack",
+      "(?<![\\d.])18(?![\\d]|\\.\\d)",
+      "bag"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below explains the process of making wood pellets, used to heat buildings. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "wood",
+    "pellets",
+    "pellet",
+    "heat",
+    "buildings",
+    "making",
+    "process",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "Wood pellets are… They are made from…",
+   "The manufacturing process takes several steps and uses several different machines.",
+   "When the sawdust arrives from the sawmill, it is put into the hammer mill.",
+   "This machine forms the damp fibres into pellets by forcing them through holes.",
+   "After the pellets come out of the machine, they are cooled.",
+   "Finally, the finished pellets are packed into 18-kilo bags."
+  ],
+  "sampleText": "MODEL ANSWER (from the book, as printed)\n\nWood pellets are a type of fuel used for heating buildings. They are made from sawdust. The manufacturing process takes several steps and uses several different types of machines.\n\nThe first machine that is used is the hammer mill. When the sawdust arrives from the sawmill, it is put into the hammer mill. There, the sawdust is hammered into fibers. The fibers are all the same length. The fibers are then dampened with steam, and they are ready for the next machine. It is called the pellet machine. This machine forms the damp fibers into pellets by forcing them through holes.\n\nAfter the pellets come out of the machine, they are cooled. The cool pellets are vacuumed to remove the loose dust. Finally, the finished pellets are packed into 18-kilo (40-pound) bags. They are then ready for sale. They can be burned in either a pellet stove or a pellet furnace to heat any kind of building.\n\n(157 words)"
+ },
+ {
+  "id": "w1-145",
+  "title": "The diagram below explains the process of recycling plastic bottles for new uses.",
+  "images": [
+   "t1-proc-plastic-reclaimer.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Recycling centre: bottles separated from glass and metal, sorted by colour",
+     "kw": [
+      "recycling cent",
+      "separat",
+      "glass|metal",
+      "colou?r",
+      "sort"
+     ]
+    },
+    {
+     "label": "Pressed into bales of about 7,000 bottles and taken to the reclaimer",
+     "kw": [
+      "bale",
+      "7,?000",
+      "reclaimer",
+      "transport|taken|truck"
+     ]
+    },
+    {
+     "label": "Reclaimer: bale breaker, shredded into flakes, washed, melted, extruder, pellets, new products",
+     "kw": [
+      "shred",
+      "flake",
+      "wash|clean",
+      "melt",
+      "extruder",
+      "pellet",
+      "carpet|clothing|container"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below explains the process of recycling plastic bottles for new uses. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "plastic",
+    "bottles",
+    "bottle",
+    "recycling",
+    "uses",
+    "process",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "… can be recycled into…, which can then be made into…",
+   "The process begins at… and continues at…",
+   "Then the plastic is sorted by colour and each colour is pressed into a bale.",
+   "There a machine called a bale breaker breaks up the bales,…",
+   "Then they are melted and put through a machine called an extruder.",
+   "These pellets are used as the material for manufacturing…"
+  ],
+  "sampleText": "MODEL ANSWER (from the book, as printed)\n\nPlastic bottles can be recycled into plastic pellets, which can then be made into new products. The process begins at the recycling center and continues at the reclaimer.\n\nAt the recycling center, plastic bottles are separated from other containers, such as glass jars and bottles and metal cans. Then the plastic is sorted by color and each separate color is pressed into a bale. Each bale is made up of about 7,000 plastic bottles. From the recycling center, the plastic bales are transported to the reclaimer. There a machine called a bale breaker breaks up the bales of bottles, and then the plastic is shredded into flakes. The flakes are cleaned. Then they are melted and put through a machine called an extruder. From there, the plastic is formed into pellets. These pellets are used as the material for manufacturing fiber that is, in turn, used to make carpets and clothing. They can also be used to make nonfood containers and other products.\n\n(163 words)"
+ },
+ {
+  "id": "w1-146",
+  "title": "The diagram below shows the process for making a water clock.",
+  "images": [
+   "t1-proc-water-clock.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Equipment: two plastic bottles on a stand, tape, glue and a straw",
+     "kw": [
+      "bottle",
+      "stand",
+      "tape",
+      "glue",
+      "straw"
+     ]
+    },
+    {
+     "label": "Tap on, hole covered, top bottle filled to overflow; level kept constant",
+     "kw": [
+      "tap",
+      "finger|cover",
+      "hole",
+      "overflow",
+      "level",
+      "constant"
+     ]
+    },
+    {
+     "label": "Finger removed, levels marked each minute, emptied and repeated for timing",
+     "kw": [
+      "remov|away",
+      "minute",
+      "mark",
+      "empt",
+      "repeat",
+      "tim"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows the process for making a water clock. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "water",
+    "clock",
+    "making",
+    "build",
+    "process",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram explains how to build… and how it is used to…",
+   "Overall, the clock consists of…, and making and using it involves seven simple stages.",
+   "A plastic bottle with a small hole in its base is taped to a stand,…",
+   "To use the clock, the tap is first turned on while…",
+   "…which keeps the water level constant",
+   "Finally, the bottle is emptied and the process is repeated."
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram explains how to build a water clock and how it is used to measure time.\n\nOverall, the clock consists of two plastic bottles fixed to a stand, and making and using it involves seven simple stages, from turning on a tap to timing activities.\n\nThe equipment is simple. A plastic bottle with a small hole in its base is taped to a stand, and a straw is glued into its side near the top. A second bottle, with its neck cut off, is placed below it on the base of the stand.\n\nTo use the clock, the tap is first turned on while the hole in the top bottle is covered with a finger. The top bottle is filled until water overflows through the straw, which keeps the water level constant. The finger is then removed from the hole, so that water drips steadily into the lower bottle. Next, the level of the water in the lower bottle is marked every minute. Finally, the bottle is emptied and the process is repeated, and the marks can then be used for timing things.\n\n(184 words)"
+ },
+ {
+  "id": "w1-147",
+  "title": "The diagram below shows how drinking water is made using solar power.",
+  "images": [
+   "t1-proc-solar-water.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Solar panel and solar controller send electricity to the pump",
+     "kw": [
+      "solar panel|panel",
+      "sun",
+      "controller",
+      "electricity",
+      "pump"
+     ]
+    },
+    {
+     "label": "Water pumped up through a pipe to the water filter",
+     "kw": [
+      "pump",
+      "pipe",
+      "filter",
+      "clean"
+     ]
+    },
+    {
+     "label": "Stored as drinkable water in a raised tank; released by a tap into a movable container",
+     "kw": [
+      "tank",
+      "platform",
+      "drinkable|drinking",
+      "tap",
+      "container"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below shows how drinking water is made using solar power. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "drinking",
+    "water",
+    "solar",
+    "power",
+    "made",
+    "using",
+    "process",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram shows how… is used to produce…",
+   "Overall, the system consists of…, and the process involves…",
+   "First, energy from the sun is collected by a solar panel and passed to…",
+   "Powered by this electricity, the pump draws the water up through a pipe to…",
+   "The filtered water then flows into a large tank,…",
+   "…from which it can be carried away and used"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram shows how solar power is used to produce drinking water.\n\nOverall, the system consists of a solar panel, a pump, a water filter and a storage tank, and the process involves pumping water up from a source, filtering it and storing it until it is needed.\n\nFirst, energy from the sun is collected by a solar panel and passed to a solar controller, which sends electricity down to a pump placed in a container of water. Powered by this electricity, the pump draws the water up through a pipe to a water filter, where it is cleaned.\n\nThe filtered water then flows into a large tank that stands on a wooden platform, and it is stored there as drinkable water. Because the tank is raised, the water can be released through a tap near the bottom of the tank into a movable container, from which it can be carried away and used.\n\n(154 words)"
+ },
+ {
+  "id": "w1-148",
+  "title": "The diagram below describes the structure of a home smokery and how it works.",
+  "images": [
+   "t1-proc-home-smokery.png"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "chartType": "Process diagram",
+  "check": {
+   "bullets": [
+    {
+     "label": "Fresh air enters an underground chamber under a sloping lid",
+     "kw": [
+      "fresh air",
+      "air",
+      "lid",
+      "underground|below ground|ground level",
+      "chamber|pit"
+     ]
+    },
+    {
+     "label": "Air feeds the burning logs in the second chamber, producing smoke",
+     "kw": [
+      "log",
+      "fire|burn",
+      "smoke",
+      "oxygen|air"
+     ]
+    },
+    {
+     "label": "Smoke rises through a pipe into the box above ground, where the food hangs",
+     "kw": [
+      "pipe",
+      "box",
+      "above ground|ground level",
+      "hang|hung",
+      "fish|food"
+     ]
+    }
+   ],
+   "greetRe": "",
+   "greetShow": "",
+   "closeRe": "",
+   "closeShow": "",
+   "tone": "formal",
+   "academic": true,
+   "process": true,
+   "prompt": "The diagram below describes the structure of a home smokery and how it works. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+   "topic": [
+    "smokery",
+    "home",
+    "structure",
+    "works",
+    "smoke",
+    "food",
+    "diagram"
+   ]
+  },
+  "phrases": [
+   "The diagram illustrates the structure of… and how it is used to…",
+   "Overall, the smokery is made up of three connected parts:…",
+   "The first part is an underground chamber covered with a sloping lid,…",
+   "The fresh air supplies oxygen to the fire, so that…",
+   "The smoke then travels up a sloping pipe into…",
+   "…and it is gradually smoked as the smoke rises and fills the box"
+  ],
+  "sampleText": "MODEL ANSWER (written for Pioneer Education)\n\nThe diagram illustrates the structure of a home smokery and how it is used to smoke food.\n\nOverall, the smokery is made up of three connected parts: an air chamber and a fire pit, both built below ground level, and a smoking box above the ground. Air flows through the system from one end to the other, carrying smoke to the food.\n\nThe first part is an underground chamber covered with a sloping lid, through which fresh air enters. The air then flows along a passage at the bottom into the second chamber, which also has a lid and contains burning logs. The fresh air supplies oxygen to the fire, so that the logs keep burning and produce smoke.\n\nThe smoke then travels up a sloping pipe into the final part, a box built above ground level. Inside this box, food such as fish is hung from a rail, and it is gradually smoked as the smoke rises and fills the box.\n\n(162 words)"
  }
 ]

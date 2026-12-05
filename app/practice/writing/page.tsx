@@ -1,3 +1,4 @@
+import ProcessVocab from "@/components/practice/ProcessVocab";
 import Link from "next/link";
 import { getWriting, CHART_TYPES, ESSAY_TYPES } from "@/lib/writing";
 import { requireStudent } from "@/lib/guard";
@@ -128,6 +129,8 @@ export default async function WritingLibrary({
           </div>
         );
       })()}
+
+      {kind === "task1" && picked === "Process diagram" && <ProcessVocab />}
 
       {kind === "task2" && (
         <VideoNote url={TASK2_STRUCTURE_VIDEO} label="▶ Watch">
