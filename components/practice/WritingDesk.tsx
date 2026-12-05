@@ -42,6 +42,8 @@ export default function WritingDesk({ task, start }: { task: WritingTask; start?
   const [saved, setSaved] = useState<"" | "saving" | "saved" | "failed" | "off" | "setup">("");
   const [saveWhy, setSaveWhy] = useState("");
   const [elapsedAtFinish, setElapsedAtFinish] = useState(0);
+  /* Academic Task 1: the model answer, fetched only after "I have finished". */
+  const [sample, setSample] = useState<Sample>(null);
   const box = useRef<HTMLTextAreaElement>(null);
 
   /* bring back an unfinished draft. A draft on a different question of this
@@ -83,6 +85,21 @@ export default function WritingDesk({ task, start }: { task: WritingTask; start?
     setDone(result);
     window.scrollTo({ top: 0, behavior: "smooth" });
 
+    if (task.kind === "task1") {
+      setSample({ state: "loading" });
+      fetch("/api/practice/writing/sample", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ task_id: task.id, body: text }),
+      })
+        .then((r) => r.json().catch(() => ({})))
+        .then((d) => setSample(
+          d.ok ? { state: "ok", text: String(d.text ?? ""), images: Array.isArray(d.images) ? d.images : [] }
+          : d.reason === "too short" ? { state: "short", need: Number(d.need) || 80 }
+          : null))
+        .catch(() => setSample(null));
+    }
+
     setSaved("saving");
     fetch("/api/practice/writing", {
       method: "POST",
@@ -106,7 +123,7 @@ export default function WritingDesk({ task, start }: { task: WritingTask; start?
   }, [text, task, left, chosen, router]);
 
   const restart = () => {
-    setDone(null); setText(""); setLeft(task.minutes * 60); setRunning(false);
+    setDone(null); setText(""); setLeft(task.minutes * 60); setRunning(false); setSample(null);
     savedId.current = undefined; setSaved("");
     try { window.localStorage.removeItem(store); } catch { /* fine */ }
     box.current?.focus();
@@ -146,7 +163,7 @@ export default function WritingDesk({ task, start }: { task: WritingTask; start?
         </div>
       )}
 
-      {done && <Report done={done} elapsed={elapsedAtFinish} restart={restart} phrases={task.phrases} letter={!!task.check && task.kind === "gt1"} report={!!task.check && task.kind === "task1"} saved={saved} why={saveWhy} />}
+      {done && <Report done={done} elapsed={elapsedAtFinish} restart={restart} phrases={task.phrases} letter={!!task.check && task.kind === "gt1"} report={!!task.check && task.kind === "task1"} saved={saved} why={saveWhy} sample={sample} />}
 
       {/* Task 1 Academic: the chart sits beside the answer box, as it does on
           the computer-delivered test, so a student never scrolls away from the
@@ -248,9 +265,15 @@ export default function WritingDesk({ task, start }: { task: WritingTask; start?
   );
 }
 
-function Report({ done, elapsed, restart, phrases, letter, report, saved, why }: {
+type Sample =
+  | null
+  | { state: "loading" }
+  | { state: "short"; need: number }
+  | { state: "ok"; text: string; images: string[] };
+
+function Report({ done, elapsed, restart, phrases, letter, report, saved, why, sample }: {
   done: Score; elapsed: number; restart: () => void; phrases?: string[]; letter?: boolean; report?: boolean;
-  saved?: "" | "saving" | "saved" | "failed" | "off" | "setup"; why?: string;
+  saved?: "" | "saving" | "saved" | "failed" | "off" | "setup"; why?: string; sample?: Sample;
 }) {
   return (
     <section className="pr-set wr-report">
@@ -308,6 +331,28 @@ function Report({ done, elapsed, restart, phrases, letter, report, saved, why }:
               <ul>{phrases.map((x, i) => <li key={i}>{x}</li>)}</ul>
             </div>
           ) : null}
+
+          {sample?.state === "short" && (
+            <p className="wr-savednote">
+              The model answer opens once you have written a full report — at least {sample.need} words.
+              Write more and press “Check again”.
+            </p>
+          )}
+          {sample?.state === "ok" && (
+            <details className="wr-model wr-model-st">
+              <summary>Model answer — compare it with yours</summary>
+              <p className="pr-note" style={{ marginTop: 8 }}>
+                Look at how it is organised: an introduction in its own words, an overview of the main
+                trends, then the details with figures. Do not copy it — next time, write your own
+                report the same way.
+              </p>
+              {sample.images.map((src) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img key={src} src={`/practice/writing/${src}`} alt="Model answer" className="wr-model-img" />
+              ))}
+              <pre className="wr-model-txt">{sample.text}</pre>
+            </details>
+          )}
 
           <div className="wr-acts">
             <button type="button" className="btn btn-coral" onClick={restart}>Write it again</button>

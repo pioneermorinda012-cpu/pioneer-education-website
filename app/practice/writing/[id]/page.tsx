@@ -77,11 +77,11 @@ export default async function WritingTaskPage({ params, searchParams }: {
 
       {isTeacher && (task.sampleText || task.sampleImages?.length) && (
         <section className="pr-set wr-model">
-          <h2>Model answer — teachers only</h2>
+          <h2>Model answer — teachers</h2>
           <p className="pr-note" style={{ marginTop: 0 }}>
-            Not shown to students on this page. Read it out, pull it apart in class,
-            hand it over after they have written their own — but it never appears
-            beside a blank box.
+            {task.kind === "task1"
+              ? "Students see this only after they press “I have finished” on a full report (80 words or more) — never beside a blank box."
+              : "Not shown to students on this page. Read it out, pull it apart in class, hand it over after they have written their own — but it never appears beside a blank box."}
           </p>
           {task.sampleImages?.map((src) => (
             // eslint-disable-next-line @next/next/no-img-element

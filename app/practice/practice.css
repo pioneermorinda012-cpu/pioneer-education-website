@@ -786,3 +786,5 @@ html:has(.pr-qnav){scroll-padding-top:80px;scroll-padding-bottom:80px}
 .pr-ibox-item button{margin-left:auto;flex-shrink:0;border:0;background:none;color:var(--grey);cursor:pointer;width:26px;height:26px;border-radius:50%}
 .pr-ibox-item button:hover{background:rgba(0,0,0,.06)}
 .pr-icards .pr-hchip b{min-width:26px}
+.wr-model-st { margin-top: 18px; }
+.wr-model-st summary { cursor: pointer; font-family: 'Fraunces', serif; color: var(--navy); font-weight: 700; font-size: 1rem; }
