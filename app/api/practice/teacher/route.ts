@@ -14,6 +14,11 @@ import { hit, peek, visitor, wait } from "@/lib/ratelimit";
 import { markWriting, recentWritings, writingById, writingsForStudent, writingsReady } from "@/lib/writings";
 import { recentShared, sharedReady } from "@/lib/shared-results";
 import {
+  admissionById, admissionForStudent, admissionsError, admissionsReady, deleteAdmission,
+  listAdmissions, updateAdmission,
+} from "@/lib/admissions";
+import { areasForCourse } from "@/lib/access";
+import {
   hashPin, signSession, readSession, TEACHER_COOKIE, type Session,
 } from "@/lib/session";
 
@@ -71,14 +76,29 @@ function conf() {
   return {
     secret: process.env.PRACTICE_SESSION_SECRET ?? "",
     teacherCode: process.env.TEACHER_CODE ?? "",
+    /* Optional. When set, only this code sees full admission forms (date of
+       birth, guardian, address, email); TEACHER_CODE sees the basics. When it
+       is not set, TEACHER_CODE sees everything, as before. */
+    ownerCode: process.env.OWNER_CODE ?? "",
   };
 }
 
-async function signedIn(req: NextRequest): Promise<boolean> {
+async function teacherSession(req: NextRequest): Promise<Session | null> {
   const { secret } = conf();
-  if (!secret) return false;
+  if (!secret) return null;
   const s = await readSession(req.cookies.get(TEACHER_COOKIE)?.value, secret);
-  return Boolean(s && s.role === "teacher");
+  return s && s.role === "teacher" ? s : null;
+}
+
+async function signedIn(req: NextRequest): Promise<boolean> {
+  return Boolean(await teacherSession(req));
+}
+
+/** Full admission details: the owner, or any teacher when no OWNER_CODE is set. */
+async function isOwner(req: NextRequest): Promise<boolean> {
+  const s = await teacherSession(req);
+  if (!s) return false;
+  return !conf().ownerCode || s.owner === true;
 }
 
 /** Is there a teacher session right now, and is the server configured at all? */
@@ -95,7 +115,8 @@ export async function GET(req: NextRequest) {
     });
   }
   if (!(await signedIn(req))) return NextResponse.json({ configured: true, authed: false });
-  const weakCode = teacherCode.length < TEACHER_CODE_MIN;
+  const ownerCode = conf().ownerCode;
+  const weakCode = teacherCode.length < TEACHER_CODE_MIN || (Boolean(ownerCode) && ownerCode.length < TEACHER_CODE_MIN);
 
   /* ?push=1: are practice reminders set up, and how many students have them on? */
   if (req.nextUrl.searchParams.get("push")) {
@@ -109,6 +130,19 @@ export async function GET(req: NextRequest) {
       return NextResponse.json({ configured: true, authed: true, ready: true, missing, devices: subs.length, students: on.size, byGroup });
     } catch (e) {
       return NextResponse.json({ configured: true, authed: true, ready: true, missing, error: String((e as Error).message).slice(0, 200) });
+    }
+  }
+
+  /* ?admissions=1: admission forms, newest first. The owner gets every field;
+     other teachers only what they need to place a student. */
+  if (req.nextUrl.searchParams.get("admissions")) {
+    const owner = await isOwner(req);
+    const ownerCodeSet = Boolean(conf().ownerCode);
+    if (!admissionsReady()) return NextResponse.json({ configured: true, authed: true, owner, ownerCodeSet, admissions: [] });
+    try {
+      return NextResponse.json({ configured: true, authed: true, owner, ownerCodeSet, admissions: await listAdmissions(owner) });
+    } catch (e) {
+      return NextResponse.json({ configured: true, authed: true, owner, ownerCodeSet, admissions: [], error: admissionsError(e) });
     }
   }
 
@@ -161,14 +195,16 @@ export async function GET(req: NextRequest) {
   const who = req.nextUrl.searchParams.get("student");
   try {
     if (who) {
-      const [students, attempts, catalogue, writings] = await Promise.all([
+      const owner = await isOwner(req);
+      const [students, attempts, catalogue, writings, admission] = await Promise.all([
         listStudents(), attemptsForStudent(who), getCatalogue(),
         writingsReady() ? writingsForStudent(who).catch(() => []) : Promise.resolve([]),
+        admissionsReady() ? admissionForStudent(who, owner).catch(() => null) : Promise.resolve(null),
       ]);
       const student = students.find((s) => s.id === who) ?? null;
       const names: Record<string, string> = {};
       for (const c of catalogue) names[c.id] = c.name;
-      return NextResponse.json({ configured: true, authed: true, student, attempts, names, writings });
+      return NextResponse.json({ configured: true, authed: true, student, attempts, names, writings, admission, owner });
     }
     const [students, attempts, catalogue, access, writingRows] = await Promise.all([
       listStudents(), recentAttempts(), getCatalogue(), allAccess().catch(() => ({})),
@@ -201,7 +237,7 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  const { secret, teacherCode } = conf();
+  const { secret, teacherCode, ownerCode } = conf();
   if (!secret || !teacherCode) {
     return NextResponse.json({ error: "The teacher area is not configured yet." }, { status: 503 });
   }
@@ -223,7 +259,8 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: `Too many wrong codes. Teacher sign-in is paused for ${wait(after)}.` },
         { status: 429, headers: { "Retry-After": String(after) } });
     }
-    if (!sameCode(given, teacherCode)) {
+    const asOwner = Boolean(ownerCode) && sameCode(given, ownerCode);
+    if (!asOwner && !sameCode(given, teacherCode)) {
       const [d, a] = await Promise.all([
         hit(deviceKey, TEACHER_DEVICE.windowSec, TEACHER_DEVICE.limit),
         hit("teacher-all", TEACHER_ALL.windowSec, TEACHER_ALL.limit),
@@ -247,7 +284,8 @@ export async function POST(req: NextRequest) {
         `Teacher area sign-in at ${when} from ${who}. If not you, change TEACHER_CODE in Vercel.`);
     }
     const session: Session = {
-      sid: "teacher", code: "TEACHER", name: "Teacher", role: "teacher",
+      sid: "teacher", code: "TEACHER", name: asOwner ? "Owner" : "Teacher", role: "teacher",
+      owner: asOwner || !ownerCode,
       exp: Date.now() + TEACHER_HOURS * 60 * 60 * 1000,
     };
     const res = NextResponse.json({ ok: true });
@@ -352,6 +390,61 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ ok: true });
     }
 
+    /* ---- admission forms ---- */
+    if (action === "admissionApprove") {
+      // makes the student's login from the form, then marks the form approved
+      const id = String(body.id ?? "");
+      const form = await admissionById(id, true);
+      if (!form) return NextResponse.json({ error: "That admission form no longer exists." }, { status: 404 });
+      if (form.status === "approved" && form.student_id) {
+        return NextResponse.json({ error: "This form has already been approved." }, { status: 409 });
+      }
+      if (form.is_minor && !form.guardian_checked && body.guardianChecked !== true) {
+        return NextResponse.json({ error: "This student is under 18. Call the parent or guardian, confirm their consent, and tick “Guardian confirmed” first." }, { status: 400 });
+      }
+      const code = String(body.code ?? "").trim().toUpperCase();
+      const pin = String(body.pin ?? "").trim();
+      if (!/^[A-Z0-9-]{3,20}$/.test(code)) {
+        return NextResponse.json({ error: "Code: letters, numbers and dashes, 3–20 characters." }, { status: 400 });
+      }
+      if (!/^\d{4,8}$/.test(pin)) return NextResponse.json({ error: "PIN must be 4 to 8 digits." }, { status: 400 });
+      const access = cleanAreas(body.access ?? areasForCourse(form.course ?? ""));
+      if (!access.length) return NextResponse.json({ error: "Tick at least one module this login opens." }, { status: 400 });
+      const student = await createStudent({
+        code, full_name: form.full_name, pin_hash: await hashPin(pin),
+        batch: String(body.batch ?? form.timing ?? ""),
+        track: access.includes("gt") && !access.includes("academic") ? "gt" : "academic",
+        email: form.email ?? undefined, phone: form.phone ?? undefined,
+      });
+      let warning: string | undefined;
+      try { await setAccess(student.id, access); }
+      catch (e) { warning = "Login made, but the modules could not be saved: " + String((e as Error).message).slice(0, 120); }
+      await updateAdmission(id, {
+        status: "approved", student_id: student.id, handled_at: new Date().toISOString(),
+        ...(form.is_minor ? { guardian_checked: true } : {}),
+      });
+      return NextResponse.json({ ok: true, student, warning });
+    }
+
+    if (action === "admissionStatus") {
+      const status = String(body.status ?? "");
+      if (!["new", "rejected"].includes(status)) return NextResponse.json({ error: "Bad status." }, { status: 400 });
+      await updateAdmission(String(body.id ?? ""), { status: status as "new" | "rejected", handled_at: status === "new" ? null : new Date().toISOString() });
+      return NextResponse.json({ ok: true });
+    }
+
+    if (action === "admissionGuardian") {
+      await updateAdmission(String(body.id ?? ""), { guardian_checked: Boolean(body.checked) });
+      return NextResponse.json({ ok: true });
+    }
+
+    if (action === "admissionDelete") {
+      // erasing someone's form when they ask — the owner only
+      if (!(await isOwner(req))) return NextResponse.json({ error: "Only the owner can delete admission forms." }, { status: 403 });
+      await deleteAdmission(String(body.id ?? ""));
+      return NextResponse.json({ ok: true });
+    }
+
     if (action === "active") {
       await setStudentActive(String(body.id ?? ""), Boolean(body.active));
       return NextResponse.json({ ok: true });
@@ -395,8 +488,9 @@ export async function POST(req: NextRequest) {
   } catch (e) {
     const msg = String((e as Error).message);
     if (msg.includes("duplicate") || msg.includes("23505")) {
-      return NextResponse.json({ error: "That student code is already in use." }, { status: 409 });
+      return NextResponse.json({ error: msg.includes("email") ? "A student with this email already has an active login." : "That student code is already in use." }, { status: 409 });
     }
+    if (/admissions/.test(msg)) return NextResponse.json({ error: admissionsError(e) }, { status: 500 });
     return NextResponse.json({ error: msg.slice(0, 200) }, { status: 500 });
   }
 

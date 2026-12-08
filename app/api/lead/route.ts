@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { hit, visitor } from "@/lib/ratelimit";
 import { turnstileOk } from "@/lib/turnstile";
+import { admissionsReady, ageOn, saveAdmission } from "@/lib/admissions";
 
 export const runtime = "nodejs";
 
@@ -14,6 +15,10 @@ export const runtime = "nodejs";
  *  - Cloudflare Turnstile, once its keys are set (lib/turnstile.ts);
  *  - at most 8 forms per device per hour;
  *  - every field cut to a sensible length, and a real Indian mobile number.
+ *
+ * Admission forms are also saved to Supabase (lib/admissions.ts) so the
+ * Teacher area can list them; they must carry the privacy consent, and an
+ * under-18 form the guardian's consent too.
  *
  * If the Sheet cannot be reached from here the form is told to send it
  * itself (fallback: true), as it did before, so a real enquiry is never lost.
@@ -54,6 +59,21 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Please complete the quick check (\"I am human\") and try again." }, { status: 400 });
   }
 
+  let saved = false;
+  if (form === "admission") {
+    if (data.consent !== true) {
+      return NextResponse.json({ error: "Please tick the box agreeing to how we use your details." }, { status: 400 });
+    }
+    const age = ageOn(String(data.dob ?? ""));
+    if (age !== null && age < 18 && (data.guardianConsent !== true || !String(data.guardian ?? "").trim())) {
+      return NextResponse.json({ error: "For a student under 18, please enter the parent's or guardian's name and tick the guardian consent box." }, { status: 400 });
+    }
+    if (admissionsReady()) {
+      try { await saveAdmission(data); saved = true; }
+      catch (e) { console.error("admission save", e); }
+    }
+  }
+
   try {
     const res = await fetch(SHEETS[form], {
       method: "POST",
@@ -67,6 +87,8 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true });
   } catch (e) {
     console.error("lead forward", form, e);
+    // already safe in the database: no need for the browser to send it again
+    if (saved) return NextResponse.json({ ok: true });
     return NextResponse.json({ ok: false, fallback: true }, { status: 502 });
   }
 }

@@ -17,6 +17,17 @@ const HEARD_FROM = ["Walk-in / Just passing by", "Instagram", "Facebook", "Whats
 const TIMINGS = ["Morning", "Afternoon", "Evening", "No preference"];
 const PLANS = ["Online Self-Study", "Group Class", "1-to-1 Coaching", "Not decided yet"];
 
+/* Age in whole years today, or null. A student under 18 needs a parent's or
+   guardian's consent (DPDP Act 2023), and the centre confirms it by phone. */
+function ageToday(dob: string): number | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(dob);
+  if (!m) return null;
+  const now = new Date();
+  let age = now.getFullYear() - +m[1];
+  if (now.getMonth() + 1 < +m[2] || (now.getMonth() + 1 === +m[2] && now.getDate() < +m[3])) age--;
+  return age >= 0 && age < 120 ? age : null;
+}
+
 function AdmissionForm() {
   const searchParams = useSearchParams();
   const courseParam = searchParams.get("course");
@@ -35,6 +46,8 @@ function AdmissionForm() {
   const qualificationRef = useRef<HTMLInputElement>(null);
   const heardRef = useRef<HTMLSelectElement>(null);
   const agreeRef = useRef<HTMLInputElement>(null);
+  const guardianOkRef = useRef<HTMLInputElement>(null);
+  const [minor, setMinor] = useState(false);
 
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState<{ name: string; course: string } | null>(null);
@@ -56,11 +69,16 @@ function AdmissionForm() {
     const qualification = qualificationRef.current?.value.trim() || "";
     const heardFrom = heardRef.current?.value || "";
     const agreed = agreeRef.current?.checked || false;
+    const age = ageToday(dob);
+    const isMinor = age !== null && age < 18;
+    const guardianConsent = isMinor ? (guardianOkRef.current?.checked || false) : false;
 
     setError("");
     if (!name) return setError("Please enter the student's full name.");
     if (!/^[6-9]\d{9}$/.test(phone)) return setError("Please enter a valid 10-digit mobile number.");
     if (!course) return setError("Please choose the course being joined.");
+    if (isMinor && !guardian) return setError("The student is under 18 — please enter the parent's or guardian's name.");
+    if (isMinor && !guardianConsent) return setError("The student is under 18 — a parent or guardian needs to tick the consent box.");
     if (!agreed) return setError("Please tick the confirmation box at the bottom before submitting.");
 
     if (TURNSTILE_SITE_KEY && !tsToken) return setError("Please wait a moment for the quick security check above the button, then try again.");
@@ -71,6 +89,7 @@ function AdmissionForm() {
       submittedAt: new Date().toISOString(),
       name, guardian, dob, gender, phone, email, address,
       course, plan, timing, qualification, heardFrom,
+      consent: agreed, guardianConsent,
     }, tsToken, hp, SHEET_URL);
     setSubmitting(false);
     if (problem) return setError(problem);
@@ -141,7 +160,8 @@ function AdmissionForm() {
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12 }}>
                 <div>
                   <label htmlFor="adm-dob">Date of Birth</label>
-                  <input type="date" id="adm-dob" ref={dobRef} />
+                  <input type="date" id="adm-dob" ref={dobRef}
+                    onChange={(e) => { const a = ageToday(e.target.value); setMinor(a !== null && a < 18); }} />
                 </div>
                 <div>
                   <label htmlFor="adm-gender">Gender</label>
@@ -214,9 +234,31 @@ function AdmissionForm() {
                 </div>
               </div>
 
+              <div style={{ background: "#fff", border: "1.5px solid var(--grey-light)", borderRadius: 12, padding: "14px 16px", fontSize: "0.86rem", color: "var(--grey)", lineHeight: 1.6 }}>
+                <b style={{ color: "var(--ink)" }}>How we use these details.</b> Pioneer Education Center uses them only to
+                process this admission, place you in a batch, contact you about your course and create your student login.
+                They are stored securely in our student system and a backup Google Sheet. Only our teachers can see them, and
+                date of birth, guardian, address and email are visible to the centre owner only. We never sell them or use
+                them for advertising. We keep them while you study with us. You can ask us to correct or delete them at any
+                time on WhatsApp +91 73802 61308 or by email to pioneermorinda012@gmail.com. Full details:{" "}
+                <a href="/privacy" target="_blank" rel="noreferrer">Privacy Policy</a>.
+              </div>
+
+              {minor && (
+                <label style={{ display: "flex", alignItems: "flex-start", gap: 10, textTransform: "none", fontWeight: 400, color: "var(--ink)", fontSize: "0.9rem", background: "#fff8ec", border: "1.5px solid #d9780b", borderRadius: 12, padding: "12px 14px" }}>
+                  <input type="checkbox" ref={guardianOkRef} style={{ width: "auto", marginTop: 3 }} />
+                  <span>
+                    <b>Parent / guardian consent (student under 18):</b> I am the student&apos;s parent or legal guardian
+                    named above. I agree to Pioneer Education using these details as described, and I understand the centre
+                    will call me to confirm before the admission is accepted.
+                  </span>
+                </label>
+              )}
+
               <label style={{ display: "flex", alignItems: "flex-start", gap: 10, textTransform: "none", fontWeight: 400, color: "var(--ink)", fontSize: "0.9rem", marginTop: 4 }}>
                 <input type="checkbox" ref={agreeRef} style={{ width: "auto", marginTop: 3 }} />
-                I confirm the details above are correct and I agree to the course and fee terms discussed with Pioneer Education.
+                I confirm the details above are correct, I agree to the course and fee terms discussed with Pioneer Education,
+                and I agree to my details being used as described above.
               </label>
 
               {error && <div style={{ color: "#c0392b", fontSize: "0.9rem", fontWeight: 600 }}>{error}</div>}

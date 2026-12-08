@@ -15,6 +15,9 @@ export type Session = {
   name: string;
   batch?: string;
   role: "student" | "teacher";
+  /** teacher sessions only: signed in with OWNER_CODE (or TEACHER_CODE when no
+   *  OWNER_CODE is set) — sees full admission forms (lib/admissions.ts) */
+  owner?: boolean;
   /** modules this login opens (lib/access.ts); absent means everything */
   access?: ("academic" | "gt" | "english" | "pte" | "german" | "french")[];
   exp: number;      // ms since epoch

@@ -18,7 +18,7 @@ export default async function PteLibrary() {
       </div>
 
       <div className="pr-note">
-        New to PTE? Take the diagnostic first, then practise the question types it shows you are losing marks on.
+        New to PTE? Take the diagnostic first, then read the <b>Syllabus &amp; Beginner&apos;s Guide</b> and practise the question types the diagnostic shows you are losing marks on.
         Each trainer opens full screen — use the <b>← Back to PTE</b> button to come back here.
       </div>
 

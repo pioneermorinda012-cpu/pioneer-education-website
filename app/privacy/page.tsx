@@ -19,7 +19,7 @@
 import type { Metadata } from 'next';
 
 const CONTACT_EMAIL = 'pioneermorinda012@gmail.com';
-const LAST_UPDATED = '7 August 2026';
+const LAST_UPDATED = '8 December 2026';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy — Pioneer Education | Pioneer Education Center',
@@ -141,12 +141,34 @@ export default function PrivacyPolicy() {
         can turn them off at any time in Profile, or in your phone&apos;s settings.
       </p>
 
+      <h2 style={s.h2}>Admission form on this website</h2>
+      <p style={s.p}>
+        When you fill in the admission form at{' '}
+        <a style={s.a} href="/admission">pioneermorinda.com/admission</a>, we collect the
+        details on that form: the student&apos;s name, parent or guardian&apos;s name, date of
+        birth, gender (optional), mobile number, email, address, the course, plan and batch
+        timing chosen, highest qualification and how you heard about us.
+      </p>
+      <ul style={s.ul}>
+        <li style={s.li}><strong style={s.strong}>Why:</strong> only to process the admission, place the student in a batch, contact you about the course and create the student&apos;s practice login.</li>
+        <li style={s.li}><strong style={s.strong}>Where it is kept:</strong> in our student database (Supabase) and a backup Google Sheet, over encrypted connections. These services may store data outside India.</li>
+        <li style={s.li}><strong style={s.strong}>Who can see it:</strong> Pioneer Education Center staff only. Teachers see the name, course, plan, batch timing and phone number; date of birth, guardian, address and email are visible to the centre owner only. Students cannot see any of it.</li>
+        <li style={s.li}><strong style={s.strong}>How long:</strong> while the student studies with us. A form that does not lead to an admission is deleted on request.</li>
+        <li style={s.li}><strong style={s.strong}>Your rights:</strong> you can ask to see, correct or delete these details at any time on WhatsApp <a style={s.a} href="https://wa.me/917380261308">+91 73802 61308</a> or by email to <a style={s.a} href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</li>
+      </ul>
+      <p style={s.p}>
+        <strong style={s.strong}>Students under 18:</strong> a parent or legal guardian must
+        give consent on the form, and we call the parent or guardian to confirm before the
+        admission is accepted.
+      </p>
+
       <h2 style={s.h2}>Children</h2>
       <p style={s.p}>
-        Pioneer Education is intended for adults aged 18 and over. The app is not
+        The Pioneer Education app is intended for adults aged 18 and over. The app is not
         directed to children, and we do not knowingly collect personal information
         from anyone under 18. If you believe someone under 18 has created an
-        account, contact us and we will delete it.
+        account, contact us and we will delete it. Admission to classes at the centre for
+        students under 18 needs a parent or guardian&apos;s consent, as described above.
       </p>
 
       <h2 style={s.h2}>Payments</h2>

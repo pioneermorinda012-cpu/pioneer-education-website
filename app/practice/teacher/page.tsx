@@ -5,6 +5,7 @@ import { feeStatus, needsAttention, feeSummary, whenText } from "@/lib/fees";
 import { byType } from "@/lib/qtypes";
 import SkillCards from "@/components/practice/SkillCards";
 import { summarise } from "@/lib/skill-summary";
+import AdmissionsPanel from "@/components/practice/AdmissionsPanel";
 
 type Student = {
   id: string; code: string; full_name: string;
@@ -82,7 +83,7 @@ export default function TeacherPage() {
   const [q, setQ] = useState("");
   const [until, setUntilMap] = useState<Record<string, Record<string, string>>>({});
   const [editing, setEditing] = useState<{ id: string; areas: string[]; clear: string[] } | null>(null);
-  const [tab, setTab] = useState<"results" | "sent" | "writing" | "people" | "fees">("results");
+  const [tab, setTab] = useState<"results" | "sent" | "writing" | "people" | "fees" | "admissions">("results");
   const [payFor, setPayFor] = useState<{ id: string; areas: string[]; months: 1 | 3 } | null>(null);
   type Sent = { id: string; student_id: string; submitted_at: string; title: string; score: string; name: string; code: string; batch: string | null };
   const [sent, setSent] = useState<Sent[] | null>(null);
@@ -93,7 +94,11 @@ export default function TeacherPage() {
   };
   const [writings, setWritings] = useState<Wr[] | null>(null);
   const [wFilter, setWFilter] = useState<"todo" | "all">("todo");
-  const [open, setOpen] = useState<{ student: Student | null; attempts: Att[]; writings: Wr[] } | null>(null);
+  type AdmInfo = {
+    created_at: string; course: string | null; plan: string | null; timing: string | null; qualification: string | null;
+    is_minor: boolean; guardian_checked: boolean; guardian?: string | null; dob?: string | null; email?: string | null; address?: string | null;
+  };
+  const [open, setOpen] = useState<{ student: Student | null; attempts: Att[]; writings: Wr[]; admission?: AdmInfo | null; owner?: boolean } | null>(null);
   const [err, setErr] = useState("");
   const [busy, setBusy] = useState(false);
 
@@ -214,7 +219,7 @@ export default function TeacherPage() {
     setErr("");
     const res = await fetch(`/api/practice/teacher?student=${encodeURIComponent(s.id)}`, { cache: "no-store" });
     const d = await res.json().catch(() => ({}));
-    setOpen({ student: d.student ?? s, attempts: d.attempts ?? [], writings: d.writings ?? [] });
+    setOpen({ student: d.student ?? s, attempts: d.attempts ?? [], writings: d.writings ?? [], admission: d.admission ?? null, owner: Boolean(d.owner) });
   }
 
   async function toggle(s: Student) {
@@ -388,6 +393,28 @@ export default function TeacherPage() {
           <span className="meta">{st?.code}{st?.batch ? " \u00b7 " + st.batch : ""} · {open.attempts.length} attempt{open.attempts.length === 1 ? "" : "s"}</span>
         </div>
 
+        {open.admission && (
+          <section className="pr-set">
+            <h2>Admission form</h2>
+            <div className="pr-note" style={{ marginTop: 0, lineHeight: 1.7 }}>
+              Sent {shortDate(open.admission.created_at)}
+              {open.admission.course && <> · <b>{open.admission.course}</b></>}
+              {open.admission.plan && <> · {open.admission.plan}</>}
+              {open.admission.timing && <> · {open.admission.timing}</>}
+              {open.admission.qualification && <> · {open.admission.qualification}</>}
+              {open.admission.is_minor && <> · <b>Under 18</b>{open.admission.guardian_checked ? " (guardian confirmed)" : ""}</>}
+              {open.owner ? (
+                <>
+                  {open.admission.guardian && <><br />Parent / guardian: {open.admission.guardian}</>}
+                  {open.admission.dob && <><br />Date of birth: {open.admission.dob}</>}
+                  {open.admission.email && <><br />Email: {open.admission.email}</>}
+                  {open.admission.address && <><br />Address: {open.admission.address}</>}
+                </>
+              ) : <><br /><span style={{ color: "var(--grey)" }}>Other details are visible to the owner only.</span></>}
+            </div>
+          </section>
+        )}
+
         {areas.length > 0 && (
           <section className="pr-set">
             <h2>Bands by skill</h2>
@@ -549,6 +576,8 @@ export default function TeacherPage() {
            style={{ cursor: "pointer" }}>Sent results</a>
         <a onClick={() => setTab("writing")} aria-current={tab === "writing" ? "page" : undefined}
            style={{ cursor: "pointer" }}>Writing to check</a>
+        <a onClick={() => setTab("admissions")} aria-current={tab === "admissions" ? "page" : undefined}
+           style={{ cursor: "pointer" }}>Admissions</a>
         <a onClick={() => setTab("people")} aria-current={tab === "people" ? "page" : undefined}
            style={{ cursor: "pointer" }}>Students</a>
         <a onClick={() => setTab("fees")} aria-current={tab === "fees" ? "page" : undefined}
@@ -675,6 +704,8 @@ export default function TeacherPage() {
           </section>
         </>
       )}
+
+      {tab === "admissions" && <AdmissionsPanel onStudentMade={load} />}
 
       {tab === "sent" && (
         <section className="pr-set">
