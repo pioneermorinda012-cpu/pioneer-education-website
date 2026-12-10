@@ -4,6 +4,7 @@ import { getWriting, CHART_TYPES, ESSAY_TYPES } from "@/lib/writing";
 import { requireStudent } from "@/lib/guard";
 import { WRITING_AREAS } from "@/lib/access";
 import PracticeNav from "@/components/practice/PracticeNav";
+import { WRITING_EXTRAS } from "@/lib/labs";
 import { lessonForType, TASK2_STRUCTURE_VIDEO } from "@/lib/learn";
 import VideoNote from "@/components/practice/VideoNote";
 
@@ -113,6 +114,17 @@ export default async function WritingLibrary({
         <div><b>Writing Lab:</b> GT letters, Academic reports and essays, grammar and vocabulary for Band 7 — unit by unit, with model answers.</div>
         <Link className="btn btn-outline" href="/practice/lab/writing" prefetch={false}>Open the Writing Lab</Link>
       </div>
+
+      {/* The templates and the sentence work behind them. A student who knows
+          what to write still has to know how to shape it. */}
+      {WRITING_EXTRAS.map((x) => (
+        <div className="ln-first" key={x.id}>
+          <div><b>{x.title}:</b> {x.blurb}</div>
+          <Link className="btn btn-outline" href={`/practice/lab/${x.id}`} prefetch={false}>
+            Open the {x.title}
+          </Link>
+        </div>
+      ))}
 
       {/* Learn first: the lesson and video for this chart type, or all of them */}
       {kind === "task1" && (() => {

@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BC Vocabulary Review</title>
+<style>
+:root{
+  --bg:#f6f7fb; --card:#fff; --ink:#15192b; --soft:#5c6480; --line:#e2e6f0;
+  --brand:#1d4ed8; --brand-soft:#eaf0ff; --read:#0e7c66; --read-soft:#e4f5f0;
+  --listen:#9a4b00; --listen-soft:#fdeedd; --good:#117a4b; --bad:#b4231f;
+  --shadow:0 1px 2px rgba(16,22,48,.06),0 8px 24px rgba(16,22,48,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1118; --card:#171c28; --ink:#eef1f8; --soft:#9aa3bd; --line:#2a3245;
+  --brand:#8ab0ff; --brand-soft:#1b2338; --read:#6fd9bd; --read-soft:#13302a;
+  --listen:#f0b277; --listen-soft:#32230f; --good:#67d79b; --bad:#ff8f8a;
+  --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35);
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+header{margin-bottom:18px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);font-weight:700}
+h1{font-size:clamp(22px,4.4vw,32px);margin:.25em 0 .2em;letter-spacing:-.02em}
+.sub{color:var(--soft);font-size:14px;margin:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 14px;background:var(--card);
+ padding:6px;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.tabs button{flex:1 1 auto;min-width:112px;border:0;background:transparent;color:var(--soft);
+ font:inherit;font-weight:650;padding:9px 12px;border-radius:8px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--brand-soft);color:var(--brand)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--soft);font:inherit;
+ font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft);color:var(--brand)}
+.panel[hidden]{display:none}
+.count{color:var(--soft);font-size:13px;margin:0 0 12px}
+.grid{display:grid;gap:10px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;
+ box-shadow:var(--shadow)}
+.w{font-weight:750;letter-spacing:-.01em}
+.d{color:var(--soft);font-size:14px;margin-top:3px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+ padding:2px 7px;border-radius:999px;margin-left:8px;vertical-align:1px}
+.tag.Reading{background:var(--read-soft);color:var(--read)}
+.tag.Listening{background:var(--listen-soft);color:var(--listen)}
+.flipbox{display:flex;flex-direction:column;align-items:center;gap:14px}
+.card{width:100%;max-width:520px;min-height:190px;background:var(--card);border:1px solid var(--line);
+ border-radius:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;
+ align-items:center;justify-content:center;text-align:center;padding:26px 22px;cursor:pointer;
+ user-select:none}
+.card .big{font-size:clamp(22px,5vw,30px);font-weight:750;letter-spacing:-.02em}
+.card .mean{font-size:16px;color:var(--soft);margin-top:10px}
+.hint{color:var(--soft);font-size:12px;margin-top:14px}
+.ctrls{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:650;
+ padding:9px 16px;border-radius:10px;cursor:pointer}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn:disabled{opacity:.45;cursor:default}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;
+ box-shadow:var(--shadow);margin-bottom:12px}
+.qh{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.qw{font-size:19px;font-weight:750;margin:6px 0 12px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;
+ padding:10px 13px;border-radius:10px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,transparent);font-weight:650}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.opt:disabled{cursor:default}
+.score{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;
+ box-shadow:var(--shadow);text-align:center}
+.score .num{font-size:34px;font-weight:800;letter-spacing:-.03em}
+.bar{height:7px;background:var(--line);border-radius:999px;overflow:hidden;margin:14px 0}
+.bar i{display:block;height:100%;background:var(--brand);width:0;transition:width .25s}
+footer{margin-top:34px;color:var(--soft);font-size:12px;text-align:center}
+</style></head><body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Pioneer Education Centre · Morinda</div>
+  <h1>Vocabulary review</h1>
+  <p class="sub">128 words from the BC practice tests — BC Test 1: 29 · BC Test 2: 52 · BC Test 4: 47. Read them after you have finished the test, then check yourself.</p>
+</header>
+
+<div class="tabs" role="tablist">
+  <button role="tab" id="t-list" aria-selected="true" aria-controls="p-list">Word list</button>
+  <button role="tab" id="t-cards" aria-selected="false" aria-controls="p-cards">Flip cards</button>
+  <button role="tab" id="t-quiz" aria-selected="false" aria-controls="p-quiz">Check yourself</button>
+</div>
+
+<div class="filters" id="filters">
+  <span class="sub" style="font-size:13px;font-weight:600">Test</span>
+  <button class="chip" data-f="test" data-v="all" aria-pressed="true">All</button>
+  <button class="chip" data-f="test" data-v="bc1" aria-pressed="false">Test 1</button>
+  <button class="chip" data-f="test" data-v="bc2" aria-pressed="false">Test 2</button>
+  <button class="chip" data-f="test" data-v="bc4" aria-pressed="false">Test 4</button>
+  <span class="sub" style="font-size:13px;font-weight:600;margin-left:10px">Skill</span>
+  <button class="chip" data-f="skill" data-v="all" aria-pressed="true">Both</button>
+  <button class="chip" data-f="skill" data-v="Reading" aria-pressed="false">Reading</button>
+  <button class="chip" data-f="skill" data-v="Listening" aria-pressed="false">Listening</button>
+</div>
+
+<section class="panel" id="p-list" role="tabpanel" aria-labelledby="t-list">
+  <p class="count" id="listCount"></p>
+  <div class="grid" id="list"></div>
+</section>
+
+<section class="panel" id="p-cards" role="tabpanel" aria-labelledby="t-cards" hidden>
+  <div class="flipbox">
+    <div class="card" id="card" tabindex="0" role="button" aria-label="Flip the card">
+      <div class="big" id="cardW"></div>
+      <div class="mean" id="cardD" hidden></div>
+      <div class="hint" id="cardHint">Tap the card to see the meaning</div>
+    </div>
+    <div class="ctrls">
+      <button class="btn" id="prev">&larr; Back</button>
+      <button class="btn" id="flip">Flip</button>
+      <button class="btn primary" id="next">Next &rarr;</button>
+    </div>
+    <p class="count" id="cardCount"></p>
+  </div>
+</section>
+
+<section class="panel" id="p-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
+  <div id="quizArea"></div>
+  <div class="ctrls" style="margin-top:14px">
+    <button class="btn primary" id="newQuiz">New set of 10</button>
+  </div>
+</section>
+
+<footer>Pioneer Education Centre, Morinda · Narinder Singh (TEFL Certified)</footer>
+</div>
+<script>
+var DATA = [{"w": "Accurate", "d": "correct", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Beyond", "d": "further away in the distance", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Bid", "d": "an offer of a particular amount of money for something that is for sale", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Consistency", "d": "the physical nature of a substance, especially a thick liquid, for example by being thick or thin, smooth or lumpy, etc.", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Creatures", "d": "any large or small living thing that can move independently", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Description", "d": "something that tells you what something or someone is like", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Disrupting", "d": "to prevent something, especially a system, process, or event, from continuing as usual or as expected", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Embryo", "d": "an animal that is developing either in its mother's womb or in an egg, or a plant that is developing in a seed", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Enable", "d": "to make someone able to do something, or to make something possible", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Hosting", "d": "the service of providing the computer equipment and software for a website on the internet and making it available for people to see", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Infrastructure", "d": "basic system", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Intensity", "d": "the quality of being felt strongly or having a very strong effect", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Interpretation", "d": "an explanation or opinion of what something means", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Occur", "d": "(especially of accidents and other unexpected events) to happen", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Paradox", "d": "situation or statement that seems impossible or is difficult to understand because it contains two opposite facts or characteristics", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Predator", "d": "an animal that hunts, kills, and eats other animals", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Presence", "d": "the fact that someone or something is in a place", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Reproduce", "d": "to produce a copy of something, or to be copied in a production process", "s": "Reading", "t": "bc1", "tl": "BC Test 1"}, {"w": "Acceptance", "d": "general agreement that something is satisfactory or right, or that someone should be included in a group", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Brief", "d": "lasting only a short time or containing few words", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Decomposed", "d": "to decay, or to cause something to decay", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Documentation", "d": "pieces of paper containing official information", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Drawers", "d": "a box-shaped container, without a top, that is part of a piece of furniture. It slides in and out to open and close and is used for keeping things in", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Essential", "d": "necessary or needed", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Manure", "d": "solid waste from animals, especially horses, that is spread on the land in order to make plants grow well", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Nourished", "d": "to provide people or living things with food in order to make them grow and keep them healthy", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Relevant", "d": "connected with what is happening or being discussed", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Teeming", "d": "If a place is teeming, it is full of people", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Width", "d": "the distance across something from one side to the other", "s": "Listening", "t": "bc1", "tl": "BC Test 1"}, {"w": "Acknowledge", "d": "to admit or recognise", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Adoring", "d": "affection toward someone", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Alienate", "d": "make unwelcome", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Applaud", "d": "to show enjoyment", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Attribute", "d": "quality or characteristics of someone", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Betray", "d": "not loyal", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Blur", "d": "something that you can not see clearly", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Controversial", "d": "causing disagreement", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Discourage", "d": "make someone less confident", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Embrace", "d": "to accept something enthusiastic ally", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Enigma", "d": "something mysterious and seems impossible to understand", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Ethics", "d": "system based on morals", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Folies", "d": "mental disorder", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Foreground", "d": "main part of something", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Forerunner", "d": "a sign of warning", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Integrate", "d": "to mix with something new", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Invaluable", "d": "extremely useful", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Legacy", "d": "property that you receive after the death of someone", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Manipulate", "d": "influence", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Masterwork", "d": "master piece", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Modernist", "d": "something relating to modern thing", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Perception", "d": "a belief or opinion", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Profound", "d": "deep", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Prospective", "d": "people who are expect to buy something", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Recognise", "d": "to know something or someone", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Recommendation", "d": "a suggestion that is good", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Renowned", "d": "famous for something", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Restrain", "d": "to control the action or stop someone to do something", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Trouble", "d": "difficulty", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Unrealistic", "d": "not reasonable", "s": "Reading", "t": "bc2", "tl": "BC Test 2"}, {"w": "Annoying", "d": "to make someone angry", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Concession", "d": "the act of admitting defeat", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Consent", "d": "permission or agreement", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Departure", "d": "the act of leaving a place or job", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Dismissal", "d": "an act in which an emplyer officially make someone leave their job", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Ensure", "d": "to make something certain to happen", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Exhibition", "d": "a collection of things shown publicly", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Expand", "d": "to increase something in size,number or importance", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Feed", "d": "to give food to a person, group, or animal", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Freezing", "d": "extremely cold", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Inaccurate", "d": "not completely correct", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Inspiration", "d": "someone that people admire and want to be like", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Marine", "d": "related to the sea or sea transport", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Previous", "d": "existing before something or someone else", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Region", "d": "a particular area", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Rubbish", "d": "waste material", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Spill", "d": "(cause to) flow, move, fall or spread over the edge", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Stormy", "d": "with strong wind ,heavy rain ,and often thunder and lightning", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Stuck", "d": "to have to deal with someone or something unpleasant because you have no choice or because no one else wants to", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Unfair", "d": "not morally right", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Venue", "d": "the place where meetings happen", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Worst", "d": "bad", "s": "Listening", "t": "bc2", "tl": "BC Test 2"}, {"w": "Accumulation", "d": "an amount of something that has been collected", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Alternatives", "d": "something that is different from something else, especially from what is usual, and offering the possibility of choice", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Aspirin", "d": "a common drug that reduces pain, fever, and swelling", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Assistance", "d": "to take action to help someone or support something", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Averse", "d": "strongly disliking or opposed to", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Depict", "d": "to represent or show something in a picture or story", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Edible", "d": "suitable or safe for eating", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Encounter", "d": "to meet someone unexpectedly", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Evolved", "d": "having developed through a gradual process", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Exacerbate", "d": "to make something that is already bad even worse", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Exalt", "d": "to raise someone to a higher rank or more powerful position", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Exposure", "d": "the fact of experiencing something or being affected by it because of being in a particular situation or place", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Inappropriate", "d": "unsuitable", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Inflammation", "d": "a red, painful, and often swollen areain or on a part of your body", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Mythology", "d": "a popular belief that is probably not true", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Pioneer", "d": "a person who is one of the first people to do something", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Potential", "d": "someone's or something's ability to develop, achieve, or succeed", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Preserved", "d": "to keep something as it is, especiallyin order to prevent it from decaying or being damaged or destroyed", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Privilege", "d": "an advantage that only one person or group of people has, usually because of their position or because they are rich", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Pursuit", "d": "the act of following someone or something to try to catch him, her, or it", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Recover", "d": "to get back something lost or spent", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Reluctant", "d": "not willing to do something and therefore slow to do it", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Remedy", "d": "a successful way of curing an illnessor dealing with a problem or difficulty", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Reveal", "d": "PREVAIL - to allow something to be seen that, until then, had been hidden", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Settler", "d": "a person who arrives, especially from another country, in a new place in order to live there and use the land", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Skull", "d": "the bones of the head that surroundthe brain and give the head its shape", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Soothe", "d": "to make someone feel calm or less worried", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Speculation", "d": "the activity of guessing possible answers to a question without having enough information to be certain", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Staple", "d": "a main product or part of something", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Unconscious", "d": "An unconscious thought or feeling is one that you do not know you have", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Unusual", "d": "different from others of the same type in a way that is surprising, interesting, or attractive", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Victim", "d": "a person who has suffered the effectsof violence or illness or bad luck", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Worship", "d": "to have or show a strong feeling of respect and admiration for God or a god", "s": "Reading", "t": "bc4", "tl": "BC Test 4"}, {"w": "Competitiveness", "d": "the fact of being able to compete successfully with other companies, countries, organizations, etc.", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Culture", "d": "the way of life, especially the general customs and beliefs, of a particular group of people at a particular time", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Disorganised", "d": "badly planned and without order", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Dynamic", "d": "continuously changing or developing", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Effective", "d": "producing the intended results, or (of a person) skilled or able to do something well", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Emphasis on", "d": "the particular importance or attentionthat is given to something", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Innovation", "d": "(the use of) a new idea or method", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Paternalistic", "d": "(of people in authority) making decisions for other people rather than letting them take responsibility for their own lives", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Resident", "d": "living or staying in a place", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Scroll", "d": "a long roll of paper or similar material with usually official writing on it", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Stable", "d": "firmly fixed or not likely to move or change", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Starvation", "d": "the state of having no food for a longperiod, often causing death", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Streams", "d": "to flow somewhere or produce liquid, quickly and in large amounts without stopping", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}, {"w": "Unappealing", "d": "not attractive or interesting", "s": "Listening", "t": "bc4", "tl": "BC Test 4"}];
+var F = {test:'all', skill:'all'};
+var KEY = 'pec_vocab_review';
+
+function esc(s){var d=document.createElement('div'); d.textContent=s; return d.innerHTML;}
+function save(o){try{localStorage.setItem(KEY, JSON.stringify(o));}catch(e){}}
+function load(){try{var r=localStorage.getItem(KEY); return r?JSON.parse(r):null;}catch(e){return null;}}
+
+function view(){
+  return DATA.filter(function(x){
+    return (F.test==='all'||x.t===F.test) && (F.skill==='all'||x.s===F.skill);
+  });
+}
+
+/* ---- word list ---- */
+function drawList(){
+  var v=view(), h='';
+  for(var i=0;i<v.length;i++){
+    h+='<div class="row"><div class="w">'+esc(v[i].w)+
+       '<span class="tag '+v[i].s+'">'+v[i].tl.replace('BC ','')+' · '+v[i].s+'</span></div>'+
+       '<div class="d">'+esc(v[i].d)+'</div></div>';
+  }
+  document.getElementById('list').innerHTML = h ||
+    '<p class="count">No words match this filter.</p>';
+  document.getElementById('listCount').textContent = v.length+' word'+(v.length===1?'':'s');
+}
+
+/* ---- flip cards ---- */
+var ci=0, flipped=false;
+function drawCard(){
+  var v=view();
+  if(!v.length){document.getElementById('cardW').textContent='No words'; 
+    document.getElementById('cardD').hidden=true; document.getElementById('cardCount').textContent=''; return;}
+  if(ci>=v.length) ci=0; if(ci<0) ci=v.length-1;
+  var x=v[ci];
+  document.getElementById('cardW').textContent = flipped ? x.d : x.w;
+  document.getElementById('cardD').hidden = !flipped;
+  document.getElementById('cardD').textContent = flipped ? x.w : '';
+  document.getElementById('cardHint').textContent = flipped
+    ? x.tl+' · '+x.s : 'Tap the card to see the meaning';
+  document.getElementById('cardCount').textContent = (ci+1)+' of '+v.length;
+  save({ci:ci, test:F.test, skill:F.skill});
+}
+function flipCard(){flipped=!flipped; drawCard();}
+document.getElementById('card').addEventListener('click', flipCard);
+document.getElementById('card').addEventListener('keydown', function(e){
+  if(e.key===' '||e.key==='Enter'){e.preventDefault(); flipCard();}});
+document.getElementById('flip').addEventListener('click', flipCard);
+document.getElementById('next').addEventListener('click', function(){ci++; flipped=false; drawCard();});
+document.getElementById('prev').addEventListener('click', function(){ci--; flipped=false; drawCard();});
+
+/* ---- quiz ---- */
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+var quiz=[], answered=0, right=0;
+function buildQuiz(){
+  var v=view();
+  if(v.length<4){document.getElementById('quizArea').innerHTML=
+    '<p class="count">Choose a filter with at least 4 words to make a quiz.</p>'; quiz=[]; return;}
+  var pick=shuffle(v.slice()).slice(0,Math.min(10,v.length));
+  quiz=pick.map(function(x){
+    // distractors come from the same test and skill where possible, so the
+    // choice is a real decision rather than a guess from the topic
+    var pool=v.filter(function(y){return y.d!==x.d && y.s===x.s;});
+    if(pool.length<3) pool=v.filter(function(y){return y.d!==x.d;});
+    var opts=shuffle(pool.slice()).slice(0,3).map(function(y){return y.d;});
+    opts.push(x.d);
+    return {w:x.w, d:x.d, tl:x.tl, s:x.s, opts:shuffle(opts)};
+  });
+  answered=0; right=0; drawQuiz();
+}
+function drawQuiz(){
+  var h='';
+  for(var i=0;i<quiz.length;i++){
+    var q=quiz[i];
+    h+='<div class="q"><div class="qh">Question '+(i+1)+' of '+quiz.length+' · '+esc(q.tl)+'</div>'+
+       '<div class="qw">'+esc(q.w)+'</div><div class="opts">';
+    for(var j=0;j<q.opts.length;j++){
+      h+='<button class="opt" data-q="'+i+'" data-o="'+j+'">'+esc(q.opts[j])+'</button>';
+    }
+    h+='</div></div>';
+  }
+  h+='<div class="score" id="score" hidden><div class="num" id="scoreNum"></div>'+
+     '<div class="bar"><i id="scoreBar"></i></div><div class="sub" id="scoreMsg"></div></div>';
+  document.getElementById('quizArea').innerHTML=h;
+}
+document.getElementById('quizArea').addEventListener('click', function(e){
+  var b=e.target.closest('.opt'); if(!b||b.disabled) return;
+  var q=quiz[+b.dataset.q], chosen=q.opts[+b.dataset.o];
+  var box=b.parentNode, all=box.querySelectorAll('.opt');
+  for(var i=0;i<all.length;i++){
+    all[i].disabled=true;
+    if(q.opts[+all[i].dataset.o]===q.d) all[i].className='opt right';
+  }
+  if(chosen!==q.d) b.className='opt wrong'; else right++;
+  answered++;
+  if(answered===quiz.length){
+    var s=document.getElementById('score');
+    s.hidden=false;
+    document.getElementById('scoreNum').textContent=right+' / '+quiz.length;
+    document.getElementById('scoreBar').style.width=(right/quiz.length*100)+'%';
+    document.getElementById('scoreMsg').textContent = right===quiz.length
+      ? 'All correct. Try another test next.'
+      : 'Go back to the word list for the ones you missed, then run a new set.';
+    s.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }
+});
+document.getElementById('newQuiz').addEventListener('click', buildQuiz);
+
+/* ---- tabs + filters ---- */
+var tabs=[['t-list','p-list'],['t-cards','p-cards'],['t-quiz','p-quiz']];
+tabs.forEach(function(pair){
+  document.getElementById(pair[0]).addEventListener('click', function(){
+    tabs.forEach(function(p){
+      var sel = p[0]===pair[0];
+      document.getElementById(p[0]).setAttribute('aria-selected', sel?'true':'false');
+      document.getElementById(p[1]).hidden = !sel;
+    });
+    save({ci:ci, test:F.test, skill:F.skill, tab:pair[0]});
+  });
+});
+document.getElementById('filters').addEventListener('click', function(e){
+  var b=e.target.closest('.chip'); if(!b) return;
+  var f=b.dataset.f;
+  var sibs=document.querySelectorAll('.chip[data-f="'+f+'"]');
+  for(var i=0;i<sibs.length;i++) sibs[i].setAttribute('aria-pressed', sibs[i]===b?'true':'false');
+  F[f]=b.dataset.v; ci=0; flipped=false;
+  drawList(); drawCard(); buildQuiz();
+});
+
+/* restore after mount, never block the first paint */
+(function(){
+  var st=load();
+  if(st){
+    ['test','skill'].forEach(function(f){
+      if(st[f]){
+        var b=document.querySelector('.chip[data-f="'+f+'"][data-v="'+st[f]+'"]');
+        if(b){ F[f]=st[f];
+          var sibs=document.querySelectorAll('.chip[data-f="'+f+'"]');
+          for(var i=0;i<sibs.length;i++) sibs[i].setAttribute('aria-pressed', sibs[i]===b?'true':'false');
+        }
+      }
+    });
+    if(typeof st.ci==='number') ci=st.ci;
+    if(st.tab){ var t=document.getElementById(st.tab); if(t) t.click(); }
+  }
+  drawList(); drawCard(); buildQuiz();
+})();
+</script></body></html>

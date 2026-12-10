@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sentence Structure for Task 2 — Pioneer Education</title><style>
+:root{--orange:#e8590c;--black:#1b1b1b;--grey:#5c6672;--bg:#f2f4f7;--line:#dde3ea;
+ --navy:#1d3557;--good:#1f8a3b;--bad:#c92a2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--black);line-height:1.65;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:var(--black);color:#fff;padding:13px 20px;border-bottom:4px solid var(--orange);
+ position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;
+ gap:14px;flex-wrap:wrap}
+header .n{font-weight:800;letter-spacing:.5px}header .n span{color:var(--orange)}
+header .s{font-size:.74rem;color:#c9c9c9}
+header .tot{font-size:.8rem;background:#2d2d2d;border-radius:999px;padding:6px 14px;font-weight:700}
+.wrap{max-width:1000px;margin:0 auto;padding:18px 16px 90px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:16px}
+h1{font-size:1.4rem;margin:0 0 8px}
+h2{font-size:1.12rem;margin:0 0 6px;color:var(--navy)}
+h3{font-size:.98rem;margin:20px 0 4px;color:var(--navy)}
+.lede{color:var(--grey);font-size:.94rem;margin:0 0 10px}
+.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 15px;
+ font:700 .84rem/1 inherit;cursor:pointer;color:var(--black)}
+.tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab .tick{color:var(--good);font-weight:800}.tab.on .tick{color:#9fe3b4}
+.pane{display:none}.pane.on{display:block}
+.how{background:#fff8ec;border:1px solid #f0d5b8;border-radius:10px;padding:15px 17px;margin-top:14px}
+.how h4{margin:0 0 7px;font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;color:#9a5b12}
+.how ol{margin:0;padding-left:20px}.how li{margin:5px 0;font-size:.93rem}
+.how b{color:#8a4b06}
+.item{border-top:1px solid var(--line);padding:14px 0}
+.item:first-of-type{border-top:0}
+.item .t{font-weight:800;color:var(--navy);font-size:1rem}
+.verdict{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.7rem;font-weight:800;
+ letter-spacing:.05em;text-transform:uppercase;margin-left:8px;vertical-align:middle}
+.v-yes{background:#e4f5e9;color:var(--good)}
+.v-care{background:#fff3cd;color:#8a6100}
+.v-no{background:#fdecec;color:var(--bad)}
+.item .d{font-size:.92rem;margin-top:3px}
+.eg{background:#fafbfc;border-left:3px solid var(--orange);border-radius:0 7px 7px 0;
+ padding:8px 12px;margin:8px 0 0;font-size:.92rem}
+.eg i{color:var(--grey);font-style:italic}
+.note{background:#eef3fa;border:1px solid #d3e0f0;border-radius:9px;padding:11px 13px;
+ font-size:.89rem;margin-top:9px}
+table.g{border-collapse:collapse;width:100%;margin-top:8px}
+table.g th,table.g td{border:1px solid var(--line);padding:9px 11px;text-align:left;font-size:.92rem;
+ vertical-align:top}
+table.g th{background:#fafbfc;font-weight:700}
+td.bad{background:#fdecec}
+td.good{background:#e4f5e9}
+.arrow{color:var(--orange);font-weight:800}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:5px}
+.chips span{background:#fff3cd;color:#8a6100;border-radius:999px;padding:3px 11px;font-size:.85rem;font-weight:600}
+.q{border-top:1px solid var(--line);padding:13px 0}
+.q:first-of-type{border-top:0}.q.hide{display:none}
+.stem{font-size:.95rem;margin-bottom:9px;display:flex;gap:9px}
+.stem .num{font-weight:800;color:var(--navy);min-width:24px}
+.opts{display:flex;flex-direction:column;gap:6px;margin-left:33px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:9px;padding:8px 13px;
+ font:600 .89rem/1.4 inherit;cursor:pointer;text-align:left;color:var(--black)}
+.opt.sel{border-color:var(--navy);background:#eaf0f8}
+.q.done .opt{cursor:default}
+.q.done .opt.right{border-color:var(--good);background:#e4f5e9;color:var(--good)}
+.q.done .opt.chosen.wrong{border-color:var(--bad);background:#fdecec;color:var(--bad)}
+.fb{display:none;margin:9px 0 0 33px;font-size:.88rem}
+.q.done .fb{display:block}
+.fb .tag{font-weight:800}.fb .why{color:var(--grey);margin-top:4px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px;
+ padding-top:14px;border-top:1px solid var(--line)}
+.btn{background:var(--navy);color:#fff;border:0;border-radius:9px;padding:10px 18px;
+ font:700 .9rem/1 inherit;cursor:pointer}
+.btn.g{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+.btn:hover{filter:brightness(1.07)}
+.score{font-weight:800;font-size:.95rem}
+.score.s0{color:var(--bad)}.score.s1{color:#b8860b}.score.s2{color:var(--good)}
+.model{border-left:3px solid var(--navy);padding-left:14px;margin:10px 0}
+.model .s{font-size:1rem}
+.model .lab{font-size:.78rem;font-weight:800;color:var(--orange);margin-top:3px}
+.model .ex{font-size:.86rem;color:var(--grey)}
+@media print{header{position:static}.tab,.btn,.tabs{display:none}.pane{display:block!important}
+ .fb{display:block!important}}
+</style></head><body>
+<header><div><div class="n">PIONEER <span>EDUCATION</span></div>
+<div class="s">IELTS Writing Task 2 · sentence structure · Morinda · 98559-91214</div></div>
+<div class="tot" id="tot">20 questions</div></header>
+<div class="wrap">
+ <div class="card">
+  <h1>Sentence Structure for IELTS Writing Task 2</h1>
+  <p class="lede">Pioneer's slides, handout and writing notes brought together into one place, with
+  the parts a Task 2 essay actually needs added: the structures that lift the grammar mark, the
+  linking words sorted by job, hedging, the mistakes that cost marks, and a model paragraph taken
+  apart sentence by sentence.</p>
+  <p class="lede">20 practice questions, all marked for you. Your answers are kept if you leave
+  the page.</p>
+  <div class="tabs"><button class="tab on" data-p="start">Start here</button><button class="tab" data-p="types">Sentence types</button><button class="tab" data-p="structures">Four structures</button><button class="tab" data-p="frames">Sentence frames</button><button class="tab" data-p="upgrades">Band 7 upgrades</button><button class="tab" data-p="words">Words &amp; hedging</button><button class="tab" data-p="mistakes">Common mistakes</button><button class="tab" data-p="model">Model paragraph</button><button class="tab" data-p="p-types">Practise: types<span class="tick"></span></button><button class="tab" data-p="p-structures">Practise: structures<span class="tick"></span></button><button class="tab" data-p="p-fix">Practise: find the mistake<span class="tick"></span></button><button class="tab" data-p="p-upgrade">Practise: upgrade<span class="tick"></span></button></div>
+ </div>
+ <div class="pane on" data-p="start"><div class="card">
+ <h2>What actually gets marked</h2>
+ <p class="lede">A quarter of your Task 2 mark is <b>Grammatical Range and Accuracy</b>. Range means
+ a mix of sentence shapes; accuracy means they are correct. You cannot score Band 7 on correct simple
+ sentences alone, and you cannot score it on ambitious sentences that go wrong either.</p>
+ <div class="how"><h4>The honest summary</h4><ol>
+  <li><b>One complex sentence per two or three sentences</b> is the target. Not every sentence —
+  that reads as strained and the errors multiply.</li>
+  <li><b>Vary the length on purpose.</b> A short sentence after two long ones lands hard. That is
+  range too.</li>
+  <li><b>Accuracy beats ambition.</b> A controlled sentence you can punctuate scores more than a
+  clever one you cannot.</li>
+  <li><b>Learn five structures properly</b> rather than twenty badly. The five on the Upgrades tab
+  will carry a whole essay.</li>
+  <li><b>Memorised openers score nothing.</b> Examiners are instructed to discount them, so
+  "in this modern era of globalisation" costs you words and gains you no marks.</li>
+ </ol></div>
+ <div class="note"><b>A note on your source material.</b> Pioneer's Word file was written for
+ <b>CELPIP</b>, not IELTS. The sentence frames in it are good, so they have been kept here and
+ re-pointed at a Task 2 essay. The four sentence types from the slides are also kept, but each one
+ now says plainly whether it belongs in an essay — two of them do not.</div>
+</div></div><div class="pane" data-p="types"><div class="card">
+ <h2>The four sentence types</h2>
+ <p class="lede">From Pioneer's slides, with one thing added to each: whether it belongs in a Task 2
+ essay. This is where students lose easy marks — an exclamation mark in an academic essay is a
+ Lexical Resource problem, not a punctuation one.</p>
+ <div class="item"><div class="t">Declarative<span class="verdict v-yes">use freely</span></div><div class="d">States a fact, an arrangement or an opinion. Positive or negative. Ends with a full stop.</div><div class="eg"><div><i>The sun rises in the East.</i></div><div><i>He doesn&#x27;t get up early.</i></div></div><div class="note">Almost every sentence in your essay. This is the type that earns the marks.</div></div><div class="item"><div class="t">Interrogative<span class="verdict v-care">use with care</span></div><div class="d">Asks a question. The auxiliary verb comes before the subject. Ends with a question mark.</div><div class="eg"><div><i>Where do you live?</i></div><div><i>Do you enjoy listening to classical music?</i></div></div><div class="note">One rhetorical question in an introduction can work. More than one looks like you are avoiding a position.</div></div><div class="item"><div class="t">Imperative<span class="verdict v-no">not in Task 2</span></div><div class="d">Instructs or requests. No subject, because &#x27;you&#x27; is understood. Ends with a full stop or an exclamation mark.</div><div class="eg"><div><i>Open the door.</i></div><div><i>Finish your homework.</i></div></div><div class="note">Do not use it in Task 2. &#x27;Governments should act&#x27; is an argument; &#x27;Act now!&#x27; is a slogan.</div></div><div class="item"><div class="t">Exclamatory<span class="verdict v-no">not in Task 2</span></div><div class="d">Adds force to a statement, with an exclamation mark.</div><div class="eg"><div><i>That sounds fantastic!</i></div><div><i>Hurry up!</i></div></div><div class="note">Never in an academic essay. An exclamation mark reads as informal and costs you under Lexical Resource.</div></div></div></div><div class="pane" data-p="structures"><div class="card">
+ <h2>Simple, compound, complex, compound–complex</h2>
+ <p class="lede">Pioneer's four structures, with IELTS examples instead of general ones, and what
+ each is worth to you in the exam.</p>
+ <div class="item"><div class="t">Simple</div><div class="d">One independent clause. No conjunction.</div><div class="eg"><i>Online learning is convenient.</i></div><div class="note">Correct, but a whole essay of these caps you at Band 5 for grammar.</div></div><div class="item"><div class="t">Compound</div><div class="d">Two independent clauses joined by a FANBOYS conjunction — <b>f</b>or, <b>a</b>nd, <b>n</b>or, <b>b</b>ut, <b>o</b>r, <b>y</b>et, <b>s</b>o. A comma goes before the conjunction.</div><div class="eg"><i>Online learning is convenient, but it can be isolating.</i></div><div class="note">Band 6 territory. Useful, and easy to get right.</div></div><div class="item"><div class="t">Complex</div><div class="d">One independent clause plus a dependent clause, joined by a subordinator — although, because, while, since, if, which, who.</div><div class="eg"><i>Although online learning is convenient, many students find it isolating.</i></div><div class="note">This is the sentence Band 7 is built on. Examiners look for it.</div></div><div class="item"><div class="t">Compound–complex</div><div class="d">At least one dependent clause and more than one independent clause.</div><div class="eg"><i>Although online learning is convenient, many students find it isolating, so universities now run weekly tutorials.</i></div><div class="note">Impressive when controlled. One per paragraph is plenty — more and accuracy slips.</div></div>
+ <div class="how"><h4>The one rule worth memorising</h4><ol>
+  <li><b>FANBOYS joins two complete sentences — put a comma before it.</b><br>
+  <i>Cities are growing quickly<b>,</b> and housing is scarce.</i></li>
+  <li><b>A subordinator at the front needs a comma in the middle.</b><br>
+  <i>Although cities are growing quickly<b>,</b> housing remains scarce.</i></li>
+  <li><b>A subordinator in the middle usually needs no comma.</b><br>
+  <i>Housing remains scarce although cities are growing quickly.</i></li>
+ </ol></div>
+</div></div><div class="pane" data-p="frames"><div class="card">
+ <h2>Frames for each job in the essay</h2>
+ <p class="lede">Pioneer's frames, rewritten for IELTS Task 2. A frame is a shape, not a sentence to
+ memorise — change the words every time, or the examiner will recognise it.</p>
+ <h3>Giving your position</h3><table class="g"><tr><th>Frame</th><th>Task 2 example</th></tr><tr><td><b>In my opinion, + subject + verb</b></td><td><i>In my view, the benefits of remote work outweigh its drawbacks.</i></td></tr><tr><td><b>I strongly believe that + subject + verb</b></td><td><i>I would argue that governments bear the greater responsibility.</i></td></tr><tr><td><b>This essay will argue that …</b></td><td><i>This essay will argue that both causes are economic in origin.</i></td></tr></table><h3>Giving a reason</h3><table class="g"><tr><th>Frame</th><th>Task 2 example</th></tr><tr><td><b>The main reason is that + subject + verb</b></td><td><i>The main reason is that public transport remains unaffordable.</i></td></tr><tr><td><b>This is largely because + subject + verb</b></td><td><i>This is largely because families now live further apart.</i></td></tr><tr><td><b>X stems from + noun</b></td><td><i>This trend stems from a shortage of affordable housing.</i></td></tr></table><h3>Comparing</h3><table class="g"><tr><th>Frame</th><th>Task 2 example</th></tr><tr><td><b>While A is …, B is …</b></td><td><i>While private cars offer freedom, buses carry far more people per litre of fuel.</i></td></tr><tr><td><b>Compared with A, B is …</b></td><td><i>Compared with printed books, digital texts are cheaper to distribute.</i></td></tr><tr><td><b>A is considerably more … than B</b></td><td><i>Rail travel is considerably more efficient than air travel over short distances.</i></td></tr></table><h3>Conceding, then disagreeing</h3><table class="g"><tr><th>Frame</th><th>Task 2 example</th></tr><tr><td><b>Although it is true that …, …</b></td><td><i>Although it is true that fees deter some students, the quality of teaching improves.</i></td></tr><tr><td><b>Admittedly, … However, …</b></td><td><i>Admittedly, the policy is expensive. However, the cost of inaction is higher.</i></td></tr><tr><td><b>While critics argue that …, …</b></td><td><i>While critics argue that this is unfair, the evidence suggests otherwise.</i></td></tr></table><h3>Proposing a solution</h3><table class="g"><tr><th>Frame</th><th>Task 2 example</th></tr><tr><td><b>One possible solution is to + verb</b></td><td><i>One possible solution is to subsidise rural bus routes.</i></td></tr><tr><td><b>A more effective approach would be to + verb</b></td><td><i>A more effective approach would be to tax packaging at source.</i></td></tr><tr><td><b>If governments + past simple, + would + verb</b></td><td><i>If governments invested in cycle lanes, congestion would fall sharply.</i></td></tr></table><h3>Concluding</h3><table class="g"><tr><th>Frame</th><th>Task 2 example</th></tr><tr><td><b>In conclusion, … </b></td><td><i>In conclusion, the advantages of this policy clearly outweigh its costs.</i></td></tr><tr><td><b>On balance, …</b></td><td><i>On balance, I believe the responsibility lies with manufacturers.</i></td></tr><tr><td><b>Unless …, … will …</b></td><td><i>Unless this is addressed, the gap between rich and poor will continue to widen.</i></td></tr></table>
+ <div class="note"><b>Conceding is the one most students skip,</b> and it is the one that lifts an
+ essay from Band 6 to Band 7. Admitting the other side, then answering it, is what an argument is.</div>
+</div></div><div class="pane" data-p="upgrades"><div class="card">
+ <h2>Seven upgrades that move the grammar mark</h2>
+ <p class="lede">Each one takes two plain sentences and makes one better sentence. Left is what most
+ students write; right is the same idea at Band 7. Learn five of these properly and your grammar
+ mark looks after itself.</p>
+ <div class="item"><div class="t">Relative clause <span style="font-weight:400;color:#5c6672;font-size:.86rem">· who, which, that, where</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>Many students study abroad. They often struggle at first.</i></td><td class="good"><i>Many students who study abroad struggle in their first term.</i></td></tr></table><div class="note">Two short sentences become one. The examiner sees a dependent clause.</div></div><div class="item"><div class="t">Concession clause <span style="font-weight:400;color:#5c6672;font-size:.86rem">· although, even though, while, despite the fact that</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>The policy is expensive. It is necessary.</i></td><td class="good"><i>Although the policy is expensive, it is necessary.</i></td></tr></table><div class="note">Shows you can hold two ideas at once — the single most useful Task 2 structure.</div></div><div class="item"><div class="t">Second conditional <span style="font-weight:400;color:#5c6672;font-size:.86rem">· If + past simple, would + infinitive</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>Governments should invest in trains. Then there would be less traffic.</i></td><td class="good"><i>If governments invested in railways, traffic would fall considerably.</i></td></tr></table><div class="note">Perfect for the &#x27;solutions&#x27; paragraph, because you are describing something hypothetical.</div></div><div class="item"><div class="t">Participle clause <span style="font-weight:400;color:#5c6672;font-size:.86rem">· -ing or -ed opening</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>Because it is cheaper, solar power is spreading quickly.</i></td><td class="good"><i>Being cheaper than coal, solar power is spreading quickly.</i></td></tr></table><div class="note">Shortens the sentence and looks advanced. Use once or twice, not everywhere.</div></div><div class="item"><div class="t">Cleft sentence <span style="font-weight:400;color:#5c6672;font-size:.86rem">· It is … that / What … is</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>Poverty causes crime, not immigration.</i></td><td class="good"><i>It is poverty, rather than immigration, that drives crime.</i></td></tr></table><div class="note">Puts the emphasis exactly where you want it.</div></div><div class="item"><div class="t">Nominalisation <span style="font-weight:400;color:#5c6672;font-size:.86rem">· turn the verb into a noun</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>The government decided to raise taxes. This made people angry.</i></td><td class="good"><i>The government&#x27;s decision to raise taxes provoked public anger.</i></td></tr></table><div class="note">The quickest way to sound academic — and it shortens your essay.</div></div><div class="item"><div class="t">Inversion <span style="font-weight:400;color:#5c6672;font-size:.86rem">· Not only … but also / Rarely …</span></div><table class="g"><tr><td class="bad" style="width:46%"><i>This policy is cheap and it is also popular.</i></td><td class="good"><i>Not only is this policy inexpensive, but it is also popular.</i></td></tr></table><div class="note">Strong, but risky: the word order changes. Learn one pattern well.</div></div></div></div><div class="pane" data-p="words"><div class="card">
+ <h2>Linking words, sorted by the job they do</h2>
+ <p class="lede">Learning a list of linkers alphabetically is useless. Learning them by what they do
+ means you reach for the right one.</p>
+ <table class="g"><tr><th>Job</th><th>Words</th></tr><tr><td style="width:22%"><b>Adding</b></td><td><div class="chips"><span>Moreover</span><span>Furthermore</span><span>In addition</span><span>What is more</span></div><div style="color:#5c6672;font-size:.85rem;margin-top:6px">Do not open three paragraphs in a row with Moreover. Examiners count.</div></td></tr><tr><td style="width:22%"><b>Contrasting</b></td><td><div class="chips"><span>However</span><span>Nevertheless</span><span>On the other hand</span><span>Conversely</span></div><div style="color:#5c6672;font-size:.85rem;margin-top:6px">&#x27;On the other hand&#x27; needs a genuine other hand — use it only after you have given one side.</div></td></tr><tr><td style="width:22%"><b>Causing</b></td><td><div class="chips"><span>Therefore</span><span>Consequently</span><span>As a result</span><span>For this reason</span></div><div style="color:#5c6672;font-size:.85rem;margin-top:6px">&#x27;Therefore&#x27; must follow a reason you have actually given.</div></td></tr><tr><td style="width:22%"><b>Giving examples</b></td><td><div class="chips"><span>For instance</span><span>To illustrate</span><span>A case in point is</span><span>such as</span></div><div style="color:#5c6672;font-size:.85rem;margin-top:6px">One concrete example beats three vague ones.</div></td></tr><tr><td style="width:22%"><b>Conceding</b></td><td><div class="chips"><span>Admittedly</span><span>Granted</span><span>It is true that</span><span>Even so</span></div><div style="color:#5c6672;font-size:.85rem;margin-top:6px">These earn marks because they show you can argue against yourself.</div></td></tr><tr><td style="width:22%"><b>Concluding</b></td><td><div class="chips"><span>In conclusion</span><span>To sum up</span><span>On balance</span><span>Overall</span></div><div style="color:#5c6672;font-size:.85rem;margin-top:6px">Pick one. Never write &#x27;In conclusion, to sum up&#x27;.</div></td></tr></table>
+
+ <h3 style="margin-top:26px">Hedging — the fastest way to sound academic</h3>
+ <p class="lede">Indian and Punjabi students lose marks here more than anywhere else: a claim stated
+ too strongly is a weakness the examiner can see. Softening it is not vagueness, it is precision.</p>
+ <table class="g"><tr><th>Too strong</th><th>Better</th></tr><tr><td class="bad"><i>All teenagers are addicted to their phones.</i></td><td class="good"><i>Many teenagers appear to be dependent on their phones.</i></td></tr><tr><td class="bad"><i>This will solve the problem.</i></td><td class="good"><i>This would go some way towards solving the problem.</i></td></tr><tr><td class="bad"><i>Pollution is caused by factories.</i></td><td class="good"><i>Pollution is largely attributable to industrial activity.</i></td></tr><tr><td class="bad"><i>Everyone agrees that …</i></td><td class="good"><i>There is broad agreement that …</i></td></tr><tr><td class="bad"><i>It is always better to study abroad.</i></td><td class="good"><i>In most cases, studying abroad tends to be more beneficial.</i></td></tr></table>
+ <div class="note">Useful hedges: <b>tends to · appears to · is likely to · in most cases ·
+ arguably · to some extent · largely · may well</b></div>
+</div></div><div class="pane" data-p="mistakes"><div class="card">
+ <h2>Six mistakes that cost marks</h2>
+ <p class="lede">These are the ones that appear in almost every Band 5–6 script.</p>
+ <div class="item"><div class="t">Comma splice</div><table class="g"><tr><td class="bad" style="width:46%">✗ <i>Online learning is cheap, it is also flexible.</i></td><td class="good">✓ <i>Online learning is cheap, and it is also flexible.</i></td></tr></table><div class="note">Two complete sentences cannot be joined by a comma alone. Add a FANBOYS word, or use a full stop.</div></div><div class="item"><div class="t">Run-on sentence</div><table class="g"><tr><td class="bad" style="width:46%">✗ <i>Many people move to cities they want better jobs and they find life expensive.</i></td><td class="good">✓ <i>Many people move to cities because they want better jobs, although they often find life expensive.</i></td></tr></table><div class="note">Clauses pushed together with no joining word. Decide the relationship and name it.</div></div><div class="item"><div class="t">Subordinator with no main clause</div><table class="g"><tr><td class="bad" style="width:46%">✗ <i>Although the government has invested heavily in public transport.</i></td><td class="good">✓ <i>Although the government has invested heavily in public transport, car use continues to rise.</i></td></tr></table><div class="note">&#x27;Although&#x27; opens a dependent clause. It cannot stand alone — it needs a main clause after the comma.</div></div><div class="item"><div class="t">Memorised opener</div><table class="g"><tr><td class="bad" style="width:46%">✗ <i>Nowadays, in this modern era of globalisation, it is a well-known fact that …</i></td><td class="good">✓ <i>The number of people working from home has risen sharply over the last decade.</i></td></tr></table><div class="note">Examiners are told to ignore memorised language. Open with the actual topic instead.</div></div><div class="item"><div class="t">One endless sentence</div><table class="g"><tr><td class="bad" style="width:46%">✗ <i>Firstly the government should build more houses and also they should control the prices and in addition they should help young buyers and this would reduce the problem.</i></td><td class="good">✓ <i>The government should build more housing. It could also cap prices for first-time buyers, which would bring ownership within reach of younger people.</i></td></tr></table><div class="note">Length is not range. Two controlled sentences score higher than one that loses its way.</div></div><div class="item"><div class="t">Both-sides essay with no position</div><table class="g"><tr><td class="bad" style="width:46%">✗ <i>Some people think X. Other people think Y.</i></td><td class="good">✓ <i>While some argue X, the stronger case is Y, for two reasons.</i></td></tr></table><div class="note">An opinion question without an opinion cannot reach Band 7 for Task Response.</div></div></div></div><div class="pane" data-p="model"><div class="card">
+ <h2>One paragraph, taken apart</h2>
+ <p class="lede">A single body paragraph on remote working. Six sentences, six different structures,
+ and not one of them is decoration — each shape is doing a job the idea needed.</p>
+ <div class="model"><div class="s">Although remote working was once a privilege, it has become standard in many industries.</div><div class="lab">Concession clause</div><div class="ex">Opens with Although — a dependent clause, then the main clause. Band 7 grammar in the first sentence.</div></div><div class="model"><div class="s">The main reason is that employers now measure output rather than hours spent at a desk.</div><div class="lab">Frame: giving a reason</div><div class="ex">Uses their own frame. &#x27;Rather than&#x27; carries the contrast cheaply.</div></div><div class="model"><div class="s">Staff who would once have commuted for two hours a day can now begin work immediately.</div><div class="lab">Relative clause</div><div class="ex">&#x27;who …&#x27; turns two sentences into one.</div></div><div class="model"><div class="s">This has reduced costs for companies and stress for employees alike.</div><div class="lab">Simple sentence</div><div class="ex">Deliberately short after two long ones. Variety is part of the mark.</div></div><div class="model"><div class="s">If this trend continued, city centres built around office workers would have to be redesigned.</div><div class="lab">Second conditional</div><div class="ex">Hypothetical, so the conditional is the honest grammar — not decoration.</div></div><div class="model"><div class="s">It is this shift, rather than any change in technology, that will reshape urban planning.</div><div class="lab">Cleft sentence</div><div class="ex">Closes the paragraph by naming exactly what matters.</div></div>
+ <div class="note"><b>Count them:</b> concession clause, a reason frame, a relative clause, a short
+ simple sentence, a second conditional, a cleft. That is the range an examiner is looking for, in
+ ninety words.</div>
+</div></div><div class="pane" data-p="p-types"><div class="card">
+     <h2>Practise: types</h2>
+     <div class="q" data-a="Declarative" data-n="1"><div class="stem"><span class="num">1</span><span>Which sentence type should almost every sentence in your Task 2 essay be?</span></div><div class="opts"><button class="opt" data-v="Declarative">Declarative</button><button class="opt" data-v="Interrogative">Interrogative</button><button class="opt" data-v="Imperative">Imperative</button><button class="opt" data-v="Exclamatory">Exclamatory</button></div><div class="fb"><span class="tag"></span><div class="why">An essay states and argues. The other three have at most a tiny role.</div></div></div><div class="q" data-a="acceptable once, as a rhetorical question" data-n="2"><div class="stem"><span class="num">2</span><span>“Should governments really be responsible for this?” — in a Task 2 introduction this is</span></div><div class="opts"><button class="opt" data-v="acceptable once, as a rhetorical question">acceptable once, as a rhetorical question</button><button class="opt" data-v="always wrong">always wrong</button><button class="opt" data-v="the best way to open">the best way to open</button><button class="opt" data-v="an imperative">an imperative</button></div><div class="fb"><span class="tag"></span><div class="why">One is a stylistic choice. Two or more look like you are dodging the question.</div></div></div><div class="q" data-a="an imperative, and too informal" data-n="3"><div class="stem"><span class="num">3</span><span>“Stop wasting water!” in a Task 2 essay is</span></div><div class="opts"><button class="opt" data-v="an imperative, and too informal">an imperative, and too informal</button><button class="opt" data-v="a complex sentence">a complex sentence</button><button class="opt" data-v="a good concluding line">a good concluding line</button><button class="opt" data-v="declarative">declarative</button></div><div class="fb"><span class="tag"></span><div class="why">Write &#x27;Consumers should reduce their water use&#x27; instead.</div></div></div>
+     <div class="bar"><button class="btn check" data-p="p-types">Check answers</button>
+      <button class="btn g only" data-p="p-types">Show mistakes only</button>
+      <button class="btn g reset" data-p="p-types">Clear</button><span class="score"></span></div>
+    </div></div><div class="pane" data-p="p-structures"><div class="card">
+     <h2>Practise: structures</h2>
+     <div class="q" data-a="Complex" data-n="4"><div class="stem"><span class="num">4</span><span>“Although it was raining, we continued our hike.” This is</span></div><div class="opts"><button class="opt" data-v="Complex">Complex</button><button class="opt" data-v="Simple">Simple</button><button class="opt" data-v="Compound">Compound</button><button class="opt" data-v="Compound–complex">Compound–complex</button></div><div class="fb"><span class="tag"></span><div class="why">A dependent clause (Although it was raining) plus one independent clause.</div></div></div><div class="q" data-a="Compound" data-n="5"><div class="stem"><span class="num">5</span><span>“The weather is nice, so we decided to go for a walk.” This is</span></div><div class="opts"><button class="opt" data-v="Compound">Compound</button><button class="opt" data-v="Simple">Simple</button><button class="opt" data-v="Complex">Complex</button><button class="opt" data-v="Compound–complex">Compound–complex</button></div><div class="fb"><span class="tag"></span><div class="why">Two independent clauses joined by the FANBOYS word &#x27;so&#x27;.</div></div></div><div class="q" data-a="Simple" data-n="6"><div class="stem"><span class="num">6</span><span>“Peter and Sue visited the museum last Saturday.” This is</span></div><div class="opts"><button class="opt" data-v="Simple">Simple</button><button class="opt" data-v="Compound">Compound</button><button class="opt" data-v="Complex">Complex</button><button class="opt" data-v="Compound–complex">Compound–complex</button></div><div class="fb"><span class="tag"></span><div class="why">A double subject is still one clause. No conjunction joins two clauses here.</div></div></div><div class="q" data-a="Compound–complex" data-n="7"><div class="stem"><span class="num">7</span><span>“John, who visited last month, won the prize, and he took a holiday.” This is</span></div><div class="opts"><button class="opt" data-v="Compound–complex">Compound–complex</button><button class="opt" data-v="Complex">Complex</button><button class="opt" data-v="Compound">Compound</button><button class="opt" data-v="Simple">Simple</button></div><div class="fb"><span class="tag"></span><div class="why">A relative clause plus two independent clauses joined by &#x27;and&#x27;.</div></div></div><div class="q" data-a="although" data-n="8"><div class="stem"><span class="num">8</span><span>Which word is NOT one of the FANBOYS?</span></div><div class="opts"><button class="opt" data-v="although">although</button><button class="opt" data-v="yet">yet</button><button class="opt" data-v="nor">nor</button><button class="opt" data-v="for">for</button></div><div class="fb"><span class="tag"></span><div class="why">FANBOYS are for, and, nor, but, or, yet, so. &#x27;Although&#x27; is a subordinator — it makes a complex sentence.</div></div></div><div class="q" data-a="Band 5 for grammar" data-n="9"><div class="stem"><span class="num">9</span><span>An essay written entirely in simple sentences is limited to about</span></div><div class="opts"><button class="opt" data-v="Band 5 for grammar">Band 5 for grammar</button><button class="opt" data-v="Band 6 for grammar">Band 6 for grammar</button><button class="opt" data-v="Band 7 for grammar">Band 7 for grammar</button><button class="opt" data-v="Band 8 for grammar">Band 8 for grammar</button></div><div class="fb"><span class="tag"></span><div class="why">Grammatical Range and Accuracy rewards a mix. Accuracy alone is not enough.</div></div></div>
+     <div class="bar"><button class="btn check" data-p="p-structures">Check answers</button>
+      <button class="btn g only" data-p="p-structures">Show mistakes only</button>
+      <button class="btn g reset" data-p="p-structures">Clear</button><span class="score"></span></div>
+    </div></div><div class="pane" data-p="p-fix"><div class="card">
+     <h2>Practise: find the mistake</h2>
+     <div class="q" data-a="Comma splice" data-n="10"><div class="stem"><span class="num">10</span><span>“Online learning is cheap, it is also flexible.” What is wrong?</span></div><div class="opts"><button class="opt" data-v="Comma splice">Comma splice</button><button class="opt" data-v="Run-on sentence">Run-on sentence</button><button class="opt" data-v="Nothing">Nothing</button><button class="opt" data-v="Missing subject">Missing subject</button></div><div class="fb"><span class="tag"></span><div class="why">Two full sentences joined by only a comma. Write &#x27;…cheap, and it is also flexible.&#x27;</div></div></div><div class="q" data-a="The main clause is missing" data-n="11"><div class="stem"><span class="num">11</span><span>“Although the government has invested heavily in public transport.” What is wrong?</span></div><div class="opts"><button class="opt" data-v="The main clause is missing">The main clause is missing</button><button class="opt" data-v="Comma splice">Comma splice</button><button class="opt" data-v="Too informal">Too informal</button><button class="opt" data-v="Wrong tense">Wrong tense</button></div><div class="fb"><span class="tag"></span><div class="why">&#x27;Although&#x27; opens a dependent clause, so the sentence never finishes its thought.</div></div></div><div class="q" data-a="It is memorised language and is ignored by the examiner" data-n="12"><div class="stem"><span class="num">12</span><span>“Nowadays, in this modern era of globalisation, it is a well-known fact that…” Why avoid this?</span></div><div class="opts"><button class="opt" data-v="It is memorised language and is ignored by the examiner">It is memorised language and is ignored by the examiner</button><button class="opt" data-v="It is grammatically wrong">It is grammatically wrong</button><button class="opt" data-v="It is too short">It is too short</button><button class="opt" data-v="It is a comma splice">It is a comma splice</button></div><div class="fb"><span class="tag"></span><div class="why">Examiners discount memorised phrases, so those words score nothing and waste your time.</div></div></div><div class="q" data-a="Cities are growing quickly, and housing is scarce." data-n="13"><div class="stem"><span class="num">13</span><span>Which sentence is correctly punctuated?</span></div><div class="opts"><button class="opt" data-v="Cities are growing quickly, and housing is scarce.">Cities are growing quickly, and housing is scarce.</button><button class="opt" data-v="Cities are growing quickly and, housing is scarce.">Cities are growing quickly and, housing is scarce.</button><button class="opt" data-v="Cities are growing quickly, housing is scarce.">Cities are growing quickly, housing is scarce.</button><button class="opt" data-v="Cities are growing quickly and housing is scarce, because of this.">Cities are growing quickly and housing is scarce, because of this.</button></div><div class="fb"><span class="tag"></span><div class="why">Comma before the FANBOYS word when it joins two independent clauses.</div></div></div><div class="q" data-a="it gives no position of your own" data-n="14"><div class="stem"><span class="num">14</span><span>“Some people think X. Other people think Y.” — as a whole essay this cannot reach Band 7 because</span></div><div class="opts"><button class="opt" data-v="it gives no position of your own">it gives no position of your own</button><button class="opt" data-v="the grammar is wrong">the grammar is wrong</button><button class="opt" data-v="it is too formal">it is too formal</button><button class="opt" data-v="it has no linkers">it has no linkers</button></div><div class="fb"><span class="tag"></span><div class="why">Task Response needs a clear position held throughout, not a summary of both sides.</div></div></div>
+     <div class="bar"><button class="btn check" data-p="p-fix">Check answers</button>
+      <button class="btn g only" data-p="p-fix">Show mistakes only</button>
+      <button class="btn g reset" data-p="p-fix">Clear</button><span class="score"></span></div>
+    </div></div><div class="pane" data-p="p-upgrade"><div class="card">
+     <h2>Practise: upgrade</h2>
+     <div class="q" data-a="Although the policy is expensive, it is necessary." data-n="15"><div class="stem"><span class="num">15</span><span>Upgrade: “The policy is expensive. It is necessary.”</span></div><div class="opts"><button class="opt" data-v="Although the policy is expensive, it is necessary.">Although the policy is expensive, it is necessary.</button><button class="opt" data-v="The policy is expensive and it is necessary.">The policy is expensive and it is necessary.</button><button class="opt" data-v="The policy is expensive, it is necessary.">The policy is expensive, it is necessary.</button><button class="opt" data-v="Expensive policy but necessary.">Expensive policy but necessary.</button></div><div class="fb"><span class="tag"></span><div class="why">A concession clause. It shows you can hold two opposing ideas in one sentence.</div></div></div><div class="q" data-a="If governments invested in railways, traffic would fall considerably." data-n="16"><div class="stem"><span class="num">16</span><span>Upgrade: “Governments should invest in railways. Then traffic would fall.”</span></div><div class="opts"><button class="opt" data-v="If governments invested in railways, traffic would fall considerably.">If governments invested in railways, traffic would fall considerably.</button><button class="opt" data-v="Governments should invest in railways and traffic will fall.">Governments should invest in railways and traffic will fall.</button><button class="opt" data-v="Governments investing railways, traffic falls.">Governments investing railways, traffic falls.</button><button class="opt" data-v="Traffic would fall. Governments should invest in railways.">Traffic would fall. Governments should invest in railways.</button></div><div class="fb"><span class="tag"></span><div class="why">A second conditional — the right grammar for something hypothetical.</div></div></div><div class="q" data-a="The government&#x27;s decision to raise taxes provoked public anger." data-n="17"><div class="stem"><span class="num">17</span><span>Upgrade: “The government decided to raise taxes. This made people angry.”</span></div><div class="opts"><button class="opt" data-v="The government&#x27;s decision to raise taxes provoked public anger.">The government&#x27;s decision to raise taxes provoked public anger.</button><button class="opt" data-v="The government decided to raise taxes, so people were angry.">The government decided to raise taxes, so people were angry.</button><button class="opt" data-v="People were angry because of the tax.">People were angry because of the tax.</button><button class="opt" data-v="Raising taxes, people got angry.">Raising taxes, people got angry.</button></div><div class="fb"><span class="tag"></span><div class="why">Nominalisation: the verb &#x27;decided&#x27; becomes the noun &#x27;decision&#x27;. Shorter and more academic.</div></div></div><div class="q" data-a="Many teenagers appear to be dependent on their phones." data-n="18"><div class="stem"><span class="num">18</span><span>Which is correctly hedged for an academic essay?</span></div><div class="opts"><button class="opt" data-v="Many teenagers appear to be dependent on their phones.">Many teenagers appear to be dependent on their phones.</button><button class="opt" data-v="All teenagers are addicted to their phones.">All teenagers are addicted to their phones.</button><button class="opt" data-v="Every teenager is addicted to a phone.">Every teenager is addicted to a phone.</button><button class="opt" data-v="Teenagers are always on their phones!">Teenagers are always on their phones!</button></div><div class="fb"><span class="tag"></span><div class="why">A claim you cannot prove is a weakness. Hedging is strength, not vagueness.</div></div></div><div class="q" data-a="a cleft sentence" data-n="19"><div class="stem"><span class="num">19</span><span>“It is poverty, rather than immigration, that drives crime.” This structure is called</span></div><div class="opts"><button class="opt" data-v="a cleft sentence">a cleft sentence</button><button class="opt" data-v="a participle clause">a participle clause</button><button class="opt" data-v="an inversion">an inversion</button><button class="opt" data-v="a compound sentence">a compound sentence</button></div><div class="fb"><span class="tag"></span><div class="why">&#x27;It is X that …&#x27; puts the emphasis exactly where you want it.</div></div></div><div class="q" data-a="a participle clause" data-n="20"><div class="stem"><span class="num">20</span><span>“Being cheaper than coal, solar power is spreading quickly.” This opening is</span></div><div class="opts"><button class="opt" data-v="a participle clause">a participle clause</button><button class="opt" data-v="an imperative">an imperative</button><button class="opt" data-v="a relative clause">a relative clause</button><button class="opt" data-v="a comma splice">a comma splice</button></div><div class="fb"><span class="tag"></span><div class="why">An -ing opening. Effective once or twice; tiring if every sentence starts this way.</div></div></div>
+     <div class="bar"><button class="btn check" data-p="p-upgrade">Check answers</button>
+      <button class="btn g only" data-p="p-upgrade">Show mistakes only</button>
+      <button class="btn g reset" data-p="p-upgrade">Clear</button><span class="score"></span></div>
+    </div></div>
+</div>
+<script>
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const SKEY='pioneer-sentence-structure';
+function show(p){
+  $$('.tab').forEach(t=>t.classList.toggle('on',t.dataset.p===p));
+  $$('.pane').forEach(x=>x.classList.toggle('on',x.dataset.p===p));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+$$('.tab').forEach(t=>t.onclick=()=>show(t.dataset.p));
+document.addEventListener('click',e=>{
+  const o=e.target.closest('.opt'); if(!o) return;
+  const q=o.closest('.q'); if(q.classList.contains('done')) return;
+  $$('.opt',q).forEach(x=>x.classList.remove('sel'));
+  o.classList.add('sel'); save();
+});
+function mark(p){
+  const pane=$(`.pane[data-p="${p}"]`), qs=$$('.q',pane);
+  if(!qs.length) return;
+  let got=0;
+  qs.forEach(q=>{
+    const sel=$('.opt.sel',q), right=q.dataset.a;
+    q.classList.add('done');
+    $$('.opt',q).forEach(o=>{
+      if(o.dataset.v===right) o.classList.add('right');
+      if(o===sel){ o.classList.add('chosen'); if(o.dataset.v!==right) o.classList.add('wrong'); }
+    });
+    const ok=!!sel && sel.dataset.v===right;
+    if(ok) got++;
+    q.dataset.ok = ok?'1':'0';
+    $('.tag',q).innerHTML = ok ? '<span style="color:#1f8a3b">Correct</span>'
+      : (sel?'<span style="color:#c92a2a">Not right</span>'
+            :'<span style="color:#c92a2a">No answer</span>');
+  });
+  const sc=$('.score',pane);
+  sc.textContent=`${got} out of ${qs.length} correct`;
+  sc.className='score '+(got===qs.length?'s2':got>=qs.length*0.6?'s1':'s0');
+  const tk=$(`.tab[data-p="${p}"] .tick`); if(tk) tk.textContent=' ✓';
+  save(); total();
+}
+function reset(p){
+  const pane=$(`.pane[data-p="${p}"]`);
+  $$('.q',pane).forEach(q=>{ q.classList.remove('done','hide'); delete q.dataset.ok;
+    $$('.opt',q).forEach(o=>o.classList.remove('sel','right','wrong','chosen')); });
+  $('.score',pane).textContent='';
+  const tk=$(`.tab[data-p="${p}"] .tick`); if(tk) tk.textContent='';
+  $('.only',pane).textContent='Show mistakes only';
+  save(); total();
+}
+function only(p,btn){
+  const pane=$(`.pane[data-p="${p}"]`), on=btn.textContent.indexOf('Show')===0;
+  $$('.q',pane).forEach(q=>q.classList.toggle('hide', on && q.dataset.ok==='1'));
+  btn.textContent = on ? 'Show all questions' : 'Show mistakes only';
+}
+function total(){
+  let g=0,t=0;
+  $$('.q.done').forEach(q=>{t++; if(q.dataset.ok==='1')g++;});
+  $('#tot').textContent = t ? `${g}/${t} correct so far` : `${$$('.q').length} questions`;
+}
+/* The back button must not empty the page. Every read and write is guarded, so
+   a browser with site data blocked behaves exactly as it always did. */
+function save(){
+  try{
+    const a={}, done=[];
+    $$('.q').forEach(q=>{ const s=$('.opt.sel',q); if(s) a[q.dataset.n]=s.dataset.v; });
+    $$('.pane').forEach(p=>{ if($('.q.done',p)) done.push(p.dataset.p); });
+    localStorage.setItem(SKEY, JSON.stringify({a:a,done:done}));
+  }catch(e){}
+}
+(function restore(){
+  let st=null;
+  try{ st=JSON.parse(localStorage.getItem(SKEY)||'null'); }catch(e){}
+  if(st&&st.a){
+    $$('.q').forEach(q=>{ const v=st.a[q.dataset.n]; if(v==null) return;
+      const o=$(`.opt[data-v="${v.replace(/"/g,'\\"')}"]`,q); if(o) o.classList.add('sel'); });
+    (st.done||[]).forEach(p=>{ if($(`.pane[data-p="${p}"]`)) mark(p); });
+  }
+  total();
+})();
+$$('.btn.check').forEach(b=>b.onclick=()=>mark(b.dataset.p));
+$$('.btn.reset').forEach(b=>b.onclick=()=>reset(b.dataset.p));
+$$('.btn.only').forEach(b=>b.onclick=()=>only(b.dataset.p,b));
+</script></body></html>

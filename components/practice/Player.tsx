@@ -5,6 +5,7 @@ import Link from "next/link";
 import { coverageIn, rangeLabel } from "@/lib/coverage";
 import ReviewPanel, { Leaderboard, type Transcript } from "./Review";
 import { classify } from "@/lib/qtypes";
+import VocabReview from "./VocabReview";
 
 
 /* ---------- the shape of an exported test ---------- */
@@ -31,6 +32,9 @@ export type Test = {
   audioId?: string; sectionStarts?: number[];
   mediaUrls: Record<string, string>;
   catalogue: { label: string; skillLabel: string };
+  /** words worth reviewing once the paper is submitted; optional, so every
+   *  paper written before this existed is unaffected */
+  vocab?: { title?: string; note?: string; items: { w: string; d: string }[] };
 };
 
 type Answers = Record<string, string | string[]>;
@@ -1971,6 +1975,8 @@ function Results({ test, result, name }: { test: Test; result: Marked; name: str
       {showReview && (
         <ReviewPanel test={test} questions={result.questions} Passage={Passage} transcript={result.transcript} />
       )}
+
+      <VocabReview vocab={test.vocab} />
     </div>
   );
 }

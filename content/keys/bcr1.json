@@ -1,0 +1,258 @@
+{
+ "1": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "2": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "3": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "4": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "5": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "6": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "7": {
+  "accept": [
+   "respiratory movements"
+  ],
+  "display": "respiratory movements"
+ },
+ "8": {
+  "accept": [
+   "tail",
+   "tails"
+  ],
+  "display": "tail"
+ },
+ "9": {
+  "accept": [
+   "electric currents"
+  ],
+  "display": "electric currents"
+ },
+ "10": {
+  "accept": [
+   "olfactory organs"
+  ],
+  "display": "olfactory organs"
+ },
+ "11": {
+  "accept": [
+   "electric signals"
+  ],
+  "display": "electric signals"
+ },
+ "12": {
+  "accept": [
+   "sinewy muscle"
+  ],
+  "display": "sinewy muscle"
+ },
+ "13": {
+  "accept": [
+   "electric field"
+  ],
+  "display": "electric field"
+ },
+ "14": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "15": {
+  "accept": [
+   "J"
+  ],
+  "display": "J"
+ },
+ "16": {
+  "accept": [
+   "I"
+  ],
+  "display": "I"
+ },
+ "17": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "18": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "19": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "20": {
+  "accept": [
+   "NOT GIVEN",
+   "FALSE"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "21": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "22": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "23": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "24": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "25": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "26": {
+  "any": [
+   "A",
+   "C",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 26,
+  "idx": 0,
+  "display": "A and C  (Q26–27, either order)"
+ },
+ "27": {
+  "any": [
+   "A",
+   "C",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 26,
+  "idx": 1,
+  "display": "A and C  (Q26–27, either order)"
+ },
+ "28": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "29": {
+  "accept": [
+   "TRUE",
+   "NOT GIVEN"
+  ],
+  "display": "TRUE"
+ },
+ "30": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "31": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "32": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "33": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "34": {
+  "accept": [
+   "past actions"
+  ],
+  "display": "past actions"
+ },
+ "35": {
+  "accept": [
+   "inconsistencies"
+  ],
+  "display": "inconsistencies"
+ },
+ "36": {
+  "accept": [
+   "Hugh Everett",
+   "Everett"
+  ],
+  "display": "Hugh Everett"
+ },
+ "37": {
+  "accept": [
+   "alternative pathway"
+  ],
+  "display": "alternative pathway"
+ },
+ "38": {
+  "accept": [
+   "Non-existence theory",
+   "non existence theory",
+   "Non-existence"
+  ],
+  "display": "Non-existence theory"
+ },
+ "39": {
+  "accept": [
+   "historical identity"
+  ],
+  "display": "historical identity"
+ },
+ "40": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ }
+}

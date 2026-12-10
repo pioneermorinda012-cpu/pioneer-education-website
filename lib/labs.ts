@@ -16,8 +16,10 @@ export type LabItem = {
   need: Area[];
   /** "task" = a single-question-type reading trainer, listed under the Reading
    *  tests. "speak" = Part 2 / vocabulary material listed on the Speaking page.
+   *  "read" / "write" / "listen" = extra material listed under that
+   *  section's tests, beside the lab itself.
    *  Absent means one of the four big labs. */
-  kind?: "task" | "speak";
+  kind?: "task" | "speak" | "read" | "write" | "listen";
   /** how many questions it holds, shown in the list */
   count?: number;
 };
@@ -66,6 +68,30 @@ export const LABS: LabItem[] = [
   { id: "vocab-emotions", file: "vocab-emotions.html", kind: "speak", count: 54,
     title: "Emotions Vocabulary", need: ["academic", "gt"],
     blurb: "54 words for five families of feeling, arranged from mild to very strong — so you stop saying happy and sad, and stop saying infuriated about a late bus." },
+
+  /* Writing: the templates and the sentence work that feed them. Listed on
+   * the Writing page under the Writing Lab. */
+  { id: "writing-templates", file: "writing-templates.html", kind: "write", count: 15,
+    title: "Writing Templates", need: ["academic", "gt"],
+    blurb: "Fifteen templates — Academic Task 1 charts, maps and processes, GT letters, and all five Task 2 essay types. A paragraph plan and sentence frames for each, with a worked model and a box to draft your own." },
+  { id: "sentence-structure", file: "sentence-structure.html", kind: "write", count: 20,
+    title: "Sentence Structure for Task 2", need: ["academic", "gt"],
+    blurb: "The sentence patterns that carry a Band 7 essay — complex structures, linking, and the upgrades that lift a plain sentence, with practice on each." },
+
+  /* Listening: a full paper to work through, and the question type students
+   * lose most marks on. Listed under the Listening tests. */
+  { id: "listening-test-1", file: "listening-test-1.html", kind: "listen", count: 40,
+    title: "Listening Test 1", need: ["academic", "gt"],
+    blurb: "A complete 40-question paper written for Pioneer, with the full script and the answer key on their own tabs — so you can sit it, then read exactly where each answer came from." },
+  { id: "listening-maps", file: "listening-maps.html", kind: "listen", count: 20,
+    title: "Maps and Directions", need: ["academic", "gt"],
+    blurb: "The question type that catches most students out. Twenty questions on a community-centre plan, with the direction language and Punjabi glosses beside it." },
+
+  /* Reading: the vocabulary that comes out of the BC papers. Listed under the
+   * Reading tests, and also shown at the end of the matching paper. */
+  { id: "bc-vocabulary", file: "bc-vocabulary.html", kind: "read", count: 128,
+    title: "BC Test Vocabulary", need: ["academic", "gt"],
+    blurb: "128 words taken from the BC practice tests, split by reading and listening — as a word list, as flip cards, and as a quiz that draws its wrong answers from the same paper." },
 ];
 
 /** The task-type trainers, in the order they are listed under the Reading tests. */
@@ -73,5 +99,14 @@ export const TASKS: LabItem[] = LABS.filter((l) => l.kind === "task");
 
 /** The Speaking Part 2 packs and vocabulary, in the order the Speaking page lists them. */
 export const SPEAKING_EXTRAS: LabItem[] = LABS.filter((l) => l.kind === "speak");
+
+/** Extra Writing material, listed on the Writing page under the Writing Lab. */
+export const WRITING_EXTRAS: LabItem[] = LABS.filter((l) => l.kind === "write");
+
+/** Extra Listening material, listed under the Listening tests. */
+export const LISTENING_EXTRAS: LabItem[] = LABS.filter((l) => l.kind === "listen");
+
+/** Extra Reading material, listed under the Reading tests. */
+export const READING_EXTRAS: LabItem[] = LABS.filter((l) => l.kind === "read");
 
 export const labItem = (id: string) => LABS.find((l) => l.id === id) ?? null;

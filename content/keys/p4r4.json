@@ -1,0 +1,242 @@
+{
+ "1": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "2": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "3": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "6": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "7": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "8": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "9": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "10": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "11": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "12": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "13": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "14": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "15": {
+  "accept": [
+   "pressure"
+  ],
+  "display": "pressure"
+ },
+ "16": {
+  "accept": [
+   "high stakes"
+  ],
+  "display": "high stakes"
+ },
+ "17": {
+  "accept": [
+   "league tables"
+  ],
+  "display": "league tables"
+ },
+ "18": {
+  "accept": [
+   "teaching standards"
+  ],
+  "display": "teaching standards"
+ },
+ "19": {
+  "accept": [
+   "more child-friendly"
+  ],
+  "display": "more child-friendly"
+ },
+ "20": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "21": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "22": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "23": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "24": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "25": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "26": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "27": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "28": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "29": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "30": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "31": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "32": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "33": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "34": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "35": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "36": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "37": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "38": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "39": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "40": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ }
+}

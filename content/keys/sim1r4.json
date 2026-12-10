@@ -1,0 +1,264 @@
+{
+ "1": {
+  "accept": [
+   "existing phone networks",
+   "phone networks",
+   "telephone networks"
+  ],
+  "display": "existing phone networks"
+ },
+ "2": {
+  "accept": [
+   "press a button",
+   "press button"
+  ],
+  "display": "press a button"
+ },
+ "3": {
+  "accept": [
+   "in cars",
+   "cars"
+  ],
+  "display": "in cars"
+ },
+ "4": {
+  "accept": [
+   "the second generation",
+   "second generation",
+   "2G",
+   "the second generation (2G)"
+  ],
+  "display": "the second generation (2G)"
+ },
+ "5": {
+  "accept": [
+   "battery design",
+   "battery"
+  ],
+  "display": "battery design"
+ },
+ "6": {
+  "accept": [
+   "machine-generated",
+   "machine generated",
+   "a machine-generated"
+  ],
+  "display": "machine-generated"
+ },
+ "7": {
+  "accept": [
+   "wirelessly",
+   "simultaneously"
+  ],
+  "display": "wirelessly"
+ },
+ "8": {
+  "accept": [
+   "paired spectrum",
+   "a paired spectrum"
+  ],
+  "display": "paired spectrum"
+ },
+ "9": {
+  "accept": [
+   "uplink",
+   "the uplink"
+  ],
+  "display": "uplink"
+ },
+ "10": {
+  "accept": [
+   "downlink",
+   "the downlink"
+  ],
+  "display": "downlink"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "12": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "16": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "17": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "18": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "19": {
+  "accept": [
+   "FALSE",
+   "NOT GIVEN"
+  ],
+  "display": "FALSE  (NOT GIVEN also accepted until Pioneer confirms)"
+ },
+ "20": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "21": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "22": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "23": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "24": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "25": {
+  "accept": [
+   "respiratory tract",
+   "the respiratory tract"
+  ],
+  "display": "respiratory tract"
+ },
+ "26": {
+  "accept": [
+   "human to human",
+   "from human to human",
+   "human-to-human"
+  ],
+  "display": "human to human"
+ },
+ "27": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "28": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "29": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "32": {
+  "accept": [
+   "market research"
+  ],
+  "display": "market research"
+ },
+ "33": {
+  "accept": [
+   "local government controls",
+   "government controls"
+  ],
+  "display": "local government controls"
+ },
+ "34": {
+  "accept": [
+   "price list",
+   "the price list"
+  ],
+  "display": "price list"
+ },
+ "35": {
+  "accept": [
+   "maximum number",
+   "maximum number of units"
+  ],
+  "display": "maximum number"
+ },
+ "36": {
+  "accept": [
+   "limited market",
+   "a limited market"
+  ],
+  "display": "limited market"
+ },
+ "37": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "38": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "39": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "40": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ }
+}

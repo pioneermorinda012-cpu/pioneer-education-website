@@ -6,7 +6,7 @@ import { requireStudent } from "@/lib/guard";
 import { allows, homeFor, SKILL_AREAS } from "@/lib/access";
 import { redirect } from "next/navigation";
 import PracticeNav from "@/components/practice/PracticeNav";
-import { labItem, TASKS } from "@/lib/labs";
+import { labItem, TASKS, LISTENING_EXTRAS, READING_EXTRAS } from "@/lib/labs";
 
 export const dynamic = "force-dynamic";
 
@@ -114,6 +114,39 @@ export default async function PracticeHome({
           </div>
         </section>
       )}
+
+      {/* Extra material for this section: a whole listening paper and the
+          map questions, or the vocabulary that comes out of the reading
+          papers. Beside the tests, not instead of them. */}
+      {(() => {
+        const extras =
+          active === "AL" || active === "GL" ? LISTENING_EXTRAS :
+          active === "AR" || active === "GR" ? READING_EXTRAS : [];
+        return extras.length > 0 && (
+          <section className="pr-set">
+            <h2>More practice</h2>
+            <div className="pr-rows">
+              {extras.map((x) => (
+                <div className="pr-row" key={x.id}>
+                  <div>
+                    <div className="nm">{x.title}</div>
+                    <div className="fx">{x.blurb}</div>
+                    <div className="fx">
+                      <span>{x.count} questions</span>
+                      <span>marks itself</span>
+                    </div>
+                  </div>
+                  <div className="go">
+                    <Link className="btn btn-outline" href={`/practice/lab/${x.id}`} prefetch={false}>
+                      Open
+                    </Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
 
       {mine.length === 0 && (
         <div className="pr-note">

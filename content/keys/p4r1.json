@@ -1,0 +1,247 @@
+{
+ "1": {
+  "accept": [
+   "role"
+  ],
+  "display": "role"
+ },
+ "2": {
+  "accept": [
+   "survival"
+  ],
+  "display": "survival"
+ },
+ "3": {
+  "accept": [
+   "the wild"
+  ],
+  "display": "the wild"
+ },
+ "4": {
+  "accept": [
+   "protection"
+  ],
+  "display": "protection"
+ },
+ "5": {
+  "accept": [
+   "genes"
+  ],
+  "display": "genes"
+ },
+ "6": {
+  "accept": [
+   "American football"
+  ],
+  "display": "American football"
+ },
+ "7": {
+  "accept": [
+   "passing the ball"
+  ],
+  "display": "passing the ball"
+ },
+ "8": {
+  "accept": [
+   "opinions"
+  ],
+  "display": "opinions"
+ },
+ "9": {
+  "accept": [
+   "filmed"
+  ],
+  "display": "filmed"
+ },
+ "10": {
+  "accept": [
+   "moved her foot"
+  ],
+  "display": "moved her foot"
+ },
+ "11": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "12": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "headphones"
+  ],
+  "display": "headphones"
+ },
+ "15": {
+  "accept": [
+   "digital music"
+  ],
+  "display": "digital music"
+ },
+ "16": {
+  "accept": [
+   "the volume"
+  ],
+  "display": "the volume"
+ },
+ "17": {
+  "accept": [
+   "120 decibels"
+  ],
+  "display": "120 decibels"
+ },
+ "18": {
+  "accept": [
+   "(decibel) level",
+   "level"
+  ],
+  "display": "(decibel) level / level"
+ },
+ "19": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "20": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "21": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "22": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "23": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "24": {
+  "accept": [
+   "(a) virtual (world)",
+   "virtual (world)",
+   "(a) virtual",
+   "(a) virtualworld"
+  ],
+  "display": "(a) virtual (world) / virtual (world) / (a) virtual"
+ },
+ "25": {
+  "accept": [
+   "moral implications"
+  ],
+  "display": "moral implications"
+ },
+ "26": {
+  "accept": [
+   "linguistic creativity"
+  ],
+  "display": "linguistic creativity"
+ },
+ "27": {
+  "accept": [
+   "v"
+  ],
+  "display": "v"
+ },
+ "28": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "29": {
+  "accept": [
+   "I"
+  ],
+  "display": "I"
+ },
+ "30": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "31": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "32": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "33": {
+  "accept": [
+   "(human) characteristics",
+   "characteristics"
+  ],
+  "display": "(human) characteristics / characteristics"
+ },
+ "34": {
+  "accept": [
+   "identical twins"
+  ],
+  "display": "identical twins"
+ },
+ "35": {
+  "accept": [
+   "signature"
+  ],
+  "display": "signature"
+ },
+ "36": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "37": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "38": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "39": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "40": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ }
+}

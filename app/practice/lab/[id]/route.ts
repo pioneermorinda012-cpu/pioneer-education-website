@@ -30,9 +30,9 @@ export async function GET(
   }
 
   const back =
-    item.id === "listening" ? { href: "/practice?skill=AL", label: "← Listening tests" } :
-    item.id === "reading" || item.kind === "task" ? { href: `/practice?skill=${allows(session, ["academic"]) ? "AR" : "GR"}`, label: "← Reading tests" } :
-    item.id === "writing" ? { href: "/practice/writing?task=2", label: "← Writing" } :
+    item.id === "listening" || item.kind === "listen" ? { href: "/practice?skill=AL", label: "← Listening tests" } :
+    item.id === "reading" || item.kind === "task" || item.kind === "read" ? { href: `/practice?skill=${allows(session, ["academic"]) ? "AR" : "GR"}`, label: "← Reading tests" } :
+    item.id === "writing" || item.kind === "write" ? { href: "/practice/writing?task=2", label: "← Writing" } :
     { href: "/practice/speaking", label: "← Speaking" };
 
   /* The labs' main column is a flex item that grows to fit its widest line,

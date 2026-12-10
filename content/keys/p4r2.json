@@ -1,0 +1,259 @@
+{
+ "1": {
+  "any": [
+   "A",
+   "E",
+   "G"
+  ],
+  "pick": 3,
+  "lead": 1,
+  "idx": 0,
+  "display": "A, E, G  (Q1–3, any order)"
+ },
+ "2": {
+  "any": [
+   "A",
+   "E",
+   "G"
+  ],
+  "pick": 3,
+  "lead": 1,
+  "idx": 1,
+  "display": "A, E, G  (Q1–3, any order)"
+ },
+ "3": {
+  "any": [
+   "A",
+   "E",
+   "G"
+  ],
+  "pick": 3,
+  "lead": 1,
+  "idx": 2,
+  "display": "A, E, G  (Q1–3, any order)"
+ },
+ "4": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "5": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "6": {
+  "accept": [
+   "v"
+  ],
+  "display": "v"
+ },
+ "7": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "8": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "9": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "10": {
+  "accept": [
+   "American colonies"
+  ],
+  "display": "American colonies"
+ },
+ "11": {
+  "accept": [
+   "New South Wales"
+  ],
+  "display": "New South Wales"
+ },
+ "12": {
+  "accept": [
+   "prison colony"
+  ],
+  "display": "prison colony"
+ },
+ "13": {
+  "accept": [
+   "Sydney Cove"
+  ],
+  "display": "Sydney Cove"
+ },
+ "14": {
+  "accept": [
+   "rips"
+  ],
+  "display": "rips"
+ },
+ "15": {
+  "accept": [
+   "pandanus"
+  ],
+  "display": "pandanus"
+ },
+ "16": {
+  "accept": [
+   "wide"
+  ],
+  "display": "wide"
+ },
+ "17": {
+  "accept": [
+   "tapered"
+  ],
+  "display": "tapered"
+ },
+ "18": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "19": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "20": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "21": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "22": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "23": {
+  "accept": [
+   "animals"
+  ],
+  "display": "animals"
+ },
+ "24": {
+  "accept": [
+   "New Caledonia"
+  ],
+  "display": "New Caledonia"
+ },
+ "25": {
+  "accept": [
+   "physical laws"
+  ],
+  "display": "physical laws"
+ },
+ "26": {
+  "accept": [
+   "chimpanzees",
+   "chimps"
+  ],
+  "display": "chimpanzees"
+ },
+ "27": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "28": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "29": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "30": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "31": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "32": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "33": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "34": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "35": {
+  "accept": [
+   "volcanic eruption"
+  ],
+  "display": "volcanic eruption"
+ },
+ "36": {
+  "accept": [
+   "the media"
+  ],
+  "display": "the media"
+ },
+ "37": {
+  "accept": [
+   "England"
+  ],
+  "display": "England"
+ },
+ "38": {
+  "accept": [
+   "local economy",
+   "economy"
+  ],
+  "display": "local economy"
+ },
+ "39": {
+  "accept": [
+   "island’s stamps"
+  ],
+  "display": "island’s stamps"
+ },
+ "40": {
+  "accept": [
+   "hurricane"
+  ],
+  "display": "hurricane"
+ }
+}

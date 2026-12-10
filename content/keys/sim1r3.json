@@ -1,0 +1,248 @@
+{
+ "1": {
+  "accept": [
+   "identical",
+   "practically identical"
+  ],
+  "display": "identical"
+ },
+ "2": {
+  "accept": [
+   "balls of paper",
+   "paper balls"
+  ],
+  "display": "balls of paper"
+ },
+ "3": {
+  "accept": [
+   "female"
+  ],
+  "display": "female"
+ },
+ "4": {
+  "accept": [
+   "fruit flies",
+   "flies"
+  ],
+  "display": "fruit flies"
+ },
+ "5": {
+  "accept": [
+   "mosquitofish",
+   "mosquito fish"
+  ],
+  "display": "mosquitofish"
+ },
+ "6": {
+  "accept": [
+   "surface area",
+   "overall surface area"
+  ],
+  "display": "surface area"
+ },
+ "7": {
+  "accept": [
+   "sugar water"
+  ],
+  "display": "sugar water"
+ },
+ "8": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "9": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "10": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "11": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "12": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "13": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "14": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "15": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "16": {
+  "accept": [
+   "v"
+  ],
+  "display": "v"
+ },
+ "17": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "18": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "19": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "20": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "21": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "22": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "23": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "24": {
+  "accept": [
+   "industrial"
+  ],
+  "display": "industrial"
+ },
+ "25": {
+  "accept": [
+   "indestructible"
+  ],
+  "display": "indestructible"
+ },
+ "26": {
+  "accept": [
+   "seasons",
+   "season"
+  ],
+  "display": "seasons"
+ },
+ "27": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "28": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "29": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "30": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "31": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "32": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "33": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "34": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "35": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "36": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "37": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — verbal"
+ },
+ "38": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — adult"
+ },
+ "39": {
+  "accept": [
+   "E"
+  ],
+  "display": "E — inquisitive"
+ },
+ "40": {
+  "accept": [
+   "I"
+  ],
+  "display": "I — unfamiliar"
+ }
+}
