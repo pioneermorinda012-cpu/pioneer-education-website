@@ -62,6 +62,38 @@ export function allows(s: Pick<Session, "role" | "access"> | null | undefined, n
   return need.some((a) => s.access!.includes(a));
 }
 
+/* ---------- papers the teacher releases one at a time ----------
+ *
+ * A module (Academic, GT, …) opens a whole shelf of papers at once. Some
+ * material is not meant to work that way: the Pioneer BC papers are given out
+ * one test at a time, so a student sits test 1 this week and does not have
+ * test 2 in front of them until the teacher says so.
+ *
+ * A paper in one of these sets is closed to every student until its id is on
+ * that student's list. Note that this is the opposite default from modules: a
+ * student with no settings row at all opens every module, but opens none of
+ * these papers. A paper held back has to stay held back, including for a login
+ * made before any of this existed.
+ */
+export const LOCKED_SETS: readonly string[] = ["Pioneer BC"];
+
+export const isLockedSet = (set: string): boolean => LOCKED_SETS.includes(set);
+
+/** The paper as the catalogue describes it — only the parts this check needs. */
+export type PaperRef = { id: string; skill: SkillCode; set: string };
+
+/** May this session open this particular paper? */
+export function allowsPaper(
+  s: Pick<Session, "role" | "access" | "papers"> | null | undefined,
+  paper: PaperRef,
+): boolean {
+  if (!s) return false;
+  if (s.role === "teacher") return true;
+  if (!allows(s, SKILL_AREAS[paper.skill])) return false;
+  if (!isLockedSet(paper.set)) return true;
+  return Array.isArray(s.papers) && s.papers.includes(paper.id);
+}
+
 /** Where to send a student when the page they asked for is not in their course. */
 export function homeFor(s: Pick<Session, "role" | "access">): string {
   if (s.role === "teacher" || !Array.isArray(s.access)) return "/practice?skill=AL";
@@ -96,10 +128,23 @@ async function rest(path: string, init: RequestInit = {}) {
  *   until     for a module bought online, when it runs out (ISO date).
  *             A module with no date never runs out (the teacher's own).
  *   payments  Razorpay payment ids already counted, so a webhook Razorpay
- *             sends twice does not add the time twice. */
-export type AccessRow = { access: Area[]; until: Partial<Record<Area, string>>; payments: string[] };
+ *             sends twice does not add the time twice.
+ *   papers    ids of individually released papers (see LOCKED_SETS), e.g.
+ *             ["bcr1"]. Absent or empty means none of them are open. */
+export type AccessRow = {
+  access: Area[]; until: Partial<Record<Area, string>>; payments: string[]; papers: string[];
+};
 
-type Row = { id: string; student_id: string; answers: { access?: unknown; until?: unknown; payments?: unknown } | null };
+type Row = {
+  id: string; student_id: string;
+  answers: { access?: unknown; until?: unknown; payments?: unknown; papers?: unknown } | null;
+};
+
+/** Paper ids from a stored row: strings only, no repeats. */
+export function cleanPapers(x: unknown): string[] {
+  const given = Array.isArray(x) ? x : [];
+  return [...new Set(given.filter((v): v is string => typeof v === "string" && /^[a-z0-9-]+$/.test(v)))];
+}
 
 function parse(r: Row): AccessRow {
   const access = cleanAreas(r.answers?.access);
@@ -113,7 +158,7 @@ function parse(r: Row): AccessRow {
   const payments = Array.isArray(r.answers?.payments)
     ? (r.answers!.payments as unknown[]).filter((x): x is string => typeof x === "string").slice(-50)
     : [];
-  return { access, until, payments };
+  return { access, until, payments, papers: cleanPapers(r.answers?.papers) };
 }
 
 /** The modules that are open right now: listed, and not run out. */
@@ -150,7 +195,10 @@ export async function allAccess(): Promise<Record<string, AccessRow>> {
 }
 
 async function writeRow(studentId: string, row: AccessRow): Promise<void> {
-  const answers = { access: cleanAreas(row.access), until: row.until, payments: row.payments.slice(-50) };
+  const answers = {
+    access: cleanAreas(row.access), until: row.until,
+    payments: row.payments.slice(-50), papers: cleanPapers(row.papers),
+  };
   const existing = (await rest(
     `attempts?select=id&student_id=eq.${encodeURIComponent(studentId)}&skill=eq.${SKILL}`,
   )) as { id: string }[] | null;
@@ -178,13 +226,22 @@ async function writeRow(studentId: string, row: AccessRow): Promise<void> {
  * date from the modules named in it.
  */
 export async function setAccess(studentId: string, areas: Area[], clear: Area[] = []): Promise<void> {
-  const before = (await getAccessRow(studentId)) ?? { access: [], until: {}, payments: [] };
+  const before = (await getAccessRow(studentId)) ?? { access: [], until: {}, payments: [], papers: [] };
   const access = cleanAreas(areas);
   const until: Partial<Record<Area, string>> = {};
   for (const a of access) {
     if (before.until[a] && !clear.includes(a)) until[a] = before.until[a];
   }
-  await writeRow(studentId, { access, until, payments: before.payments });
+  await writeRow(studentId, { access, until, payments: before.payments, papers: before.papers });
+}
+
+/**
+ * The teacher's per-paper ticks. Replaces the whole list, so unticking a paper
+ * closes it again. Everything else on the row is left exactly as it was.
+ */
+export async function setPapers(studentId: string, papers: string[]): Promise<void> {
+  const before = (await getAccessRow(studentId)) ?? { access: [], until: {}, payments: [], papers: [] };
+  await writeRow(studentId, { ...before, papers: cleanPapers(papers) });
 }
 
 /** Calendar months later, kept inside the month: 31 Jan + 1 month = 28/29 Feb. */
@@ -212,7 +269,10 @@ export function addPaidTime(
   row: AccessRow, areas: Area[], months: number, paymentId: string, now = new Date(),
 ): { row: AccessRow; until: Partial<Record<Area, string>>; already: boolean } {
   if (row.payments.includes(paymentId)) return { row, until: {}, already: true };
-  const next: AccessRow = { access: [...row.access], until: { ...row.until }, payments: [...row.payments, paymentId] };
+  const next: AccessRow = {
+    access: [...row.access], until: { ...row.until },
+    payments: [...row.payments, paymentId], papers: [...row.papers],
+  };
   const until: Partial<Record<Area, string>> = {};
   for (const a of areas) {
     const has = next.access.includes(a);

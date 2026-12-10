@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { findStudentForLogin, supabaseReady } from "@/lib/students";
 import { verifyPin, signSession, COOKIE, SESSION_HOURS, type Session } from "@/lib/session";
-import { getAccess, homeFor } from "@/lib/access";
+import { getAccessRow, activeAreas, homeFor } from "@/lib/access";
 import { clear, hit, peek, visitor, wait } from "@/lib/ratelimit";
 
 /* Wrong passwords: 5 per student code in 15 minutes, then that code waits out
@@ -79,7 +79,13 @@ export async function POST(req: NextRequest) {
   // student is asked to try again: signing them in without it would open
   // everything, including courses whose paid time has run out.
   let access: Session["access"];
-  try { access = await getAccess(student.id); } catch {
+  let papers: string[] = [];
+  try {
+    // one read: the modules this login opens, and the papers released to it
+    const row = await getAccessRow(student.id);
+    access = row ? activeAreas(row) : undefined;
+    papers = row?.papers ?? [];
+  } catch {
     return NextResponse.json({ error: "Could not reach the database. Try again." }, { status: 502 });
   }
 
@@ -90,6 +96,7 @@ export async function POST(req: NextRequest) {
     batch: student.batch ?? undefined,
     role: "student",
     ...(access ? { access } : {}),
+    ...(papers.length ? { papers } : {}),
     exp: Date.now() + SESSION_HOURS * 60 * 60 * 1000,
   };
   const res = NextResponse.json({ ok: true, name: student.full_name, home: homeFor({ role: "student", access }) });

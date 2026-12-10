@@ -65,6 +65,9 @@ export default function TeacherPage() {
   const [attempts, setAttempts] = useState<Att[]>([]);
   const [names, setNames] = useState<Record<string, string>>({});
   const [access, setAccessMap] = useState<Record<string, string[]>>({});
+  /* papers the teacher hands out one at a time, and which ones exist */
+  const [papers, setPapersMap] = useState<Record<string, string[]>>({});
+  const [locked, setLocked] = useState<{ id: string; set: string; label: string }[]>([]);
   type WBand = {
     student_id: string; kind: string; status: string; submitted_at: string;
     teacher_band: number | null; auto_band: number | null;
@@ -82,7 +85,8 @@ export default function TeacherPage() {
   const [group, setGroup] = useState<Group>("all");
   const [q, setQ] = useState("");
   const [until, setUntilMap] = useState<Record<string, Record<string, string>>>({});
-  const [editing, setEditing] = useState<{ id: string; areas: string[]; clear: string[] } | null>(null);
+  const [editing, setEditing] =
+    useState<{ id: string; areas: string[]; clear: string[]; papers: string[] } | null>(null);
   const [tab, setTab] = useState<"results" | "sent" | "writing" | "people" | "fees" | "admissions">("results");
   const [payFor, setPayFor] = useState<{ id: string; areas: string[]; months: 1 | 3 } | null>(null);
   type Sent = { id: string; student_id: string; submitted_at: string; title: string; score: string; name: string; code: string; batch: string | null };
@@ -115,6 +119,8 @@ export default function TeacherPage() {
     setAttempts(d.attempts ?? []);
     setNames(d.names ?? {});
     setAccessMap(d.access ?? {});
+    setPapersMap(d.papers ?? {});
+    setLocked(d.locked ?? []);
     setUntilMap(d.until ?? {});
     setWbands(d.wbands ?? []);
     setWeakCode(Boolean(d.weakCode));
@@ -209,7 +215,8 @@ export default function TeacherPage() {
 
   async function saveAccess() {
     if (!editing) return;
-    if (await post({ action: "access", id: editing.id, access: editing.areas, clear: editing.clear })) {
+    if (await post({ action: "access", id: editing.id, access: editing.areas,
+                     clear: editing.clear, papers: editing.papers })) {
       setEditing(null);
       load();
     }
@@ -278,6 +285,7 @@ export default function TeacherPage() {
     access: (access[st.id] ?? []) as never,
     until: (until[st.id] ?? {}) as never,
     payments: [] as string[],
+    papers: [] as string[],
   }]));
   const chase = needsAttention(students, feeRows, Date.now());
   const feeCount = feeSummary(students, feeRows, Date.now());
@@ -948,6 +956,8 @@ export default function TeacherPage() {
                               return `${areaLabel(k)} (${over ? "ended" : "until"} ${shortDate(end)})`;
                             }).join(" + ")
                           : "Opens everything"}
+                        {(papers[s2.id] ?? []).length > 0 &&
+                          ` · ${papers[s2.id].length} released test${papers[s2.id].length === 1 ? "" : "s"}`}
                       </span>
                     </div>
                     {editing?.id === s2.id && (
@@ -969,6 +979,24 @@ export default function TeacherPage() {
                             )}
                           </label>
                         ))}
+                        {locked.length > 0 && (
+                          /* Papers given out one test at a time. A student who
+                             has the module still cannot open these until the
+                             paper itself is ticked here. */
+                          <div style={{ flexBasis: "100%", marginTop: 6 }}>
+                            <div style={{ fontSize: "0.72rem", letterSpacing: "0.06em",
+                              textTransform: "uppercase", color: "var(--grey)", marginBottom: 4 }}>
+                              Tests released one at a time
+                            </div>
+                            {locked.map((lp) => (
+                              <label key={lp.id} style={{ display: "block" }}>
+                                <input type="checkbox" checked={editing.papers.includes(lp.id)}
+                                       onChange={() => setEditing({ ...editing, papers: flip(editing.papers, lp.id) })} />
+                                {lp.label}
+                              </label>
+                            ))}
+                          </div>
+                        )}
                         <button className="btn" type="button" onClick={saveAccess} disabled={busy || !editing.areas.length}>
                           Save
                         </button>
@@ -978,7 +1006,8 @@ export default function TeacherPage() {
                   </div>
                   <div className="go go-many" style={{ display: "flex", gap: 8 }}>
                     <button className="btn ghost" type="button" disabled={busy}
-                            onClick={() => setEditing({ id: s2.id, areas: access[s2.id] ?? AREAS.map((a) => a.key), clear: [] })}>
+                            onClick={() => setEditing({ id: s2.id, areas: access[s2.id] ?? AREAS.map((a) => a.key),
+                                                        clear: [], papers: papers[s2.id] ?? [] })}>
                       Modules
                     </button>
                     <button className="btn ghost" type="button" onClick={() => resetPin(s2)} disabled={busy}>

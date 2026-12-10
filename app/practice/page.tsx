@@ -3,7 +3,7 @@ import { cookies } from "next/headers";
 import { getCatalogue, SKILLS, type SkillCode } from "@/lib/catalogue";
 import { attemptsForStudent, attemptsReady } from "@/lib/attempts";
 import { requireStudent } from "@/lib/guard";
-import { allows, homeFor, SKILL_AREAS } from "@/lib/access";
+import { allows, allowsPaper, homeFor, SKILL_AREAS } from "@/lib/access";
 import { redirect } from "next/navigation";
 import PracticeNav from "@/components/practice/PracticeNav";
 import { labItem, TASKS, LISTENING_EXTRAS, READING_EXTRAS } from "@/lib/labs";
@@ -159,7 +159,8 @@ export default async function PracticeHome({
           <h2>{set.name}</h2>
           <div className="pr-rows">
             {set.tests.map((t) => (
-              <div className="pr-row" key={t.id}>
+              <div className="pr-row" key={t.id}
+                style={allowsPaper(session, t) ? undefined : { opacity: 0.62 }}>
                 <div>
                   <div className="nm">
                     {label} — {t.label}
@@ -181,12 +182,22 @@ export default async function PracticeHome({
                       <span className="lb">done</span>{best[t.id].band.toFixed(1)}
                       {best[t.id].tries > 1 && <span className="lb">×{best[t.id].tries}</span>}
                     </span>
+                  ) : !allowsPaper(session, t) ? (
+                    <span className="pr-band none">Ask your teacher</span>
                   ) : (
                     <span className="pr-band none">{t.keyed ? "Not attempted" : "Not marked here"}</span>
                   )}
                 </div>
                 <div className="go">
-                  {t.keyed ? (
+                  {!allowsPaper(session, t) ? (
+                    /* Held back by the teacher. The paper is listed so the
+                       student knows it exists and can ask for it; it simply
+                       has no way in until the teacher ticks it. */
+                    <span className="btn btn-outline" aria-disabled="true"
+                      style={{ opacity: 0.5, cursor: "not-allowed", pointerEvents: "none" }}>
+                      🔒 Locked
+                    </span>
+                  ) : t.keyed ? (
                     <Link
                       className={best[t.id] ? "btn btn-outline" : "btn btn-coral"}
                       href={`/practice/test/${t.id}`}

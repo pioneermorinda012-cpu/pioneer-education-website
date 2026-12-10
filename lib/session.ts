@@ -20,6 +20,9 @@ export type Session = {
   owner?: boolean;
   /** modules this login opens (lib/access.ts); absent means everything */
   access?: ("academic" | "gt" | "english" | "pte" | "german" | "french")[];
+  /** individually released papers (lib/access.ts LOCKED_SETS); absent means
+   *  none of them — the opposite default from `access`, deliberately */
+  papers?: string[];
   exp: number;      // ms since epoch
 };
 

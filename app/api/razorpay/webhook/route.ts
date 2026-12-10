@@ -94,7 +94,7 @@ function untilText(until: Partial<Record<Area, string>>): string {
   return [...byDate.entries()].map(([d, as]) => `${as.map(areaName).join(" and ")} until ${d}`).join("; ");
 }
 
-const EMPTY: AccessRow = { access: [], until: {}, payments: [] };
+const EMPTY: AccessRow = { access: [], until: {}, payments: [], papers: [] };
 
 async function tellOwner(subject: string, html: string, text: string) {
   const owner = process.env.OWNER_EMAIL;

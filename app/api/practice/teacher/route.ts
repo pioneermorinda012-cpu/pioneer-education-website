@@ -4,8 +4,8 @@ import {
 } from "@/lib/students";
 import { recentAttempts, attemptsForStudent } from "@/lib/attempts";
 import { getCatalogue } from "@/lib/catalogue";
-import { allAccess, cleanAreas, setAccess, addPaidTime, getAccessRow, saveAccessRow }
-  from "@/lib/access";
+import { allAccess, cleanAreas, cleanPapers, setAccess, setPapers, isLockedSet,
+  addPaidTime, getAccessRow, saveAccessRow } from "@/lib/access";
 import { paymentsMissing } from "@/lib/razorpay";
 import { esc, letter, mailReady, sendMail, siteUrl } from "@/lib/mail";
 import { audience, pushReady, sendEach } from "@/lib/push";
@@ -219,13 +219,20 @@ export async function GET(req: NextRequest) {
     }));
     // modules per student, and the end date of any bought online
     const accessMap: Record<string, string[]> = {}, untilMap: Record<string, Record<string, string>> = {};
+    const papersMap: Record<string, string[]> = {};
     for (const [id, row] of Object.entries(access)) {
       accessMap[id] = row.access;
       if (Object.keys(row.until).length) untilMap[id] = row.until as Record<string, string>;
+      if (row.papers.length) papersMap[id] = row.papers;
     }
+    /* Papers the teacher hands out one at a time, so the list can show a tick
+       per paper rather than a hard-coded list that goes stale. */
+    const locked = catalogue
+      .filter((c) => isLockedSet(c.set))
+      .map((c) => ({ id: c.id, set: c.set, label: `${c.skillLabel} — ${c.label}` }));
     return NextResponse.json({
       configured: true, authed: true, students, attempts, names, wbands,
-      access: accessMap, until: untilMap, weakCode,
+      access: accessMap, until: untilMap, papers: papersMap, locked, weakCode,
     });
   } catch (e) {
     return NextResponse.json(
@@ -337,7 +344,11 @@ export async function POST(req: NextRequest) {
         return NextResponse.json({ error: "Tick at least one module." }, { status: 400 });
       }
       // `clear`: modules whose online end date the teacher removed
-      await setAccess(String(body.id ?? ""), access, cleanAreas(body.clear));
+      const id = String(body.id ?? "");
+      await setAccess(id, access, cleanAreas(body.clear));
+      /* The papers released to this student, when the form sent them. Absent
+         means "leave them alone", an empty array means "close them all". */
+      if (Array.isArray(body.papers)) await setPapers(id, cleanPapers(body.papers));
       return NextResponse.json({ ok: true, access });
     }
 
@@ -470,7 +481,7 @@ export async function POST(req: NextRequest) {
       if (!areas.length) {
         return NextResponse.json({ error: "Choose at least one module." }, { status: 400 });
       }
-      const row = (await getAccessRow(id)) ?? { access: [], until: {}, payments: [] };
+      const row = (await getAccessRow(id)) ?? { access: [], until: {}, payments: [], papers: [] };
       const stamp = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, "");
       const r = addPaidTime(row, areas, months, `counter:${id}:${stamp}`);
       if (!r.already) await saveAccessRow(id, r.row);

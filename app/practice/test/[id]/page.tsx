@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import Player, { type Test } from "@/components/practice/Player";
 import { getTest, getCatalogue } from "@/lib/catalogue";
 import { requireStudent } from "@/lib/guard";
-import { allows, SKILL_AREAS } from "@/lib/access";
+import { allowsPaper } from "@/lib/access";
 import { redirect } from "next/navigation";
 
 /* A test paper is never prerendered and never cached. It is one student's
@@ -28,8 +28,9 @@ export default async function TestPage({ params }: { params: Promise<{ id: strin
   // player says so at the end instead of inventing a band.
   const entry = (await getCatalogue()).find((t) => t.id === test.id);
 
-  // a paper from a module this login does not open
-  if (entry && !allows(session, SKILL_AREAS[entry.skill])) {
+  // A paper from a module this login does not open, or one of the papers the
+  // teacher releases one at a time that has not been released to this student.
+  if (entry && !allowsPaper(session, entry)) {
     redirect(`/practice/locked?from=${encodeURIComponent(`/practice/test/${id}`)}`);
   }
 

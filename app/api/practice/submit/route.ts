@@ -7,7 +7,7 @@ import { readSession, COOKIE } from "@/lib/session";
 import { typeMap } from "@/lib/qtypes";
 import { getEvidence } from "@/lib/evidence";
 import { getTranscript } from "@/lib/transcript";
-import { allows, SKILL_AREAS } from "@/lib/access";
+import { allowsPaper } from "@/lib/access";
 import type { SkillCode } from "@/lib/catalogue";
 
 /**
@@ -55,12 +55,16 @@ export async function POST(req: NextRequest) {
     );
   }
 
-  // A paper from a module this login does not open is not marked for it.
+  // A paper from a module this login does not open is not marked for it, and
+  // neither is one of the papers the teacher releases one at a time that has
+  // not been released to this student. Gating the page alone would leave this
+  // route open to a direct POST.
   {
     const secret = process.env.PRACTICE_SESSION_SECRET ?? "";
     const s = secret ? await readSession((await cookies()).get(COOKIE)?.value, secret) : null;
-    const need = SKILL_AREAS[String(test.catalogue?.skill ?? "") as SkillCode];
-    if (s && need && !allows(s, need)) {
+    const skill = String(test.catalogue?.skill ?? "") as SkillCode;
+    const set = String(test.catalogue?.set ?? "");
+    if (s && skill && !allowsPaper(s, { id: String(test.id ?? ""), skill, set })) {
       return NextResponse.json({ error: "This test is not part of your course." }, { status: 403 });
     }
   }
