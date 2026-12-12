@@ -56,6 +56,13 @@ export const ENGLISH: EnglishItem[] = [
     blurb: "Proficiency English course in 13 units, with Hindi and Punjabi translations. Works offline.",
     tags: ["Proficiency", "C2"],
   },
+  {
+    id: "common-errors",
+    file: "common-errors.html",
+    title: "Common Errors in English",
+    blurb: "The mistakes that cost marks in nouns, pronouns and adjectives — 442 sentences over 26 rules, each with the correction, the reason behind it, and a quiz.",
+    tags: ["Grammar", "All levels"],
+  },
 ];
 
 export const englishItem = (id: string) => ENGLISH.find((p) => p.id === id) ?? null;
