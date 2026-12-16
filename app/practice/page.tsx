@@ -3,7 +3,7 @@ import { cookies } from "next/headers";
 import { getCatalogue, SKILLS, type SkillCode } from "@/lib/catalogue";
 import { attemptsForStudent, attemptsReady } from "@/lib/attempts";
 import { requireStudent } from "@/lib/guard";
-import { allows, allowsPaper, homeFor, SKILL_AREAS } from "@/lib/access";
+import { allows, allowsPaper, homeFor, isLockedSet, SKILL_AREAS } from "@/lib/access";
 import { redirect } from "next/navigation";
 import PracticeNav from "@/components/practice/PracticeNav";
 import { labItem, TASKS, LISTENING_EXTRAS, READING_EXTRAS } from "@/lib/labs";
@@ -164,6 +164,17 @@ export default async function PracticeHome({
                 <div>
                   <div className="nm">
                     {label} — {t.label}
+                    {isLockedSet(t.set) && session.role === "teacher" && (
+                      /* The teacher opens every paper, so without this they
+                         cannot tell which ones their students must be given
+                         one at a time. */
+                      <span style={{ marginLeft: 8, fontSize: "0.65rem", fontWeight: 700,
+                        letterSpacing: "0.05em", textTransform: "uppercase",
+                        background: "var(--coral-light)", color: "var(--coral-dark)",
+                        padding: "2px 7px", borderRadius: 999, verticalAlign: 2 }}>
+                        🔒 released one at a time
+                      </span>
+                    )}
                   </div>
                   <div className="fx">
                     <span>{t.total} questions</span>

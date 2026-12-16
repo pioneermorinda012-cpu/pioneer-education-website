@@ -1008,7 +1008,7 @@ export default function TeacherPage() {
                     <button className="btn ghost" type="button" disabled={busy}
                             onClick={() => setEditing({ id: s2.id, areas: access[s2.id] ?? AREAS.map((a) => a.key),
                                                         clear: [], papers: papers[s2.id] ?? [] })}>
-                      Modules
+                      Modules &amp; tests
                     </button>
                     <button className="btn ghost" type="button" onClick={() => resetPin(s2)} disabled={busy}>
                       Reset PIN
