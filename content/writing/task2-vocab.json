@@ -3435,5 +3435,705 @@
    "gain a competitive edge",
    "ground-breaking discoveries"
   ]
+ },
+ "w2-69": {
+  "words": [
+   {
+    "w": "ageing population",
+    "m": "a country where the share of older people is rising"
+   },
+   {
+    "w": "life expectancy",
+    "m": "how long the average person is expected to live"
+   },
+   {
+    "w": "birth rate",
+    "m": "the number of babies born for every 1,000 people"
+   },
+   {
+    "w": "pension",
+    "m": "money paid regularly to someone who has retired"
+   },
+   {
+    "w": "workforce",
+    "m": "all the people available to work in a country"
+   },
+   {
+    "w": "dependency ratio",
+    "m": "the number of non-working people supported by each worker"
+   },
+   {
+    "w": "retirement age",
+    "m": "the age at which people are expected to stop working"
+   },
+   {
+    "w": "elderly care",
+    "m": "looking after old people who cannot fully look after themselves"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "There are more old people now.",
+    "better": "The proportion of elderly citizens is rising steadily in most developed nations."
+   },
+   {
+    "basic": "Old people need a lot of money from the government.",
+    "better": "An ageing population places a considerable strain on state pension and healthcare budgets."
+   },
+   {
+    "basic": "Young people have to pay for them.",
+    "better": "A shrinking workforce must support a growing number of retirees, pushing up the dependency ratio."
+   },
+   {
+    "basic": "People should work until they are older.",
+    "better": "Raising the retirement age would keep experienced workers in employment for longer."
+   },
+   {
+    "basic": "Old people can still do useful things.",
+    "better": "Older citizens contribute a great deal through voluntary work, childcare and accumulated expertise."
+   },
+   {
+    "basic": "Hospitals will be very busy.",
+    "better": "Demand for medical and residential care is likely to outstrip what health services can provide."
+   }
+  ],
+  "collocations": [
+   "place a strain on public finances",
+   "raise the retirement age",
+   "a shrinking workforce",
+   "live independently for longer",
+   "fund state pensions",
+   "ease the burden on carers"
+  ]
+ },
+ "w2-70": {
+  "words": [
+   {
+    "w": "bribery",
+    "m": "giving money or gifts to make someone act dishonestly"
+   },
+   {
+    "w": "corruption",
+    "m": "dishonest behaviour by people in power"
+   },
+   {
+    "w": "accountability",
+    "m": "being answerable for what you do"
+   },
+   {
+    "w": "transparency",
+    "m": "being open, so others can see what is happening"
+   },
+   {
+    "w": "embezzlement",
+    "m": "stealing money that was placed in your care"
+   },
+   {
+    "w": "whistleblower",
+    "m": "a person who reports wrongdoing inside an organisation"
+   },
+   {
+    "w": "vested interest",
+    "m": "a private reason for wanting something to stay as it is"
+   },
+   {
+    "w": "red tape",
+    "m": "unnecessary official rules that slow things down"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Corruption is very bad for a country.",
+    "better": "Corruption erodes public trust and diverts resources away from those who need them most."
+   },
+   {
+    "basic": "People pay money to get things done.",
+    "better": "Citizens often resort to bribery simply to obtain services they are already entitled to."
+   },
+   {
+    "basic": "Officials have low salaries so they take bribes.",
+    "better": "Inadequate public-sector pay creates a powerful incentive for officials to supplement their income illicitly."
+   },
+   {
+    "basic": "The government should punish them.",
+    "better": "Stricter enforcement, with meaningful penalties for both parties, would deter such practices."
+   },
+   {
+    "basic": "Everything should be more open.",
+    "better": "Greater transparency in public spending makes dishonest dealings far harder to conceal."
+   },
+   {
+    "basic": "Computers can stop corruption.",
+    "better": "Digitising public services removes the face-to-face contact in which bribes are usually demanded."
+   }
+  ],
+  "collocations": [
+   "stamp out corruption",
+   "demand a bribe",
+   "hold officials accountable",
+   "abuse a position of power",
+   "tighten enforcement",
+   "erode public trust"
+  ]
+ },
+ "w2-71": {
+  "words": [
+   {
+    "w": "culture shock",
+    "m": "the confusion felt on moving to a very different society"
+   },
+   {
+    "w": "homesickness",
+    "m": "sadness caused by being away from home"
+   },
+   {
+    "w": "integration",
+    "m": "becoming part of the society you have moved to"
+   },
+   {
+    "w": "language barrier",
+    "m": "difficulty caused by not sharing a language"
+   },
+   {
+    "w": "social norms",
+    "m": "the unwritten rules about how people behave"
+   },
+   {
+    "w": "isolation",
+    "m": "being cut off from other people"
+   },
+   {
+    "w": "adapt",
+    "m": "to change your behaviour to suit a new situation"
+   },
+   {
+    "w": "host country",
+    "m": "the country a person moves to"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Moving abroad is hard at first.",
+    "better": "The initial months in a new country are frequently marked by disorientation and homesickness."
+   },
+   {
+    "basic": "They cannot speak the language.",
+    "better": "A language barrier makes even routine tasks exhausting and discourages newcomers from socialising."
+   },
+   {
+    "basic": "Everything is different there.",
+    "better": "Unfamiliar social norms, food and routines can leave migrants feeling permanently out of place."
+   },
+   {
+    "basic": "They feel lonely.",
+    "better": "Prolonged isolation from family and familiar networks can affect mental health considerably."
+   },
+   {
+    "basic": "It gets better after some time.",
+    "better": "Most people adjust within a year, particularly once they build friendships in the host country."
+   },
+   {
+    "basic": "Universities should help them.",
+    "better": "Orientation programmes and language support help international students settle far more quickly."
+   }
+  ],
+  "collocations": [
+   "settle into a new country",
+   "overcome a language barrier",
+   "adapt to unfamiliar customs",
+   "build a support network",
+   "feel out of place",
+   "ease the transition"
+  ]
+ },
+ "w2-72": {
+  "words": [
+   {
+    "w": "doping",
+    "m": "using banned drugs to perform better in sport"
+   },
+   {
+    "w": "performance-enhancing drug",
+    "m": "a substance taken to improve athletic ability"
+   },
+   {
+    "w": "banned substance",
+    "m": "a drug an athlete is not permitted to take"
+   },
+   {
+    "w": "level playing field",
+    "m": "a situation where everyone competes under the same conditions"
+   },
+   {
+    "w": "drug testing",
+    "m": "checking athletes for banned substances"
+   },
+   {
+    "w": "integrity",
+    "m": "honesty and fairness"
+   },
+   {
+    "w": "sponsorship",
+    "m": "money paid to an athlete by a company"
+   },
+   {
+    "w": "ban",
+    "m": "an official order stopping someone from competing"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Some athletes take drugs to win.",
+    "better": "A minority of competitors resort to performance-enhancing substances to gain an unfair advantage."
+   },
+   {
+    "basic": "There is a lot of money in sport.",
+    "better": "The vast financial rewards on offer create enormous pressure to win at any cost."
+   },
+   {
+    "basic": "It is not fair on the others.",
+    "better": "Doping destroys the level playing field on which all competitive sport depends."
+   },
+   {
+    "basic": "The drugs are bad for their health.",
+    "better": "Many of these substances carry severe long-term health risks, including heart and liver damage."
+   },
+   {
+    "basic": "They should test athletes more.",
+    "better": "More frequent and less predictable testing would make detection considerably more likely."
+   },
+   {
+    "basic": "Young people copy their heroes.",
+    "better": "Athletes are role models, and their conduct influences how young people view fair play."
+   }
+  ],
+  "collocations": [
+   "test positive for a banned substance",
+   "gain an unfair advantage",
+   "impose a lifetime ban",
+   "damage the integrity of the sport",
+   "come under intense pressure",
+   "tighten anti-doping rules"
+  ]
+ },
+ "w2-73": {
+  "words": [
+   {
+    "w": "substance abuse",
+    "m": "using drugs or alcohol in a harmful way"
+   },
+   {
+    "w": "addiction",
+    "m": "being unable to stop taking something"
+   },
+   {
+    "w": "peer pressure",
+    "m": "the influence of friends on how you behave"
+   },
+   {
+    "w": "rehabilitation",
+    "m": "treatment that helps someone recover"
+   },
+   {
+    "w": "decriminalise",
+    "m": "to stop treating something as a crime"
+   },
+   {
+    "w": "gateway drug",
+    "m": "a mild drug thought to lead to stronger ones"
+   },
+   {
+    "w": "deterrent",
+    "m": "something that discourages people from acting"
+   },
+   {
+    "w": "relapse",
+    "m": "returning to a habit after having stopped"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Many young people take drugs.",
+    "better": "Substance abuse among adolescents has become a serious public-health concern in many countries."
+   },
+   {
+    "basic": "They do it because of their friends.",
+    "better": "Peer pressure is among the strongest predictors of experimentation during the teenage years."
+   },
+   {
+    "basic": "They are unhappy at home.",
+    "better": "Family breakdown and untreated mental illness frequently underlie addictive behaviour."
+   },
+   {
+    "basic": "Drugs ruin their health and their life.",
+    "better": "Prolonged use damages both physical health and the ability to hold down work or study."
+   },
+   {
+    "basic": "Prison is not the answer.",
+    "better": "Treating addiction as an illness rather than a crime produces better long-term outcomes than imprisonment."
+   },
+   {
+    "basic": "Schools should teach them about it.",
+    "better": "Honest education in schools, delivered early, is a more effective deterrent than warnings alone."
+   }
+  ],
+  "collocations": [
+   "fall into addiction",
+   "give in to peer pressure",
+   "seek professional help",
+   "break the cycle of dependency",
+   "impose harsher penalties",
+   "fund rehabilitation programmes"
+  ]
+ },
+ "w2-74": {
+  "words": [
+   {
+    "w": "divorce rate",
+    "m": "how often marriages end, as a share of all marriages"
+   },
+   {
+    "w": "separation",
+    "m": "a couple living apart without being divorced"
+   },
+   {
+    "w": "financial independence",
+    "m": "being able to support yourself with your own money"
+   },
+   {
+    "w": "incompatibility",
+    "m": "being unable to live happily together"
+   },
+   {
+    "w": "custody",
+    "m": "the legal right to care for a child"
+   },
+   {
+    "w": "marriage counselling",
+    "m": "professional help for couples in difficulty"
+   },
+   {
+    "w": "stigma",
+    "m": "strong public disapproval of something"
+   },
+   {
+    "w": "commitment",
+    "m": "the willingness to stay with someone and work at it"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "More people get divorced now.",
+    "better": "Divorce rates have climbed sharply across much of the world over recent decades."
+   },
+   {
+    "basic": "Women can earn their own money now.",
+    "better": "Growing financial independence means women are no longer obliged to remain in unhappy marriages."
+   },
+   {
+    "basic": "It is easier to get divorced.",
+    "better": "Reforms to family law have made separation a far less arduous process than it once was."
+   },
+   {
+    "basic": "People are not ashamed of it any more.",
+    "better": "The social stigma once attached to divorce has largely disappeared in many societies."
+   },
+   {
+    "basic": "It is bad for the children.",
+    "better": "Children of separated parents may suffer emotionally and often see their schoolwork affected."
+   },
+   {
+    "basic": "Couples should get help before they split.",
+    "better": "Access to marriage counselling at an early stage can resolve difficulties before they become irreparable."
+   }
+  ],
+  "collocations": [
+   "file for divorce",
+   "marriages break down",
+   "seek marriage counselling",
+   "share custody of the children",
+   "place a strain on a relationship",
+   "work through difficulties"
+  ]
+ },
+ "w2-75": {
+  "words": [
+   {
+    "w": "obesity",
+    "m": "being so overweight that health is at risk"
+   },
+   {
+    "w": "sedentary lifestyle",
+    "m": "a way of living with very little physical activity"
+   },
+   {
+    "w": "processed food",
+    "m": "food changed in a factory, often with added sugar, salt and fat"
+   },
+   {
+    "w": "calorie intake",
+    "m": "the amount of energy a person eats"
+   },
+   {
+    "w": "nutrition",
+    "m": "the food a body needs to stay healthy"
+   },
+   {
+    "w": "portion size",
+    "m": "how much food is served at one time"
+   },
+   {
+    "w": "diabetes",
+    "m": "an illness in which the body cannot control its blood sugar"
+   },
+   {
+    "w": "subsidise",
+    "m": "to pay part of the cost so something is cheaper"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "A lot of children are too fat now.",
+    "better": "Childhood obesity has risen to levels that would have been unthinkable a generation ago."
+   },
+   {
+    "basic": "They eat too much junk food.",
+    "better": "Diets dominated by processed food deliver far more calories than a child's body requires."
+   },
+   {
+    "basic": "They sit down all day.",
+    "better": "Increasingly sedentary lifestyles, with screens replacing outdoor play, burn very few calories."
+   },
+   {
+    "basic": "It causes many diseases.",
+    "better": "Excess weight is closely linked to diabetes, heart disease and a shortened life expectancy."
+   },
+   {
+    "basic": "Junk food should be banned.",
+    "better": "Taxing high-sugar products while subsidising fresh produce would reshape what families can afford."
+   },
+   {
+    "basic": "Schools should make them exercise.",
+    "better": "Making an hour of daily physical activity compulsory would reach every child, regardless of background."
+   }
+  ],
+  "collocations": [
+   "lead a sedentary lifestyle",
+   "tackle childhood obesity",
+   "cut calorie intake",
+   "impose a sugar tax",
+   "adopt healthier eating habits",
+   "put on excess weight"
+  ]
+ },
+ "w2-76": {
+  "words": [
+   {
+    "w": "noise pollution",
+    "m": "unwanted sound loud enough to harm health or comfort"
+   },
+   {
+    "w": "decibel",
+    "m": "the unit used to measure how loud a sound is"
+   },
+   {
+    "w": "soundproofing",
+    "m": "material that stops sound passing through"
+   },
+   {
+    "w": "residential area",
+    "m": "a part of a town where people live"
+   },
+   {
+    "w": "urbanisation",
+    "m": "the growth of towns and cities"
+   },
+   {
+    "w": "sleep deprivation",
+    "m": "not getting enough sleep"
+   },
+   {
+    "w": "congestion",
+    "m": "too much traffic in one place"
+   },
+   {
+    "w": "by-law",
+    "m": "a local rule made by a council"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Cities are very noisy now.",
+    "better": "Rapid urbanisation has made constant background noise an unavoidable feature of city life."
+   },
+   {
+    "basic": "There are too many cars and horns.",
+    "better": "Traffic congestion, compounded by the habitual use of horns, is the single largest source."
+   },
+   {
+    "basic": "Building work makes a lot of noise.",
+    "better": "Construction operating from early morning subjects whole neighbourhoods to prolonged disturbance."
+   },
+   {
+    "basic": "It stops people sleeping.",
+    "better": "Chronic exposure causes sleep deprivation, which in turn raises stress and blood pressure."
+   },
+   {
+    "basic": "The government should make rules.",
+    "better": "Enforcing by-laws on night-time construction and vehicle horns would bring immediate relief."
+   },
+   {
+    "basic": "Buildings should be made quieter.",
+    "better": "Requiring soundproofing in new residential developments would protect residents at little extra cost."
+   }
+  ],
+  "collocations": [
+   "exceed safe decibel levels",
+   "disturb local residents",
+   "enforce noise regulations",
+   "install soundproofing",
+   "cause sleep disturbance",
+   "create noise-free zones"
+  ]
+ },
+ "w2-77": {
+  "words": [
+   {
+    "w": "self-employed",
+    "m": "working for yourself rather than for an employer"
+   },
+   {
+    "w": "freelance",
+    "m": "working for several clients rather than one employer"
+   },
+   {
+    "w": "start-up",
+    "m": "a new business in its early stages"
+   },
+   {
+    "w": "job security",
+    "m": "the confidence that you will keep your job"
+   },
+   {
+    "w": "overheads",
+    "m": "the regular costs of running a business"
+   },
+   {
+    "w": "autonomy",
+    "m": "the freedom to make your own decisions"
+   },
+   {
+    "w": "income stream",
+    "m": "a source of money coming in"
+   },
+   {
+    "w": "work-life balance",
+    "m": "how working time compares with personal time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "More people work for themselves now.",
+    "better": "A growing proportion of the workforce has moved away from conventional employment."
+   },
+   {
+    "basic": "They can choose their own hours.",
+    "better": "Self-employment offers an autonomy over working hours that few salaried posts can match."
+   },
+   {
+    "basic": "They can earn more money.",
+    "better": "Those who build a client base successfully often out-earn their salaried counterparts."
+   },
+   {
+    "basic": "There is no fixed salary.",
+    "better": "Income is irregular, and a quiet month can leave the self-employed without earnings altogether."
+   },
+   {
+    "basic": "They get no holiday pay or pension.",
+    "better": "Freelancers forgo paid leave, sick pay and employer pension contributions entirely."
+   },
+   {
+    "basic": "It can be very stressful.",
+    "better": "Carrying sole responsibility for finding work and meeting costs takes a considerable psychological toll."
+   }
+  ],
+  "collocations": [
+   "set up on your own",
+   "build a client base",
+   "cover overheads",
+   "forgo job security",
+   "generate a steady income",
+   "take on financial risk"
+  ]
+ },
+ "w2-78": {
+  "words": [
+   {
+    "w": "lifestyle disease",
+    "m": "an illness caused mainly by how a person lives"
+   },
+   {
+    "w": "preventive healthcare",
+    "m": "medical care aimed at stopping illness before it starts"
+   },
+   {
+    "w": "life expectancy",
+    "m": "how long the average person is expected to live"
+   },
+   {
+    "w": "stress-related illness",
+    "m": "sickness brought on by prolonged pressure"
+   },
+   {
+    "w": "screen time",
+    "m": "hours spent looking at a phone, computer or television"
+   },
+   {
+    "w": "balanced diet",
+    "m": "eating the right variety and amount of food"
+   },
+   {
+    "w": "burnout",
+    "m": "complete exhaustion caused by overwork"
+   },
+   {
+    "w": "legislation",
+    "m": "laws made by a government"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "People do not live healthily now.",
+    "better": "Modern lifestyles, built around desks and screens, work against physical wellbeing."
+   },
+   {
+    "basic": "They eat badly and do not exercise.",
+    "better": "Poor diet combined with inactivity has driven a sharp rise in lifestyle diseases."
+   },
+   {
+    "basic": "Work makes people very stressed.",
+    "better": "Long hours and constant availability leave a great many employees close to burnout."
+   },
+   {
+    "basic": "They get ill when they are older.",
+    "better": "The consequences surface decades later, as heart disease, diabetes and joint problems."
+   },
+   {
+    "basic": "Governments should teach people about health.",
+    "better": "Sustained public-health campaigns can shift behaviour, as anti-smoking policy has shown."
+   },
+   {
+    "basic": "Companies should let people work flexibly.",
+    "better": "Flexible working practices give employees the time to exercise, cook properly and rest."
+   }
+  ],
+  "collocations": [
+   "lead a sedentary lifestyle",
+   "adopt healthier habits",
+   "suffer from stress-related illness",
+   "cut down on screen time",
+   "raise public awareness",
+   "promote preventive healthcare"
+  ]
  }
 }
