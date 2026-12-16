@@ -100,7 +100,8 @@
    "Some people say that restricting air travel is the only way to prevent air pollution. Others believe that individuals should do something about it. Discuss both views and give your opinion.",
    "Environmental pollution is the biggest disaster. What are the causes of this problem and what are the solutions?",
    "Air travel is responsible for a lot of pollution in our environment. Some people think that prices of airplane tickets should be increased in order to reduce air traffic. Do you agree or disagree?",
-   "The world's air pollution levels are rising year on year. What should humanity do to counter this problem?"
+   "The world's air pollution levels are rising year on year. What should humanity do to counter this problem?",
+   "Some people say that government should restricting air travel is the only way to prevent air pollution however, others believe that individuals should do something about it. Discuss both views. Environmental pollution is the biggest disaster. What is the causes and solution of the problem?"
   ],
   "minutes": 40,
   "minWords": 250,
@@ -108,7 +109,8 @@
    "discuss",
    "problem",
    "agree",
-   "problem"
+   "problem",
+   "discuss"
   ]
  },
  {
@@ -327,7 +329,8 @@
   "id": "w2-42",
   "topic": "Global Warming",
   "prompts": [
-   "Global warming is one of the biggest threats to our environment. What causes global warming? What solutions are there to this problem?"
+   "Global warming is one of the biggest threats to our environment. What causes global warming? What solutions are there to this problem?",
+   "Some people believe that climate affects the person’s way of life while others believe that climate has greater impact on the economy of a region. Discuss both views and give your opinion?"
   ],
   "minutes": 40,
   "minWords": 250,
@@ -355,7 +358,8 @@
    "Infectious Disease – an illness caused by bacteria, viruses, parasites, or other organisms that enter and grow in the human body. Not all bacteria, viruses, and parasites that enter or live in the body cause disease. Some infectious diseases can be spread from person to person."
   ],
   "types": [
-   "problem"
+   "problem",
+   "discuss"
   ]
  },
  {
@@ -516,13 +520,15 @@
   "id": "w2-30",
   "topic": "Hunger and Food Supply",
   "prompts": [
-   "In spite of the advances made in agriculture, many people around the world still go hungry. Why is this the case? What can be done about this problem?"
+   "In spite of the advances made in agriculture, many people around the world still go hungry. Why is this the case? What can be done about this problem?",
+   "Some people believe that education is the key to tackling hunger worldwide while others feel that the answer is in food aid. Discuss both views and give your own opinion. Some people believe that famine is caused by climate change and preventing this will stop famine. What is your view of this?"
   ],
   "minutes": 40,
   "minWords": 250,
   "sampleText": "Examiner’s view: \n \nFirst question: \n Topic sentence Explanation Result \n1. Having lower \nincome low-income families are often \nout of money, or often go \nhungry. They have to rely upon a very \nsmall amount of food. \n2. overgrowing \npopulation the world population is \nincreasing rapidly, the number \nof crops are not being \ncultivated to feed all of them \n3. wastage of food In many well -developed \ncountries, people often waste \nfood in restaurants or any \npublic or social events A large quantity of food is \nbeing wasted and thrown in \nthe garbage cans. Which is a \nbig cause of food scarcity. \nSecond question: \n Topic sentence Explanation Result \n1. avoid food \nhoarding People have a habit of buying \nmore than required. If \nindividuals purchase things \naccording to their needs and \npreserve them for later use. this can lead to less wastage \nof food. \n2. Build skills and \nprovide job and \nbusiness \nopportunities and This can help not only to \nenhance economy but also \nreduce poverty By minimising poverty, the \nstarvation can controled on \nlarge extent",
   "types": [
-   "problem"
+   "problem",
+   "discuss"
   ]
  },
  {
@@ -879,6 +885,203 @@
   "types": [
    "two",
    "agree"
+  ]
+ },
+ {
+  "id": "w2-69",
+  "topic": "Ageing Population",
+  "prompts": [
+   "In the developed world, average life expectancy is increasing. What problems will this cause for individuals and society? Suggest some measures that could be taken to reduce the impact of ageing populations.",
+   "People are living longer. Some people think that it causes big problems. Others, however, think the ageing population has many advantages for business, government and for society in general. Discuss both views & give your own opinion."
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [
+   "Problems: an increase in the number of retired people who will receive a pension",
+   "Problems: a smaller proportion of young adults = smaller working populations",
+   "Problems: a greater tax burden on working adults",
+   "Problems: demand for healthcare will rise",
+   "Problems: young adults will have to look after elderly relatives",
+   "Solutions: people may have to retire later; the state pension age will rise",
+   "Solutions: medical advances and health programmes might allow elderly people to stay healthy and work for longer",
+   "Solutions: people should be encouraged to have more children",
+   "Solutions: governments could encourage immigration (in order to increase the number of younger adults)"
+  ],
+  "links": [],
+  "types": [
+   "problem",
+   "discuss"
+  ]
+ },
+ {
+  "id": "w2-70",
+  "topic": "Bribery and Corruption",
+  "prompts": [
+   "Corruption becomes a common disease among several nations. What are the causes and measures to resolve this trend?",
+   "Some people consider corruption to be the root cause of problems in government organization and politics. What problems arise due to this corruption? What are possible solutions to eradicate corruption?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [
+   "The misuse of power, position and authority — The misuse of power, position and authority to get personal advantages and to fulfill own selfish motives for personal satisfaction. Corruption has caught minds of people. People have become very corrupt in their dealings. They exercise their powers and authority for their own sake only. People have become accustomed to play and plunder the rights of others. Corruption is a sort of greediness which effaces away natural essence of humanity.",
+   "government has to enforce strict laws against bribery. — Moral guilt may easily be compromised, but fear of punishment and losing social reputation may prevent people from taking bribes. The government can increase the salaries for its employees. For people with power, they have to be removed from office once spotted taking bribes. When it becomes a threat to their position, they will refrain from corruption. Media must project stories about the lives of people who have become successful, by remaining honest."
+  ],
+  "links": [],
+  "types": [
+   "problem",
+   "problem"
+  ]
+ },
+ {
+  "id": "w2-71",
+  "topic": "Culture Shock",
+  "prompts": [
+   "Cultural shock is a growing- phenomenon in migrants. What are its causes and effects on migrant?",
+   "Going overseas for university study in an exciting prospect for many people. But while it may offer some advantages, it is probably better to stay home because of the difficulties a student inevitably encounters living and studying in a different culture. To what extent do you agree or disagree with this statement and give your opinion?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [],
+  "links": [],
+  "types": [
+   "problem",
+   "agree"
+  ]
+ },
+ {
+  "id": "w2-72",
+  "topic": "Doping in Sport",
+  "prompts": [
+   "More and more athletes are using drugs to enhance their performance. What do you think are the reasons and effects of this?",
+   "In many professionals sports, there is an increase in the number of athletes using banned substances to improve their performance. What are the causes of the phenomenon and what are some of the possible solution?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [],
+  "links": [],
+  "types": [
+   "problem",
+   "problem"
+  ]
+ },
+ {
+  "id": "w2-73",
+  "topic": "Drug Abuse",
+  "prompts": [
+   "Youth drug abuse is a serious problem. What are the possible causes of this behavior? Do you have any suggestions to control that?",
+   "People in all modern societies use drugs, but today’s youth are experimenting with both legal and illegal drugs, and at an early age. Some sociologists claim that parents and other members of society often set a bad example. Discuss the cause and effects of widespread drug abuse by young people. Make any recommendations you feel are necessary to help fight youth drug abuse. Drug abuse is becoming more and more common in many countries. What are some of the problems associated with drug abuse, and what are some of the possible solutions?",
+   "Drug abuse is becoming a problem in our society. What are the causes of this and what are some solutions?",
+   "Some businesses now say that no one can smoke cigarettes in any of their offices. Some governments have banned smoking in all public places. Do you agree or disagree?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [],
+  "links": [],
+  "types": [
+   "problem",
+   "problem",
+   "problem",
+   "agree"
+  ]
+ },
+ {
+  "id": "w2-74",
+  "topic": "Divorce",
+  "prompts": [
+   "In some parts of the world, the divorce rate has increased dramatically over the past few decades. Explain some possible reasons for this problem and suggest some solutions."
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [
+   "Women empowerment — Females tend to work nowadays – which reduces the dependency on their spouse for support – most of the families do not allow women to work. — Due to ego and less support for work the unhappy marriage is more likely to end.",
+   "Women earn more — In some cases, when women earn more than their male spouse, it hurts the ego of male and causes divorce. — risk of divorce rises by 37% when wives earn more than husbands and many recent surveys affirm that ego plays a vital role in this",
+   "domestic violence — when married couples have frequent fights and quarrels, they are prone to lose respect for each other — violence tends to end the relationship in the long run",
+   "Stress in the workplace — People tend to work more longer than they did in the past. Thus, they spend less time to family as well as when they are at home they are tired and worried. — Thus, it leads to unhappy family and divorce.",
+   "respect the partner and spend quality time with each other — Appreciating, understanding, and adapting to those transformations are crucial for any relationship. Spend time to understand each other and thereby bridging the gap between them — contributes to the healthiness of the relationship`",
+   "Travelling — Going on vacations, and travelling to different places give a sense of pleasure and chance to spend time with each other. — Help to make understanding between couple."
+  ],
+  "links": [],
+  "types": [
+   "problem"
+  ]
+ },
+ {
+  "id": "w2-75",
+  "topic": "Obesity",
+  "prompts": [
+   "Modern children are suffering from the diseases that were once considered to be meant for adults only. Obesity is a major disease prevalent among children. What are its causes and what solutions can be offered?",
+   "Obesity is common among children. What could be the causes and solutions?",
+   "It is believed that banning junk food is the best way to reduce the problem of obesity among individuals. Do you agree or disagree?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [],
+  "links": [],
+  "types": [
+   "problem",
+   "problem",
+   "agree"
+  ]
+ },
+ {
+  "id": "w2-76",
+  "topic": "Noise Pollution",
+  "prompts": [
+   "The noise levels have impacted the quality of our life, what are the causes of this problem and what should be done to solve it?",
+   "There is too much noise in many public places in cities. What are the causes of this problem? What can be done to solve the problem?",
+   "We are facing too many noise problems these days. What are the main causes of this situation? What can be done about it?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [],
+  "links": [],
+  "types": [
+   "problem",
+   "problem",
+   "problem"
+  ]
+ },
+ {
+  "id": "w2-77",
+  "topic": "Self-Employment",
+  "prompts": [
+   "Now-a-days many people choose to be self-employed, rather than work for a company. Why might this be the case? What could be the disadvantage of being self-employed?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [
+   "Better work life balance — More freedom+ more time to spend with family",
+   "Person is his own boss - No need to commute — Less expenses +Helps to reduce pressure and stress",
+   "Flexible lifestyle — Having a start-up company opens up the door to travel and work in various different locations. It’s also easier to take a holiday as there is no approval process required. This means that there are essentially no restrictions for when, or for how long, a self-employed person can go on holiday. Rather, it is down to the individual to use their initiative and decide whether they have capacity for some time off.",
+   "Earning potential — Self-employment provides strong earning potential as people have more control over their own progression. Going hand-in-hand with the flexible lifestyle, individuals who work for themselves can go over and above to work long hours on some days, network, and reap the benefits of their hard work. For many, this aspect of self-employment is more motivating than having a fixed salary.",
+   "Unstable income — -Pay rents +bills -Have to bear profits and loss",
+   "Work pressure — - Have to spend long hours - due to work sometimes unable to enjoy weekends - As compare to job, Worker can not only receive fixed salaries but also bonus",
+   "Less employment benefits — One of the best things about being employed by a company is benefits such as pension contributions, annual leave allowance, private medical cover and so forth. Benefits will vary from company to company but will share some common benefits such as having 28 days of paid annual leave including bank holidays. Self-employed people on the other hand, will not make money during any time off they have."
+  ],
+  "links": [],
+  "types": [
+   "two"
+  ]
+ },
+ {
+  "id": "w2-78",
+  "topic": "Unhealthy Lifestyles",
+  "prompts": [
+   "In many countries today, there are concerns about the unhealthy lifestyles that people lead. What health issues are linked to modern lifestyles? What answers to these problems can you suggest?"
+  ],
+  "minutes": 40,
+  "minWords": 250,
+  "ideas": [
+   "issue of obesity — people working at desks and using transport rather than walking, — weight gain seems inevitable, and being overweight causes various medical issues including heart trouble and strokes.",
+   "poor diet — eating junk food rather than proper nutrients — Resulting in increasing health issues from obesity to high cholesterol and even organ failure.",
+   "issue of mental health — Modern lifestyles are highly pressurised, with people expected to work at a fast pace for extended periods, and little scope for family life or relaxation. — leading to enormous stress and anxiety.",
+   "improve the level of education — about lifestyle, especially obesity. The government, media and schools should work together to raise awareness of the dangers — to promote sports and other positive practices.",
+   "to use legislation — to curb the consumption of unhealthy foods — for example by imposing higher sales taxes or by restricting availability in retail outlets.",
+   "to deal with the psychological impacts — encourage employers to adopt more flexible working practices, allowing workers to lead a fuller private life with less stress."
+  ],
+  "links": [],
+  "types": [
+   "problem"
   ]
  }
 ]
