@@ -18,6 +18,8 @@ import {
   listAdmissions, updateAdmission,
 } from "@/lib/admissions";
 import { areasForCourse } from "@/lib/access";
+import { getSettings, saveSettings, allSent, sendByTeacher, SETUP_HINT } from "@/lib/renewal-store";
+import { cleanSettings, courseSlug, PLACEHOLDERS } from "@/lib/renewal";
 import {
   hashPin, signSession, readSession, TEACHER_COOKIE, type Session,
 } from "@/lib/session";
@@ -143,6 +145,19 @@ export async function GET(req: NextRequest) {
       return NextResponse.json({ configured: true, authed: true, owner, ownerCodeSet, admissions: await listAdmissions(owner) });
     } catch (e) {
       return NextResponse.json({ configured: true, authed: true, owner, ownerCodeSet, admissions: [], error: admissionsError(e) });
+    }
+  }
+
+  /* ?renewal=1: the reminder messages, and what each student was last sent. */
+  if (req.nextUrl.searchParams.get("renewal")) {
+    try {
+      const [{ settings, tableMissing }, sent] = await Promise.all([getSettings(), allSent().catch(() => ({}))]);
+      return NextResponse.json({
+        configured: true, authed: true, settings, tableMissing, setupHint: tableMissing ? SETUP_HINT : "",
+        placeholders: PLACEHOLDERS, sent, mail: mailReady(), push: pushReady(),
+      });
+    } catch (e) {
+      return NextResponse.json({ configured: true, authed: true, error: String((e as Error).message).slice(0, 200) });
     }
   }
 
@@ -486,6 +501,29 @@ export async function POST(req: NextRequest) {
       const r = addPaidTime(row, areas, months, `counter:${id}:${stamp}`);
       if (!r.already) await saveAccessRow(id, r.row);
       return NextResponse.json({ ok: true, already: r.already, until: r.until });
+    }
+
+    /* ---- renewal reminders ---- */
+    if (action === "renewalSettings") {
+      await saveSettings(cleanSettings(body.settings));
+      return NextResponse.json({ ok: true });
+    }
+
+    if (action === "renewalSend") {
+      // the teacher's own words to one student, now, by email and/or notification
+      const id = String(body.id ?? "");
+      const title = String(body.title ?? "").trim().slice(0, 80);
+      const text = String(body.text ?? "").replace(/\r/g, "").trim().slice(0, 1000);
+      if (!id) return NextResponse.json({ error: "No student." }, { status: 400 });
+      if (!title || !text) return NextResponse.json({ error: "Write a subject and a message." }, { status: 400 });
+      const email = body.email !== false, push = body.push !== false;
+      if (!email && !push) return NextResponse.json({ error: "Tick email or notification." }, { status: 400 });
+      const kind = body.kind === "before" || body.kind === "ended" ? body.kind : "custom";
+      const areas = cleanAreas(body.areas);
+      const r = await sendByTeacher(id, { title, text }, kind, {
+        email, push, url: `/courses/${courseSlug(areas)}#fees`,
+      });
+      return NextResponse.json({ ok: true, ...r });
     }
 
     if (action === "resetPin") {

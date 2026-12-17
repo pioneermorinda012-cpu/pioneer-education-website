@@ -6,6 +6,10 @@ import { byType } from "@/lib/qtypes";
 import SkillCards from "@/components/practice/SkillCards";
 import { summarise } from "@/lib/skill-summary";
 import AdmissionsPanel from "@/components/practice/AdmissionsPanel";
+import {
+  DEFAULT_SETTINGS, fill, suggestFor, courseName, courseSlug,
+  type RenewalSettings, type Kind,
+} from "@/lib/renewal";
 
 type Student = {
   id: string; code: string; full_name: string;
@@ -89,6 +93,20 @@ export default function TeacherPage() {
     useState<{ id: string; areas: string[]; clear: string[]; papers: string[] } | null>(null);
   const [tab, setTab] = useState<"results" | "sent" | "writing" | "people" | "fees" | "admissions">("results");
   const [payFor, setPayFor] = useState<{ id: string; areas: string[]; months: 1 | 3 } | null>(null);
+  /* renewal reminders: the teacher's messages, and the one being written now */
+  type LogEntry = { at: string; kind: string; title: string; via: string[]; by: string };
+  type Renewal = {
+    settings: RenewalSettings; tableMissing?: boolean; setupHint?: string;
+    placeholders: { key: string; means: string }[]; sent: Record<string, { sent: string[]; log: LogEntry[] }>;
+    mail: boolean; push: boolean; error?: string;
+  };
+  const [renewal, setRenewal] = useState<Renewal | null>(null);
+  const [rDraft, setRDraft] = useState<RenewalSettings | null>(null);
+  const [rSaved, setRSaved] = useState("");
+  const [remind, setRemind] = useState<{
+    id: string; kind: Kind | "custom"; areas: string[]; title: string; text: string; email: boolean; push: boolean;
+  } | null>(null);
+  const [remindResult, setRemindResult] = useState("");
   type Sent = { id: string; student_id: string; submitted_at: string; title: string; score: string; name: string; code: string; batch: string | null };
   const [sent, setSent] = useState<Sent[] | null>(null);
   type Wr = {
@@ -145,6 +163,22 @@ export default function TeacherPage() {
     if (d.error) setErr(d.error);
   }, []);
   useEffect(() => { if (tab === "sent" && state === "in") loadSent(); }, [tab, state, loadSent]);
+
+  const loadRenewal = useCallback(async () => {
+    const res = await fetch("/api/practice/teacher?renewal=1", { cache: "no-store" });
+    const d = await res.json().catch(() => ({}));
+    if (d.error) { setErr(d.error); return; }
+    setRenewal({
+      settings: d.settings ?? DEFAULT_SETTINGS, tableMissing: d.tableMissing, setupHint: d.setupHint,
+      placeholders: d.placeholders ?? [], sent: d.sent ?? {}, mail: Boolean(d.mail), push: Boolean(d.push),
+    });
+  }, []);
+  useEffect(() => { if (tab === "fees" && state === "in") loadRenewal(); }, [tab, state, loadRenewal]);
+  // the message box opens at the foot of the page; bring it into view
+  const remindId = remind?.id;
+  useEffect(() => {
+    if (remindId) document.getElementById("remind-box")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [remindId]);
 
   async function post(payload: Record<string, unknown>) {
     setErr(""); setBusy(true);
@@ -299,6 +333,59 @@ export default function TeacherPage() {
       await load();
     }
   }
+
+  /* ---- renewal reminders ---- */
+  const rSettings = renewal?.settings ?? DEFAULT_SETTINGS;
+  const lastSent = (id: string) => {
+    const log = renewal?.sent[id]?.log ?? [];
+    return log.length ? log[log.length - 1] : null;
+  };
+  function openRemind(st: Student) {
+    const row = feeRows[st.id];
+    const sug = suggestFor(row as never, Date.now());
+    const kind: Kind | "custom" = sug ? sug.kind : "custom";
+    const areas = (sug?.areas ?? access[st.id] ?? []) as string[];
+    const t = kind === "custom" ? { title: "Message from Pioneer Education", text: `Hi ${st.full_name.split(" ")[0]}, ` }
+      : fill(rSettings[kind], {
+        name: st.full_name, course: courseName(areas as never) || "your", endIso: sug!.endIso,
+        joinedIso: st.created_at, code: st.code, now: Date.now(),
+        renewLink: `${location.origin}/courses/${courseSlug(areas as never)}#fees`,
+      });
+    setRemindResult("");
+    setRemind({ id: st.id, kind, areas, title: t.title, text: t.text, email: Boolean(st.email), push: true });
+  }
+  async function sendRemind() {
+    if (!remind) return;
+    const d = await post({ action: "renewalSend", ...remind });
+    if (d) {
+      const via: string[] = d.via ?? [];
+      setRemindResult(via.length
+        ? `Sent by ${via.join(" and ")}.${d.problems?.length ? " " + d.problems.join("; ") : ""}`
+        : `Not sent — ${d.problems?.length ? d.problems.join("; ") : "this student has no email and no notifications on"}. Use WhatsApp below.`);
+      await loadRenewal();
+    }
+  }
+  async function saveRenewal() {
+    if (!rDraft) return;
+    setRSaved("");
+    if (await post({ action: "renewalSettings", settings: rDraft })) {
+      setRSaved("Saved.");
+      setRDraft(null);
+      await loadRenewal();
+    }
+  }
+  const waText = (phone: string, text: string) =>
+    `https://wa.me/${(phone.replace(/\D/g, "").replace(/^0+/, "").length === 10 ? "91" : "") + phone.replace(/\D/g, "").replace(/^0+/, "")}?text=${encodeURIComponent(text)}`;
+  const reminderLine = (st: Student) => {
+    const l = lastSent(st.id);
+    return (
+      <div className="fx">
+        <span>joined {shortDate(st.created_at)}</span>
+        {l ? <span>last reminder {shortDate(l.at)} — {l.via.length ? `by ${l.via.join(" and ")}` : "not reached (no email / notifications)"}{l.by === "auto" ? " (automatic)" : ""}</span>
+          : <span>no reminder sent yet</span>}
+      </div>
+    );
+  };
 
   /* ---- course filter and search, shared by both student lists ---- */
   const areasOf = (g: Group) => GROUPS.find((x) => x.key === g)?.areas as readonly string[] | undefined;
@@ -1045,6 +1132,77 @@ export default function TeacherPage() {
           </div>
 
           <section className="pr-set">
+            <h2>Renewal reminders</h2>
+            {!renewal && <div className="pr-note">Loading…</div>}
+            {renewal && !rDraft && (
+              <div className="pr-note" style={{ marginTop: 0 }}>
+                {rSettings.auto ? (
+                  <>Automatic reminders are <b>on</b>. Every morning at about 8 am, a student whose course
+                    ends in <b>{rSettings.daysBefore} day{rSettings.daysBefore === 1 ? "" : "s"}</b>{" "}gets your
+                    &ldquo;ending soon&rdquo; message, and on the day it ends your &ldquo;ended&rdquo; message —
+                    each once, by email{renewal.push ? " and phone notification" : ""}. You get an email listing who was reminded
+                    and who could not be reached.</>
+                ) : <>Automatic reminders are <b>off</b>. You can still send one by hand from the list below.</>}
+                {!renewal.mail && <> <b>Email is not set up (RESEND_API_KEY / MAIL_FROM), so only notifications can go.</b></>}
+                <div style={{ marginTop: 10 }}>
+                  <button className="btn ghost" type="button" onClick={() => { setRSaved(""); setRDraft(rSettings); }}>
+                    Change the messages
+                  </button>
+                  {rSaved && <span style={{ marginLeft: 10, fontWeight: 600 }}>{rSaved}</span>}
+                </div>
+              </div>
+            )}
+            {renewal && rDraft && (
+              <div className="pr-form">
+                {renewal.tableMissing && (
+                  <div className="pr-err" style={{ gridColumn: "1 / -1", marginTop: 0 }}>{renewal.setupHint}</div>
+                )}
+                <div style={{ gridColumn: "1 / -1" }}>
+                  <label className="pr-check" style={{ textTransform: "none", letterSpacing: 0, fontSize: ".95rem", color: "var(--navy)" }}>
+                    <input type="checkbox" style={{ width: "auto", marginRight: 8 }} checked={rDraft.auto}
+                      onChange={(e) => setRDraft({ ...rDraft, auto: e.target.checked })} />
+                    Send reminders automatically every morning
+                  </label>
+                </div>
+                <div>
+                  <label htmlFor="r-days">First reminder, days before the end</label>
+                  <select id="r-days" value={rDraft.daysBefore}
+                    onChange={(e) => setRDraft({ ...rDraft, daysBefore: Number(e.target.value) })}>
+                    {[1, 2, 3, 4, 5, 6, 7, 10, 14].map((n) => <option key={n} value={n}>{n} day{n === 1 ? "" : "s"}</option>)}
+                  </select>
+                </div>
+                {(["before", "ended"] as const).map((k) => (
+                  <div key={k} style={{ gridColumn: "1 / -1" }}>
+                    <label htmlFor={`r-${k}-t`}>{k === "before" ? "“Ending soon” message — subject" : "“Has ended” message — subject"}</label>
+                    <input id={`r-${k}-t`} maxLength={80} value={rDraft[k].title}
+                      onChange={(e) => setRDraft({ ...rDraft, [k]: { ...rDraft[k], title: e.target.value } })} />
+                    <label htmlFor={`r-${k}-x`}>Message</label>
+                    <textarea id={`r-${k}-x`} rows={5} maxLength={600} className="pr-textarea" value={rDraft[k].text}
+                      onChange={(e) => setRDraft({ ...rDraft, [k]: { ...rDraft[k], text: e.target.value } })} />
+                  </div>
+                ))}
+                <div style={{ gridColumn: "1 / -1", fontSize: ".85rem", color: "var(--grey)", lineHeight: 1.6 }}>
+                  These words are replaced for each student:{" "}
+                  {renewal.placeholders.map((p) => <span key={p.key} style={{ marginRight: 10 }}><b>{p.key}</b> {p.means}</span>)}
+                </div>
+                <div className="pr-form-go">
+                  <button className="btn btn-coral" type="button" disabled={busy} onClick={saveRenewal}>
+                    {busy ? "Saving…" : "Save messages"}
+                  </button>
+                </div>
+                <div className="pr-form-go">
+                  <button className="btn ghost" type="button" onClick={() => setRDraft({ ...DEFAULT_SETTINGS, auto: rDraft.auto })}>
+                    Use the standard words
+                  </button>
+                </div>
+                <div className="pr-form-go">
+                  <button className="btn ghost" type="button" onClick={() => setRDraft(null)}>Cancel</button>
+                </div>
+              </div>
+            )}
+          </section>
+
+          <section className="pr-set">
             <h2>Needs chasing{chase.length ? ` — ${chase.length}` : ""}</h2>
             <div className="pr-rows">
               {chase.length === 0 && (
@@ -1068,6 +1226,7 @@ export default function TeacherPage() {
                     {st.phone && <div className="fx"><span>{st.phone}</span>
                       <span><a href={`https://wa.me/${st.phone.replace(/\D/g, "").replace(/^0+/, "")}`}
                         target="_blank" rel="noopener">WhatsApp</a></span></div>}
+                    {reminderLine(st)}
                   </div>
                   <span className={"pr-band " + (status.state === "overdue" ? "lo" : "mid")}>
                     <span className="lb">{status.state === "overdue" ? "overdue" : "due"}</span>
@@ -1078,6 +1237,10 @@ export default function TeacherPage() {
                     <button className="btn btn-coral" type="button" disabled={busy}
                       onClick={() => setPayFor({ id: st.id, areas: access[st.id] ?? [], months: 1 })}>
                       Record payment
+                    </button>
+                    <button className="btn ghost" type="button" disabled={busy} style={{ marginTop: 6 }}
+                      onClick={() => openRemind(st)}>
+                      Send reminder
                     </button>
                   </div>
                 </div>
@@ -1105,6 +1268,7 @@ export default function TeacherPage() {
                         {status.open.length > 0 && status.state !== "open" &&
                           <span>also open: {status.open.join(", ")}</span>}
                       </div>
+                      {reminderLine(st)}
                     </div>
                     <span className={"pr-band " + (status.state === "ok" ? "hi" : "none")}>
                       {status.state === "ok" ? `${status.days}d` : "—"}
@@ -1114,6 +1278,10 @@ export default function TeacherPage() {
                         onClick={() => setPayFor({ id: st.id, areas: access[st.id] ?? [], months: 1 })}>
                         Record payment
                       </button>
+                      <button className="btn ghost" type="button" disabled={busy} style={{ marginTop: 6 }}
+                        onClick={() => openRemind(st)}>
+                        Send message
+                      </button>
                     </div>
                   </div>
                 ))}
@@ -1121,6 +1289,63 @@ export default function TeacherPage() {
           </section>
         </>
       )}
+
+      {remind && (() => {
+        const who = students.find((x) => x.id === remind.id);
+        return (
+          <div className="pr-form" style={{ marginTop: 18 }} id="remind-box">
+            <div style={{ gridColumn: "1 / -1" }}>
+              <h2 style={{ margin: "0 0 4px" }}>Message to {who?.full_name}</h2>
+              <p style={{ color: "var(--grey)", fontSize: ".88rem", margin: "0 0 4px" }}>
+                {remind.kind === "before" ? "Started from your “ending soon” message." :
+                  remind.kind === "ended" ? "Started from your “has ended” message." :
+                  "This student has no end date, so write your own message."} Change anything before sending.
+                {who && <> Joined {shortDate(who.created_at)}.</>}
+              </p>
+            </div>
+            <div style={{ gridColumn: "1 / -1" }}>
+              <label htmlFor="m-title">Subject</label>
+              <input id="m-title" maxLength={80} value={remind.title}
+                onChange={(e) => setRemind({ ...remind, title: e.target.value })} />
+              <label htmlFor="m-text">Message</label>
+              <textarea id="m-text" rows={6} maxLength={1000} className="pr-textarea" value={remind.text}
+                onChange={(e) => setRemind({ ...remind, text: e.target.value })} />
+            </div>
+            <div style={{ gridColumn: "1 / -1" }}>
+              <label>Send by</label>
+              <div className="pr-access">
+                <label>
+                  <input type="checkbox" checked={remind.email} disabled={!who?.email}
+                    onChange={(e) => setRemind({ ...remind, email: e.target.checked })} />
+                  Email {who?.email ? `(${who.email})` : "— no email saved"}
+                </label>
+                <label>
+                  <input type="checkbox" checked={remind.push}
+                    onChange={(e) => setRemind({ ...remind, push: e.target.checked })} />
+                  Phone notification (if they turned reminders on)
+                </label>
+              </div>
+            </div>
+            <div className="pr-form-go">
+              <button className="btn btn-coral" type="button" onClick={sendRemind}
+                disabled={busy || !remind.title.trim() || !remind.text.trim() || (!remind.email && !remind.push)}>
+                {busy ? "Sending…" : "Send now"}
+              </button>
+            </div>
+            {who?.phone && (
+              <div className="pr-form-go">
+                <a className="btn ghost" href={waText(who.phone, remind.text)} target="_blank" rel="noopener">
+                  Send on WhatsApp
+                </a>
+              </div>
+            )}
+            <div className="pr-form-go">
+              <button className="btn ghost" type="button" onClick={() => setRemind(null)}>Close</button>
+            </div>
+            {remindResult && <div style={{ gridColumn: "1 / -1", marginTop: 10, fontWeight: 600 }}>{remindResult}</div>}
+          </div>
+        );
+      })()}
 
       {payFor && (() => {
         const who = students.find((x) => x.id === payFor.id);

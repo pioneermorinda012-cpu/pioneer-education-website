@@ -706,11 +706,11 @@ mark.pr-hl-note{background:#3FE0EE;box-shadow:inset 0 -2px 0 #0b7f8a}
 .pr-notes-head button{border:0;background:none;font-size:1.1rem;cursor:pointer;width:36px;height:36px;color:#1b1b1b}
 .pr-notes-list{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:10px}
 .pr-notes-empty{font-size:0.86rem;color:var(--grey);line-height:1.6;padding:6px}
-.pr-note{background:#cfe3f6;border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:8px}
-.pr-note.on{outline:2px solid #3b82c4}
+.pr-notes-list .pr-note{background:#cfe3f6;border-radius:6px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.pr-notes-list .pr-note.on{outline:2px solid #3b82c4}
 .pr-note-src{border:0;background:none;text-align:left;padding:0;font:inherit;font-size:0.92rem;line-height:1.5;color:#1b1b1b;cursor:pointer}
 .pr-note-src i{color:#1b1b1b}
-.pr-note textarea{width:100%;border:1.5px solid #3b82c4;border-radius:3px;padding:8px 10px;font:inherit;font-size:16px;
+.pr-notes-list .pr-note textarea{width:100%;border:1.5px solid #3b82c4;border-radius:3px;padding:8px 10px;font:inherit;font-size:16px;
   line-height:1.5;resize:vertical;background:#fff;color:#1b1b1b;min-height:44px}
 .pr-note-del{align-self:flex-end;border:0;background:none;color:#5d6b7c;font:inherit;font-size:0.88rem;cursor:pointer;padding:4px 2px}
 .pr-note-del:hover{color:#A3251A;text-decoration:underline}
@@ -788,3 +788,7 @@ html:has(.pr-qnav){scroll-padding-top:80px;scroll-padding-bottom:80px}
 .pr-icards .pr-hchip b{min-width:26px}
 .wr-model-st { margin-top: 18px; }
 .wr-model-st summary { cursor: pointer; font-family: 'Fraunces', serif; color: var(--navy); font-weight: 700; font-size: 1rem; }
+.pr-form textarea.pr-textarea { width: 100%; font: inherit; font-size: 16px; line-height: 1.5;
+  padding: 11px 13px; border-radius: 10px; border: 1.5px solid var(--grey-light);
+  background: var(--paper); color: var(--navy); resize: vertical; }
+.pr-form textarea.pr-textarea:focus { outline: none; border-color: var(--coral); }

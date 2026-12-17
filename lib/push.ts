@@ -107,7 +107,7 @@ export async function allSubs(): Promise<{ id: string; student_id: string; sub: 
 export async function activeSince(sinceIso: string): Promise<Set<string>> {
   const rows = (await rest(
     `attempts?select=student_id&submitted_at=gte.${encodeURIComponent(sinceIso)}` +
-    `&skill=neq.${SKILL}&skill=neq.X-access&limit=10000`,
+    `&skill=neq.${SKILL}&skill=neq.X-access&skill=neq.X-remind&limit=10000`,
   )) as { student_id: string }[] | null;
   return new Set((Array.isArray(rows) ? rows : []).map((r) => r.student_id));
 }
