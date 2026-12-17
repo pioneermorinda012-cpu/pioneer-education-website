@@ -30,6 +30,37 @@ function Barcode() {
 // Same Google Sheet the chatbot saves leads to — keeps everything in one place.
 const SHEET_URL = "https://script.google.com/macros/s/AKfycbwExqnIZvubS7LLWU6ZgNdK73GJDI3jY0fwhLyMlDtNorIfGwotRdRl17wEJX5U9dVYJQ/exec";
 
+/* Student review videos on YouTube, shown under the Google reviews. Only the
+ * thumbnail loads with the page; the player loads when the visitor taps it,
+ * so three videos do not slow the homepage down. To add one, put its 11-letter
+ * id (the part after youtu.be/) in this list. */
+const REVIEW_VIDEOS = ["oeoVJJ755YE", "5GksuDwVlDQ", "6fYKZSpL9es"];
+
+function ReviewVideo({ id, n }: { id: string; n: number }) {
+  const [play, setPlay] = useState(false);
+  const title = `Student review video ${n} — Pioneer Education`;
+  return (
+    <div className="rv-frame">
+      {play ? (
+        <iframe
+          src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
+          title={title}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerPolicy="strict-origin-when-cross-origin"
+          allowFullScreen
+        />
+      ) : (
+        <button type="button" className="rv-play" onClick={() => setPlay(true)} aria-label={`Play ${title}`}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy"
+            onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} />
+          <span className="rv-icon" aria-hidden="true">▶</span>
+        </button>
+      )}
+    </div>
+  );
+}
+
 export default function Home() {
   const nameRef = useRef<HTMLInputElement>(null);
   const phoneRef = useRef<HTMLInputElement>(null);
@@ -493,6 +524,11 @@ export default function Home() {
         <p>"You can see the difference in the first 2 to 3 classes. They give suggestions to take good bands in IELTS and provide personal attention to every student."</p>
         <div className="reviewer"><div className="reviewer-avatar">HS</div><div><div className="rn">Harman Singh</div><div className="rr">Google Review</div></div></div>
       </div>
+    </div>
+
+    <h3 className="rv-head">Hear it from our students</h3>
+    <div className="rv-grid">
+      {REVIEW_VIDEOS.map((id, i) => <ReviewVideo key={id} id={id} n={i + 1} />)}
     </div>
   </div>
 </section>
