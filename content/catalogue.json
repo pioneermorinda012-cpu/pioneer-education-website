@@ -2196,5 +2196,33 @@
   "mode": "reading",
   "sections": 3,
   "keyed": true
+ },
+ {
+  "id": "pal5",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "Pioneer Academic",
+  "label": "Academic Listening 5",
+  "order": 15,
+  "name": "Academic Listening Practice Test 5",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
+ },
+ {
+  "id": "pal6",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "Pioneer Academic",
+  "label": "Academic Listening 6",
+  "order": 16,
+  "name": "Academic Listening Practice Test 6",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
  }
 ]

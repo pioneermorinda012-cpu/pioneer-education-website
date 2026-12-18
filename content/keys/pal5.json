@@ -1,0 +1,288 @@
+{
+ "1": {
+  "accept": [
+   "by minibus",
+   "a minibus",
+   "minibus"
+  ],
+  "display": "by minibus"
+ },
+ "2": {
+  "accept": [
+   "15",
+   "15 people"
+  ],
+  "display": "15"
+ },
+ "3": {
+  "accept": [
+   "April 18th",
+   "April the 18th",
+   "18th April",
+   "18 April"
+  ],
+  "display": "April (the) 18th"
+ },
+ "4": {
+  "accept": [
+   "Pallisades",
+   "Palisades"
+  ],
+  "display": "Pallisades"
+ },
+ "5": {
+  "any": [
+   "B",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 5,
+  "idx": 0,
+  "display": "B and D  (Q5–6, either order)"
+ },
+ "6": {
+  "any": [
+   "B",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 5,
+  "idx": 1,
+  "display": "B and D  (Q5–6, either order)"
+ },
+ "7": {
+  "accept": [
+   "280",
+   "$280"
+  ],
+  "display": "280"
+ },
+ "8": {
+  "accept": [
+   "14",
+   "fourteen"
+  ],
+  "display": "14"
+ },
+ "9": {
+  "accept": [
+   "20%",
+   "20 per cent",
+   "20 percent"
+  ],
+  "display": "20%"
+ },
+ "10": {
+  "accept": [
+   "39745T"
+  ],
+  "display": "39745T"
+ },
+ "11": {
+  "accept": [
+   "move around",
+   "move about"
+  ],
+  "display": "move around"
+ },
+ "12": {
+  "accept": [
+   "brakes",
+   "brake"
+  ],
+  "display": "brakes"
+ },
+ "13": {
+  "accept": [
+   "fingers",
+   "finger"
+  ],
+  "display": "fingers"
+ },
+ "14": {
+  "accept": [
+   "satisfactory"
+  ],
+  "display": "satisfactory"
+ },
+ "15": {
+  "accept": [
+   "put together",
+   "put it together"
+  ],
+  "display": "put (it) together"
+ },
+ "16": {
+  "accept": [
+   "too wide"
+  ],
+  "display": "too wide"
+ },
+ "17": {
+  "accept": [
+   "dangerous"
+  ],
+  "display": "dangerous"
+ },
+ "18": {
+  "accept": [
+   "wheels",
+   "wheel"
+  ],
+  "display": "wheels"
+ },
+ "19": {
+  "accept": [
+   "best",
+   "the best",
+   "the best buy",
+   "best buy",
+   "safe"
+  ],
+  "display": "(the) best"
+ },
+ "20": {
+  "accept": [
+   "sharp"
+  ],
+  "display": "sharp"
+ },
+ "21": {
+  "accept": [
+   "B"
+  ],
+  "display": "B — three years"
+ },
+ "22": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — his fees"
+ },
+ "23": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — two years"
+ },
+ "24": {
+  "any": [
+   "B",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 24,
+  "idx": 0,
+  "display": "B and D  (Q24–25, either order)"
+ },
+ "25": {
+  "any": [
+   "B",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 24,
+  "idx": 1,
+  "display": "B and D  (Q24–25, either order)"
+ },
+ "26": {
+  "accept": [
+   "full-time"
+  ],
+  "display": "full-time"
+ },
+ "27": {
+  "accept": [
+   "a term",
+   "one term",
+   "term"
+  ],
+  "display": "a term / one term"
+ },
+ "28": {
+  "accept": [
+   "intensive"
+  ],
+  "display": "intensive"
+ },
+ "29": {
+  "accept": [
+   "two modules",
+   "for two terms",
+   "two terms"
+  ],
+  "display": "two modules"
+ },
+ "30": {
+  "accept": [
+   "a topic",
+   "one topic",
+   "topic"
+  ],
+  "display": "a topic / one topic"
+ },
+ "31": {
+  "accept": [
+   "politics"
+  ],
+  "display": "politics"
+ },
+ "32": {
+  "accept": [
+   "learn"
+  ],
+  "display": "learn"
+ },
+ "33": {
+  "accept": [
+   "children's education",
+   "their children's education",
+   "childrens education"
+  ],
+  "display": "children's education"
+ },
+ "34": {
+  "accept": [
+   "a car",
+   "car"
+  ],
+  "display": "a car"
+ },
+ "35": {
+  "accept": [
+   "nursing care"
+  ],
+  "display": "nursing care"
+ },
+ "36": {
+  "accept": [
+   "crisis"
+  ],
+  "display": "crisis"
+ },
+ "37": {
+  "accept": [
+   "early twenties"
+  ],
+  "display": "early twenties"
+ },
+ "38": {
+  "accept": [
+   "confidence"
+  ],
+  "display": "confidence"
+ },
+ "39": {
+  "accept": [
+   "money management"
+  ],
+  "display": "money management"
+ },
+ "40": {
+  "accept": [
+   "low-risk investments",
+   "low risk investments"
+  ],
+  "display": "low-risk investments"
+ }
+}

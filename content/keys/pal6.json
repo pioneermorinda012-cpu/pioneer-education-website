@@ -1,0 +1,287 @@
+{
+ "1": {
+  "accept": [
+   "photos",
+   "photographs",
+   "passport photos",
+   "passport photographs"
+  ],
+  "display": "(passport) photos"
+ },
+ "2": {
+  "accept": [
+   "bank statement",
+   "a bank statement"
+  ],
+  "display": "(a) bank statement"
+ },
+ "3": {
+  "accept": [
+   "125",
+   "£125"
+  ],
+  "display": "125 (per year)"
+ },
+ "4": {
+  "accept": [
+   "8",
+   "eight"
+  ],
+  "display": "8"
+ },
+ "5": {
+  "accept": [
+   "1.50",
+   "£1.50"
+  ],
+  "display": "1.50"
+ },
+ "6": {
+  "accept": [
+   "48",
+   "forty-eight"
+  ],
+  "display": "48"
+ },
+ "7": {
+  "accept": [
+   "local papers",
+   "local newspapers"
+  ],
+  "display": "local papers"
+ },
+ "8": {
+  "accept": [
+   "card",
+   "cards",
+   "a card"
+  ],
+  "display": "(a) card"
+ },
+ "9": {
+  "accept": [
+   "Grantingham"
+  ],
+  "display": "Grantingham"
+ },
+ "10": {
+  "accept": [
+   "Friday"
+  ],
+  "display": "Friday"
+ },
+ "11": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — as a voluntary worker"
+ },
+ "12": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — found it easy to reach customers"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — getting enough bicycles to send regularly"
+ },
+ "14": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — its economy has been totally transformed"
+ },
+ "15": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — it couldn't meet its overheads"
+ },
+ "16": {
+  "accept": [
+   "75,000",
+   "75000",
+   "£75,000",
+   "£75000"
+  ],
+  "display": "£75,000"
+ },
+ "17": {
+  "accept": [
+   "computers",
+   "computer"
+  ],
+  "display": "computers"
+ },
+ "18": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 18,
+  "idx": 0,
+  "display": "C, E and F  (Q18–20, any order)"
+ },
+ "19": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 18,
+  "idx": 1,
+  "display": "C, E and F  (Q18–20, any order)"
+ },
+ "20": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 18,
+  "idx": 2,
+  "display": "C, E and F  (Q18–20, any order)"
+ },
+ "21": {
+  "accept": [
+   "home",
+   "student's home",
+   "a student's home"
+  ],
+  "display": "home / student's home"
+ },
+ "22": {
+  "accept": [
+   "dinner",
+   "have dinner",
+   "come to dinner",
+   "go to dinner"
+  ],
+  "display": "(have) dinner"
+ },
+ "23": {
+  "accept": [
+   "technical"
+  ],
+  "display": "technical"
+ },
+ "24": {
+  "accept": [
+   "slang"
+  ],
+  "display": "slang"
+ },
+ "25": {
+  "accept": [
+   "cooperating",
+   "cooperation",
+   "co-operating",
+   "co-operation"
+  ],
+  "display": "cooperating"
+ },
+ "26": {
+  "accept": [
+   "persuading"
+  ],
+  "display": "persuading"
+ },
+ "27": {
+  "accept": [
+   "editing"
+  ],
+  "display": "editing"
+ },
+ "28": {
+  "accept": [
+   "complete"
+  ],
+  "display": "complete"
+ },
+ "29": {
+  "accept": [
+   "experiment"
+  ],
+  "display": "experiment"
+ },
+ "30": {
+  "accept": [
+   "long"
+  ],
+  "display": "long"
+ },
+ "31": {
+  "accept": [
+   "58",
+   "fifty-eight"
+  ],
+  "display": "58"
+ },
+ "32": {
+  "accept": [
+   "desert"
+  ],
+  "display": "desert"
+ },
+ "33": {
+  "accept": [
+   "science"
+  ],
+  "display": "science"
+ },
+ "34": {
+  "accept": [
+   "hospital",
+   "small hospital",
+   "a small hospital"
+  ],
+  "display": "hospital"
+ },
+ "35": {
+  "accept": [
+   "ship"
+  ],
+  "display": "ship"
+ },
+ "36": {
+  "accept": [
+   "platforms",
+   "platform"
+  ],
+  "display": "platforms"
+ },
+ "37": {
+  "accept": [
+   "3,500",
+   "3500"
+  ],
+  "display": "3,500"
+ },
+ "38": {
+  "accept": [
+   "currents",
+   "ocean currents"
+  ],
+  "display": "currents"
+ },
+ "39": {
+  "accept": [
+   "pollution",
+   "the pollution"
+  ],
+  "display": "(the) pollution"
+ },
+ "40": {
+  "accept": [
+   "young"
+  ],
+  "display": "young"
+ }
+}
