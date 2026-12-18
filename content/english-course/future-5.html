@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Future Time Clauses · Pioneer Education</title>
+<style>
+:root{
+  --bg:#f5f7fb; --card:#ffffff; --ink:#152033; --muted:#5b6678; --line:#e3e8f0;
+  --brand:#1f3f93; --brand-2:#2f5bd3; --accent:#f28c28; --accent-soft:#fff3e6;
+  --ok:#16803c; --ok-soft:#e7f6ec; --bad:#c62828; --bad-soft:#fdecec;
+  --pun:#6d3fb8; --pun-soft:#f3edfc; --exam:#0f766e; --exam-soft:#e6f6f4;
+  --shadow:0 1px 2px rgba(20,30,60,.06),0 4px 14px rgba(20,30,60,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1420; --card:#171e2d; --ink:#e7ecf5; --muted:#9aa6ba; --line:#2a3447;
+  --brand:#8fb0ff; --brand-2:#6f93f5; --accent:#ffa94d; --accent-soft:#3a2a17;
+  --ok:#4ade80; --ok-soft:#133221; --bad:#f87171; --bad-soft:#3a1717;
+  --pun:#c4a5ff; --pun-soft:#2a2140; --exam:#5eead4; --exam-soft:#12302d; --shadow:none;}}
+:root[data-theme="dark"]{
+  --bg:#0f1420; --card:#171e2d; --ink:#e7ecf5; --muted:#9aa6ba; --line:#2a3447;
+  --brand:#8fb0ff; --brand-2:#6f93f5; --accent:#ffa94d; --accent-soft:#3a2a17;
+  --ok:#4ade80; --ok-soft:#133221; --bad:#f87171; --bad-soft:#3a1717;
+  --pun:#c4a5ff; --pun-soft:#2a2140; --exam:#5eead4; --exam-soft:#12302d; --shadow:none;}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Gurmukhi",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header.hero{background:linear-gradient(135deg,#1f3f93,#2f5bd3);color:#fff;padding:20px 16px 26px}
+header.hero .wrap{padding-bottom:0}
+.brand{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85;font-weight:600}
+.chip{display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-top:10px}
+h1{font-size:26px;line-height:1.2;margin:8px 0 4px}
+.sub{opacity:.9;margin:0}
+.bar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.stat{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap}
+.tabs{display:flex;gap:8px;margin:18px 0 8px}
+.tabs button{flex:1;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif;cursor:pointer}
+.tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+:root[data-theme="dark"] .tabs button.on{color:#0f1420}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs button.on{color:#0f1420}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:17px;color:var(--brand)}
+.card p{margin:8px 0}
+.card.pun{background:var(--pun-soft);border-color:transparent}.card.pun h3{color:var(--pun)}
+.pa{font-size:16.5px;line-height:1.8}
+.card.exam{background:var(--exam-soft);border-color:transparent}.card.exam h3{color:var(--exam)}
+.card.mist h3{color:var(--bad)}
+.mk{border-top:1px dashed var(--line);padding:8px 0}.mk:first-of-type{border-top:0}
+.bad{color:var(--bad)}.good{color:var(--ok);font-weight:600}.why{font-size:14px;color:var(--muted)}
+.note{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:15px}
+.exl{list-style:none;padding:0;margin:8px 0}
+.exl li{padding:6px 0;border-bottom:1px solid var(--line)}.exl li:last-child{border-bottom:0}
+.say{cursor:pointer}
+.say::after{content:" 🔊";font-size:13px;opacity:.55}
+.tw{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-size:13px;color:var(--muted)}
+table.two td{width:50%}table.grid td{text-align:center;font-size:17px}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.set h2{font-size:19px;margin:26px 0 2px}
+.instr{color:var(--muted);margin:0 0 6px;font-size:15px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.qt{margin:0 0 10px;font-weight:500}
+.qn{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:8px;background:var(--bg);color:var(--muted);font-size:13px;font-weight:700;margin-right:6px}
+.blank{display:inline-block;min-width:54px;border-bottom:2px solid var(--muted);margin:0 3px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{padding:9px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px system-ui,sans-serif;cursor:pointer;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--brand-2)}
+.opt.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);font-weight:700}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.opt:disabled{cursor:default}
+textarea.fi{font:500 16px system-ui,sans-serif;line-height:1.5}
+input.fi{font:500 16px system-ui,sans-serif;padding:6px 8px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:9.5em;max-width:100%;margin:2px 3px}
+input.fi.right{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+input.fi.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.chk{margin-top:10px;padding:8px 18px;border-radius:10px;border:0;background:var(--brand);color:#fff;font:600 15px system-ui,sans-serif;cursor:pointer}
+.chk:disabled{opacity:.4;cursor:default}
+.fb{margin-top:10px;padding:9px 12px;border-radius:10px;font-size:15px;display:none}
+.fb.show{display:block}.fb.ok{background:var(--ok-soft);color:var(--ok)}.fb.no{background:var(--bad-soft);color:var(--bad)}
+.fb .ex2{display:block;color:var(--ink);margin-top:3px;font-size:14px}
+.result{text-align:center;padding:24px 16px}
+.big{font-size:52px;font-weight:800;color:var(--brand);line-height:1}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.btn{padding:11px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#1b1206}
+.btn.wa{background:#25d366;border-color:#25d366;color:#062b14}
+.next{color:var(--muted);font-size:14px;margin-top:14px}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:26px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="brand">Pioneer Education · English Grammar</div>
+  <span class="chip" id="chip"></span>
+  <h1 id="ttl"></h1>
+  <p class="sub" id="sub"></p>
+</div></header>
+<div class="bar"><div class="wrap">
+  <div class="prog"><i id="pbar"></i></div>
+  <div class="stat" id="stat">0 / 0</div>
+</div></div>
+<main class="wrap">
+  <div class="tabs"><button id="tLearn" class="on">📘 Learn</button><button id="tPractice">✍️ Practice</button></div>
+  <div id="learn"></div>
+  <div id="practice" class="hide"></div>
+  <div id="result" class="card result hide"></div>
+  <footer>© Pioneer Education, Prem Nagar, Morinda · <span id="unit"></span></footer>
+</main>
+<script>
+/* Optional: paste your YouTube link or a video URL for this lesson here. Leave "" to hide the video. */
+var VIDEO_URL = "";
+var D = {"n": 5, "total": 7, "title": "Future Time Clauses", "sub": "when · before · after · as soon as · until", "test": false, "unit": "The Future", "chip": "The Future · 5", "share": "Future Time Clauses", "video": true, "learn": ["<section class=\"card\"><h3>One future idea needs only one <i>will</i></h3><p>This is the single rule that costs Pioneer students the most marks in Writing. Learn it once and the mark comes back.</p><p class='note'><b>Main clause:</b> the future form. <b>Time clause:</b> the present simple. Two futures in one sentence is the error.</p><div class=\"tw\"><table class=\"two\"><thead><tr><th>One <i>will</i> too many</th><th>What English actually says</th></tr></thead><tbody><tr><td><span class='bad'>I'll text you when I <b>will</b> land.</span></td><td><span class='good'>I'll text you when I land.</span></td></tr><tr><td><span class='bad'>We'll wait until she <b>will</b> arrive.</span></td><td><span class='good'>We'll wait until she arrives.</span></td></tr><tr><td><span class='bad'>After I <b>will</b> pass, I'll apply.</span></td><td><span class='good'>After I pass, I'll apply.</span></td></tr></tbody></table></div><p class='note'>Count the <i>will</i>s in your sentence. If there are two and one of them sits after a time word, delete it.</p></section>", "<section class=\"card\"><h3>time clauses — no will after when, until, as soon as</h3><p><b>One future idea, one will. The clause of time stays in the present.</b></p><p class=\"note\"><b>Form:</b> will + base verb  ·  when / before / after / as soon as / until / once / by the time / the moment + present simple</p><ul><li>The main clause carries the future form. The time clause uses the present simple (or present perfect).</li><li>This holds for <em>when, before, after, as soon as, until, till, once, the moment, by the time, as long as</em>.</li></ul><p class=\"note\">Examples — tap one to hear it.</p><ul class=\"exl\"><li><span class=\"say\">I'll ring you as soon as I reach Morinda.</span><div class=\"why\">Not <em>as soon as I will reach</em>. One <em>will</em> is enough.</div></li><li><span class=\"say\">We won't start the test until everybody has sat down.</span><div class=\"why\">Present perfect in the time clause is also fine, and sounds slightly more careful.</div></li><li><span class=\"say\">Before you hand the sheet in, check the spelling of every answer.</span><div class=\"why\">The order of the two clauses can be swapped; the rule does not change.</div></li><li><span class=\"say\">By the time the result arrives, she'll already be in Melbourne.</span><div class=\"why\">Present simple in the time clause, future in the main clause.</div></li></ul><div class=\"mk\"><div class=\"why\"><em>When</em> can also mean <em>at which time</em> in a question or an indirect question, and then <em>will</em> is allowed: <em>I don't know when the result will come.</em> The ban applies only to <em>when</em> meaning <em>at the time that</em>.</div></div><div class=\"mk\"><div class=\"why\">This single rule appears in almost every IELTS writing script Pioneer marks. Learn it once and stop losing the mark.</div></div></section>", "<section class=\"card\"><h3>The whole family of words</h3><p>All of these behave the same way:</p><div class=\"tw\"><table class=\"\"><thead><tr><th>Word</th><th>Example</th></tr></thead><tbody><tr><td>when</td><td><span class='say'>When the gate opens, the queue will move.</span></td></tr><tr><td>before</td><td><span class='say'>Check your spelling before you hand it in.</span></td></tr><tr><td>after</td><td><span class='say'>She'll apply after the result arrives.</span></td></tr><tr><td>as soon as</td><td><span class='say'>I'll text you as soon as I land.</span></td></tr><tr><td>until / till</td><td><span class='say'>We won't start until he arrives.</span></td></tr><tr><td>once</td><td><span class='say'>Once you learn this, you'll stop losing the mark.</span></td></tr><tr><td>the moment / the minute</td><td><span class='say'>Ring me the minute you know.</span></td></tr><tr><td>by the time</td><td><span class='say'>By the time you read this, I'll have left.</span></td></tr><tr><td>as long as</td><td><span class='say'>As long as you keep practising, you'll improve.</span></td></tr></tbody></table></div><p class='note'><b>One exception.</b> When <i>when</i> means <i>at which time</i> inside a question or a reported question, <i>will</i> is allowed: <i>I don't know when the result will come.</i></p></section>", "<section class=\"card pun\"><h3>ਪੰਜਾਬੀ ਵਿੱਚ ਸਮਝੋ</h3><p lang=\"pa\" class=\"pa\">ਇਹੀ ਸਭ ਤੋਂ ਵੱਡੀ ਗ਼ਲਤੀ ਹੈ ਜੋ ਸਾਡੇ ਵਿਦਿਆਰਥੀ ਕਰਦੇ ਹਨ। <b>when, before, after, as soon as, until, once, by the time</b> ਤੋਂ ਬਾਅਦ <b>will ਨਹੀਂ ਆਉਂਦਾ</b>। ✗ <i>I will call you as soon as I will reach.</i> ✓ <i>I will call you as soon as I reach.</i> ਇੱਕ ਵਾਕ ਵਿੱਚ ਇੱਕ ਹੀ will ਕਾਫ਼ੀ ਹੈ।</p></section>", "<section class=\"card mist\"><h3>Common mistakes</h3><div class=\"mk\"><div class=\"bad\">✗ I will call you when I will reach home.</div><div class=\"good\">✓ I will call you when I reach home.</div></div><div class=\"mk\"><div class=\"bad\">✗ As soon as he will come, we will start.</div><div class=\"good\">✓ As soon as he comes, we will start.</div></div><div class=\"mk\"><div class=\"bad\">✗ I will wait here until you will finish.</div><div class=\"good\">✓ I will wait here until you finish.</div></div><div class=\"mk\"><div class=\"bad\">✗ After I will get my visa, I will book the ticket.</div><div class=\"good\">✓ After I get my visa, I will book the ticket.</div></div><div class=\"mk\"><div class=\"bad\">✗ By the time you will arrive, the shop will close.</div><div class=\"good\">✓ By the time you arrive, the shop will have closed.</div><div class='why'>Two corrections: the time clause goes present, and <i>by the time</i> wants the future perfect.</div></div></section>", "<section class=\"card exam\"><h3>IELTS tip</h3><p>In Task 2 this rule turns up in nearly every body paragraph: <i>Once governments subsidise public transport, car use will fall.</i> Write <i>will subsidise</i> there and an examiner sees a grammar error in your topic sentence.</p></section>"], "sets": [{"title": "A · Two clauses, two tenses", "instr": "Fill both gaps. The main clause carries the future; the time clause stays present.", "items": [{"t": "fill", "q": "___ (I / ring) you as soon as the bus ___ (reach) Morinda.", "a": [["i will ring", "i'll ring"], ["reaches"]], "e": "Not <em>as soon as the bus will reach</em>."}, {"t": "fill", "q": "___ (we / not / start) until everybody ___ (be) seated.", "a": [["we will not start", "we won't start", "we'll not start"], ["is"]], "e": "<em>Everybody</em> is singular in English, so <em>is</em>."}, {"t": "fill", "q": "___ (she / apply) for the visa after the result ___ (arrive).", "a": [["she will apply", "she'll apply", "she's going to apply", "she is going to apply"], ["arrives", "has arrived"]], "e": "The present perfect is also fine in the time clause, and sounds a little more careful."}, {"t": "fill", "q": "By the time the result ___ (come) out, ___ (he / already / leave) for Canada.", "a": [["comes"], ["he will already have left", "he'll already have left", "he'll have already left", "he will have already left"]], "e": "<em>By the time</em> + present simple, future perfect in the main clause."}, {"t": "fill", "q": "___ (you / wait) here until I ___ (finish)?", "a": [["will you wait", "could you wait", "would you wait", "are you going to wait"], ["finish"]], "e": "A request, and <em>until I finish</em> stays present."}, {"t": "fill", "q": "When the new block ___ (be) ready, ___ (we / move) the evening batch into it.", "a": [["is"], ["we will move", "we'll move", "we're going to move", "we are going to move"]], "e": "Time clause first this time — the rule does not change."}, {"t": "fill", "q": "___ (he / not / book) the test until he ___ (score) eight in a mock.", "a": [["he will not book", "he won't book", "he'll not book", "he'sn't going to book", "he isn't going to book", "he's not going to book", "he is not going to book"], ["scores"]], "e": "<em>Until he scores</em>, never <em>until he will score</em>."}, {"t": "fill", "q": "The moment the gate ___ (open), the queue ___ (disappear).", "a": [["opens"], ["will disappear", "'ll disappear", "'s going to disappear", "is going to disappear"]], "e": "<em>The moment</em> behaves exactly like <em>as soon as</em>."}, {"t": "fill", "q": "Once you ___ (learn) this rule, ___ (you / stop) losing that mark.", "a": [["learn", "have learnt", "have learned"], ["you will stop", "you'll stop"]], "e": "<em>Once</em> joins the same family."}, {"t": "fill", "q": "___ (I / not / say) anything until she ___ (tell) me herself.", "a": [["i will not say", "i won't say", "i'll not say"], ["tells"]], "e": "<em>Until she tells me</em> — present simple."}, {"t": "fill", "q": "As long as you ___ (keep) revising, your band ___ (keep) climbing.", "a": [["keep"], ["will keep", "'ll keep"]], "e": "<em>As long as</em> introduces a condition of time, so present simple."}, {"t": "fill", "q": "After the inspector ___ (leave), ___ (we / put) the desks back.", "a": [["leaves", "has left"], ["we will put", "we'll put", "we're going to put", "we are going to put"]], "e": "<em>After</em> + present; the main clause carries the future."}, {"t": "fill", "q": "Where ___ (you / stay) when you ___ (get) to Melbourne?", "a": [["will you stay", "are you going to stay"], ["get"]], "e": "A question still follows the rule: <em>when you get</em>, not <em>when you will get</em>."}, {"t": "fill", "q": "___ (she / send) the form the minute she ___ (find) her passport.", "a": [["she will send", "she'll send", "she's going to send", "she is going to send"], ["finds"]], "e": "<em>The minute</em> works like <em>the moment</em>."}, {"t": "fill", "q": "Until the fees ___ (be) paid, the admission ___ (not / be) confirmed.", "a": [["are"], ["will not be", "won't be"]], "e": "<em>Fees</em> is plural, so <em>are</em>."}, {"t": "fill", "q": "By the time this course ___ (end), ___ (you / write) forty essays.", "a": [["ends"], ["you will have written", "you'll have written"]], "e": "<em>By the time</em> asks for the future perfect — forty essays finished before that point."}]}, {"title": "B · Fix the sentence", "instr": "Eight mistakes Pioneer marks nearly every week. Rewrite each one correctly, changing as little as you can.", "items": [{"t": "fill", "q": "I will tell you as soon as I will get the result. → ___", "a": [["I will tell you as soon as I get the result", "i'll tell you as soon as I get the result"]], "e": "No <i>will</i> after <i>as soon as</i>."}, {"t": "fill", "q": "Look at those clouds, it will rain. → ___", "a": [["Look at those clouds, it is going to rain", "Look at those clouds it's going to rain", "Look at those clouds it is going to rain", "Look at those clouds, it's going to rain"]], "e": "<i>Look at</i> gives you present evidence, so <i>going to</i>."}, {"t": "fill", "q": "I am going to be twenty next month. → ___", "a": [["I will be twenty next month", "i'll be twenty next month"]], "e": "Your age is a future fact, not a plan you made."}, {"t": "fill", "q": "The train will leave at 6:15 every morning. → ___", "a": [["The train leaves at 6:15 every morning"]], "e": "A timetable takes the present simple."}, {"t": "fill", "q": "Governments probably will have to spend more on health. → ___", "a": [["Governments will probably have to spend more on health"]], "e": "<i>Probably</i> goes after <i>will</i>, before the verb."}, {"t": "fill", "q": "When I will finish the course, I will apply. → ___", "a": [["When I finish the course, I will apply", "When I finish the course i'll apply", "When I finish the course, i'll apply", "When I finish the course I will apply"]], "e": "<i>When</i> meaning <i>at the time that</i> takes the present simple."}, {"t": "fill", "q": "By 2030 the centre will teach five thousand students. → ___", "a": [["By 2030 the centre will have taught five thousand students"]], "e": "<i>By</i> + a future date asks for the future perfect."}, {"t": "fill", "q": "We will not start until everybody will be seated. → ___", "a": [["We will not start until everybody is seated", "We won't start until everybody is seated", "we'll not start until everybody is seated"]], "e": "<i>Until</i> keeps the present tense."}]}], "next": "Future Continuous & Future Perfect"};
+(function(){
+  var $ = function(id){return document.getElementById(id)};
+  document.title = D.title + " · Pioneer Education";
+  $("chip").textContent = D.chip ? D.chip : D.test ? "Final Test" : ("Lesson " + D.n + " of " + D.total);
+  $("unit").textContent = D.unit || "Pronouns unit"; $("ttl").textContent = D.title; $("sub").textContent = D.sub;
+
+  function speak(t){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=0.9;speechSynthesis.speak(u);}catch(e){}}
+  function videoHTML(u){
+    var m=u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+    if(m) return '<div class="video"><iframe src="https://www.youtube.com/embed/'+m[1]+'" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>';
+    return '<div class="video"><video src="'+u+'" controls playsinline preload="metadata"></video></div>';
+  }
+  var L = $("learn");
+  if(D.video && VIDEO_URL) L.insertAdjacentHTML("beforeend",'<section class="card"><h3>🎬 Watch the video lesson</h3>'+videoHTML(VIDEO_URL)+'</section>');
+  L.insertAdjacentHTML("beforeend", D.learn.join(""));
+  if(D.js){try{new Function(D.js)();}catch(e){console.error(e)}}
+  L.insertAdjacentHTML("beforeend",'<div class="btns"><button class="btn pri" id="goP">Start practice →</button></div>');
+  L.addEventListener("click",function(e){var s=e.target.closest(".say");if(s)speak(s.textContent.replace(/\(.*?\)/g,""));});
+
+  function tab(p){ $("learn").classList.toggle("hide",p); $("practice").classList.toggle("hide",!p);
+    $("tLearn").classList.toggle("on",!p); $("tPractice").classList.toggle("on",p);
+    if(!p) $("result").classList.add("hide"); else if(done===total) $("result").classList.remove("hide");
+    window.scrollTo(0,0);}
+  $("tLearn").onclick=function(){tab(false)}; $("tPractice").onclick=function(){tab(true)};
+  $("goP").onclick=function(){tab(true)};
+
+  var total=0, done=0, score=0;
+  D.sets.forEach(function(s){total+=s.items.length});
+  function norm(x){return String(x).toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s+/g," ").replace(/[.!?,]+$/,"").trim();}
+  function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  function upd(){ $("pbar").style.width=(total?done/total*100:0)+"%"; $("stat").textContent="✓ "+score+" · "+done+"/"+total;
+    if(done===total) showResult(); }
+  function fb(el,ok,correct,exp){ el.className="fb show "+(ok?"ok":"no");
+    el.innerHTML=(ok?"✔ Correct!":"✘ Correct answer: <b>"+esc(correct)+"</b>")+(exp?'<span class="ex2">'+exp+'</span>':""); }
+
+  function build(){
+    var P=$("practice"); P.innerHTML=""; done=0; score=0; var n=0;
+    D.sets.forEach(function(s){
+      var sec=document.createElement("div"); sec.className="set";
+      sec.innerHTML="<h2>"+s.title+"</h2><p class='instr'>"+s.instr+"</p>"+(s.intro||""); P.appendChild(sec);
+      s.items.forEach(function(it){
+        n++; var q=document.createElement("div"); q.className="q"; q.dataset.state="";
+        if(it.t==="mcq"){
+          q.innerHTML='<p class="qt"><span class="qn">'+n+'</span>'+esc(it.q).replace(/___/g,'<span class="blank"></span>')+'</p><div class="opts"></div><div class="fb"></div>';
+          var box=q.querySelector(".opts");
+          it.o.forEach(function(o,i){var b=document.createElement("button");b.className="opt";b.textContent=o;
+            b.onclick=function(){ if(q.dataset.state)return; var ok=i===it.a; q.dataset.state=ok?"ok":"no";
+              box.querySelectorAll(".opt").forEach(function(x,j){x.disabled=true; if(j===it.a)x.classList.add("right"); else if(j===i)x.classList.add("wrong");});
+              done++; if(ok)score++; fb(q.querySelector(".fb"),ok,it.o[it.a],it.e); upd(); };
+            box.appendChild(b);});
+        } else if(it.t==="reveal"){
+          q.innerHTML='<p class="qt"><span class="qn">'+n+'</span><span lang="pa" class="pa">'+esc(it.q)+'</span></p>'
+            +'<textarea class="fi" rows="2" style="width:100%" placeholder="Write your English sentence here (optional)…"></textarea>'
+            +'<button class="chk">Show answer</button><div class="fb"></div><div class="opts hide" style="margin-top:8px"><button class="opt sg">✓ I got it</button><button class="opt sb">✗ Not yet</button></div>';
+          var rb=q.querySelector(".chk"), rf=q.querySelector(".fb"), ro=q.querySelector(".opts");
+          rb.onclick=function(){ rb.disabled=true; rf.className="fb show ok"; rf.style.background="var(--bg)"; rf.style.color="var(--ink)";
+            rf.innerHTML="<b>Model answer:</b> <span class='say'>"+esc(it.a)+"</span>"+(it.e?'<span class="ex2">'+it.e+'</span>':""); ro.classList.remove("hide"); };
+          function grade(ok){ if(q.dataset.state)return; q.dataset.state=ok?"ok":"no"; done++; if(ok)score++;
+            ro.querySelectorAll(".opt").forEach(function(x){x.disabled=true;}); (ok?ro.querySelector(".sg"):ro.querySelector(".sb")).classList.add(ok?"right":"wrong"); upd(); }
+          ro.querySelector(".sg").onclick=function(){grade(true)}; ro.querySelector(".sb").onclick=function(){grade(false)};
+          q.addEventListener("click",function(e){var sy=e.target.closest(".say");if(sy)speak(sy.textContent);});
+        } else {
+          var parts=it.q.split("___"), h='<p class="qt"><span class="qn">'+n+'</span>';
+          parts.forEach(function(p,i){ h+=esc(p); if(i<parts.length-1) h+='<input class="fi"'+(it.a[i][0].length>18?' style="width:100%;display:block;margin-top:8px"':'')+' autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="answer '+(i+1)+'">'; });
+          h+='</p><button class="chk">Check</button><div class="fb"></div>'; q.innerHTML=h;
+          var ins=q.querySelectorAll("input.fi"), btn=q.querySelector(".chk");
+          function check(){ if(q.dataset.state)return; var all=true, empty=false;
+            ins.forEach(function(x){if(!x.value.trim())empty=true;}); if(empty){ins.forEach(function(x){if(!x.value.trim())x.focus();});return;}
+            ins.forEach(function(x,i){ var acc=it.a[i].map(norm); var ok=acc.indexOf(norm(x.value))>-1; x.classList.add(ok?"right":"wrong"); x.disabled=true; if(!ok)all=false; });
+            q.dataset.state=all?"ok":"no"; btn.disabled=true; done++; if(all)score++;
+            fb(q.querySelector(".fb"),all,it.a.map(function(a){return a[0]}).join(" / "),it.e); upd(); }
+          btn.onclick=check; ins.forEach(function(x){x.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();check();}});});
+        }
+        sec.appendChild(q);
+      });
+    });
+    $("result").classList.add("hide"); upd();
+  }
+  function showResult(){
+    var pct=Math.round(score/total*100), R=$("result");
+    var msg = pct>=90?"Outstanding! 🏆": pct>=80?"Excellent work! 🌟": pct>=60?"Good — review the red answers and try again. 💪":"Keep practising — reread the Learn section, then try again. 📘";
+    var share="I scored "+score+"/"+total+" ("+pct+"%) in "+(D.share?D.share:D.test?(D.unit||"Pronouns")+" Final Test":(D.unit||"Pronouns")+" Lesson "+D.n+": "+D.title)+" — Pioneer Education, Morinda";
+    R.innerHTML='<div class="big">'+pct+'%</div><p><b>'+score+' / '+total+'</b> correct</p><p>'+msg+'</p>'
+      +'<div class="btns"><button class="btn" id="rv">Review mistakes</button><button class="btn pri" id="ag">Try again</button>'
+      +'<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(share)+'">Share on WhatsApp</a></div>'
+      +(D.next?'<p class="next">Next: '+D.next+'</p>':'');
+    R.classList.remove("hide");
+    $("ag").onclick=function(){build();window.scrollTo(0,0);};
+    $("rv").onclick=function(){var w=document.querySelector('.q[data-state="no"]'); if(w)w.scrollIntoView({behavior:"smooth",block:"center"}); else this.textContent="No mistakes 🎉";};
+  }
+  build();
+})();
+</script>
+</body>
+</html>

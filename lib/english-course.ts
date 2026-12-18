@@ -302,6 +302,54 @@ export const COURSE: CourseStage[] = [
     ]
    },
    {
+    "key": "future",
+    "title": "The Future: will & going to",
+    "lessons": [
+     {
+      "id": "future-1",
+      "title": "Going To: Plans & Predictions",
+      "test": false,
+      "questions": 34
+     },
+     {
+      "id": "future-2",
+      "title": "Will: Decisions, Offers & Promises",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "future-3",
+      "title": "Will or Going To?",
+      "test": false,
+      "questions": 24
+     },
+     {
+      "id": "future-4",
+      "title": "Present Forms for the Future",
+      "test": false,
+      "questions": 22
+     },
+     {
+      "id": "future-5",
+      "title": "Future Time Clauses",
+      "test": false,
+      "questions": 24
+     },
+     {
+      "id": "future-6",
+      "title": "Future Continuous & Future Perfect",
+      "test": false,
+      "questions": 26
+     },
+     {
+      "id": "future-7",
+      "title": "The Future: Final Test",
+      "test": true,
+      "questions": 30
+     }
+    ]
+   },
+   {
     "key": "adverbs",
     "title": "Adverbs",
     "lessons": [
@@ -812,6 +860,8 @@ export const VIDEOS: Record<string, string> = {
   "be-2": "https://youtu.be/-YfAPgsJmtg", // Present Simple
   "had-2": "https://youtu.be/eClxV0s_SIA", // Past Perfect
   "descpast-1": "https://youtu.be/EItNi6bex00", // Past Continuous
+  "future-2": "https://youtu.be/tew3In_jPVI", // Future Simple
+  "future-6": "https://youtu.be/-Qw38RT1FsA", // Future Continuous
 };
 
 /** Every lesson in learning order, with where it sits. */

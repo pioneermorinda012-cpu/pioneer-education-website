@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Will or Going To? · Pioneer Education</title>
+<style>
+:root{
+  --bg:#f5f7fb; --card:#ffffff; --ink:#152033; --muted:#5b6678; --line:#e3e8f0;
+  --brand:#1f3f93; --brand-2:#2f5bd3; --accent:#f28c28; --accent-soft:#fff3e6;
+  --ok:#16803c; --ok-soft:#e7f6ec; --bad:#c62828; --bad-soft:#fdecec;
+  --pun:#6d3fb8; --pun-soft:#f3edfc; --exam:#0f766e; --exam-soft:#e6f6f4;
+  --shadow:0 1px 2px rgba(20,30,60,.06),0 4px 14px rgba(20,30,60,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1420; --card:#171e2d; --ink:#e7ecf5; --muted:#9aa6ba; --line:#2a3447;
+  --brand:#8fb0ff; --brand-2:#6f93f5; --accent:#ffa94d; --accent-soft:#3a2a17;
+  --ok:#4ade80; --ok-soft:#133221; --bad:#f87171; --bad-soft:#3a1717;
+  --pun:#c4a5ff; --pun-soft:#2a2140; --exam:#5eead4; --exam-soft:#12302d; --shadow:none;}}
+:root[data-theme="dark"]{
+  --bg:#0f1420; --card:#171e2d; --ink:#e7ecf5; --muted:#9aa6ba; --line:#2a3447;
+  --brand:#8fb0ff; --brand-2:#6f93f5; --accent:#ffa94d; --accent-soft:#3a2a17;
+  --ok:#4ade80; --ok-soft:#133221; --bad:#f87171; --bad-soft:#3a1717;
+  --pun:#c4a5ff; --pun-soft:#2a2140; --exam:#5eead4; --exam-soft:#12302d; --shadow:none;}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Gurmukhi",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+header.hero{background:linear-gradient(135deg,#1f3f93,#2f5bd3);color:#fff;padding:20px 16px 26px}
+header.hero .wrap{padding-bottom:0}
+.brand{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.85;font-weight:600}
+.chip{display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;margin-top:10px}
+h1{font-size:26px;line-height:1.2;margin:8px 0 4px}
+.sub{opacity:.9;margin:0}
+.bar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.prog{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.stat{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap}
+.tabs{display:flex;gap:8px;margin:18px 0 8px}
+.tabs button{flex:1;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif;cursor:pointer}
+.tabs button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+:root[data-theme="dark"] .tabs button.on{color:#0f1420}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tabs button.on{color:#0f1420}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:17px;color:var(--brand)}
+.card p{margin:8px 0}
+.card.pun{background:var(--pun-soft);border-color:transparent}.card.pun h3{color:var(--pun)}
+.pa{font-size:16.5px;line-height:1.8}
+.card.exam{background:var(--exam-soft);border-color:transparent}.card.exam h3{color:var(--exam)}
+.card.mist h3{color:var(--bad)}
+.mk{border-top:1px dashed var(--line);padding:8px 0}.mk:first-of-type{border-top:0}
+.bad{color:var(--bad)}.good{color:var(--ok);font-weight:600}.why{font-size:14px;color:var(--muted)}
+.note{background:var(--accent-soft);border-radius:10px;padding:8px 12px;font-size:15px}
+.exl{list-style:none;padding:0;margin:8px 0}
+.exl li{padding:6px 0;border-bottom:1px solid var(--line)}.exl li:last-child{border-bottom:0}
+.say{cursor:pointer}
+.say::after{content:" 🔊";font-size:13px;opacity:.55}
+.tw{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg);font-size:13px;color:var(--muted)}
+table.two td{width:50%}table.grid td{text-align:center;font-size:17px}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.set h2{font-size:19px;margin:26px 0 2px}
+.instr{color:var(--muted);margin:0 0 6px;font-size:15px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.qt{margin:0 0 10px;font-weight:500}
+.qn{display:inline-block;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:8px;background:var(--bg);color:var(--muted);font-size:13px;font-weight:700;margin-right:6px}
+.blank{display:inline-block;min-width:54px;border-bottom:2px solid var(--muted);margin:0 3px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{padding:9px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px system-ui,sans-serif;cursor:pointer;text-align:left}
+.opt:hover:not(:disabled){border-color:var(--brand-2)}
+.opt.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);font-weight:700}
+.opt.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.opt:disabled{cursor:default}
+textarea.fi{font:500 16px system-ui,sans-serif;line-height:1.5}
+input.fi{font:500 16px system-ui,sans-serif;padding:6px 8px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:9.5em;max-width:100%;margin:2px 3px}
+input.fi.right{border-color:var(--ok);background:var(--ok-soft);color:var(--ok);font-weight:700}
+input.fi.wrong{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.chk{margin-top:10px;padding:8px 18px;border-radius:10px;border:0;background:var(--brand);color:#fff;font:600 15px system-ui,sans-serif;cursor:pointer}
+.chk:disabled{opacity:.4;cursor:default}
+.fb{margin-top:10px;padding:9px 12px;border-radius:10px;font-size:15px;display:none}
+.fb.show{display:block}.fb.ok{background:var(--ok-soft);color:var(--ok)}.fb.no{background:var(--bad-soft);color:var(--bad)}
+.fb .ex2{display:block;color:var(--ink);margin-top:3px;font-size:14px}
+.result{text-align:center;padding:24px 16px}
+.big{font-size:52px;font-weight:800;color:var(--brand);line-height:1}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
+.btn{padding:11px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#1b1206}
+.btn.wa{background:#25d366;border-color:#25d366;color:#062b14}
+.next{color:var(--muted);font-size:14px;margin-top:14px}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:26px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="brand">Pioneer Education · English Grammar</div>
+  <span class="chip" id="chip"></span>
+  <h1 id="ttl"></h1>
+  <p class="sub" id="sub"></p>
+</div></header>
+<div class="bar"><div class="wrap">
+  <div class="prog"><i id="pbar"></i></div>
+  <div class="stat" id="stat">0 / 0</div>
+</div></div>
+<main class="wrap">
+  <div class="tabs"><button id="tLearn" class="on">📘 Learn</button><button id="tPractice">✍️ Practice</button></div>
+  <div id="learn"></div>
+  <div id="practice" class="hide"></div>
+  <div id="result" class="card result hide"></div>
+  <footer>© Pioneer Education, Prem Nagar, Morinda · <span id="unit"></span></footer>
+</main>
+<script>
+/* Optional: paste your YouTube link or a video URL for this lesson here. Leave "" to hide the video. */
+var VIDEO_URL = "";
+var D = {"n": 3, "total": 7, "title": "Will or Going To?", "sub": "the one question that decides it", "test": false, "unit": "The Future", "chip": "The Future · 3", "share": "Will or Going To?", "video": true, "learn": ["<section class=\"card\"><h3>One question decides every sentence</h3><p><b>When was the decision taken?</b> Everything else follows.</p><div class=\"tw\"><table class=\"\"><thead><tr><th>If…</th><th>then</th><th>Example</th></tr></thead><tbody><tr><td>the decision came first</td><td><b>going to</b></td><td><span class='say'>We're going to hire one more teacher.</span></td></tr><tr><td>you are deciding now</td><td><b>will</b></td><td><span class='say'>Nobody has rung them? I'll do it.</span></td></tr><tr><td>the evidence is in front of you</td><td><b>going to</b></td><td><span class='say'>Look at the gauge — we're going to run out.</span></td></tr><tr><td>it is only your opinion</td><td><b>will</b></td><td><span class='say'>I think fees will rise again.</span></td></tr><tr><td>it is a plain fact</td><td><b>will</b></td><td><span class='say'>She will be twenty in November.</span></td></tr><tr><td>it is an offer or a promise</td><td><b>will</b></td><td><span class='say'>I'll mark them before Friday.</span></td></tr></tbody></table></div></section>", "<section class=\"card\"><h3>will — predictions, opinions, expectations</h3><p><b>What you believe, guess or expect, with no evidence in your hand.</b></p><p class=\"note\"><b>Form:</b> will + base verb, usually with think / believe / expect / probably / I'm sure / perhaps</p><ul><li>Opinions about what the future holds.</li><li>With the words that signal an opinion: <em>I think, I expect, I'm sure, probably, definitely, perhaps, maybe</em>.</li></ul><p class=\"note\">Examples — tap one to hear it.</p><ul class=\"exl\"><li><span class=\"say\">I think online classes will become normal in village schools too.</span><div class=\"why\">An opinion about a trend, not a plan.</div></li><li><span class=\"say\">Fees will probably rise again next session.</span><div class=\"why\"><em>Probably</em> goes after <em>will</em> and before the verb.</div></li><li><span class=\"say\">She won't pass unless she fixes her spelling.</span><div class=\"why\">A negative prediction.</div></li><li><span class=\"say\">Do you think the gap between the two bands will close?</span><div class=\"why\">Opinion question — <em>Do you think … will …?</em> is the usual frame.</div></li></ul><div class=\"mk\"><div class=\"why\">Word order: <em>will probably rise</em> (not <em>probably will rise</em>) and <em>probably won't rise</em> (not <em>won't probably rise</em>).</div></div><div class=\"mk\"><div class=\"why\">This is the form IELTS Writing Task 2 needs most. Write <em>governments will have to invest</em>, not <em>governments are going to have to invest</em>.</div></div></section>", "<section class=\"card\"><h3>will — facts about the future</h3><p><b>Things that are simply going to be true, whoever is speaking.</b></p><p class=\"note\"><b>Form:</b> will + base verb</p><ul><li>Facts nobody has decided and nobody can change: ages, seasons, calendars, natural events.</li><li>Official future: a session, a term, a deadline.</li></ul><p class=\"note\">Examples — tap one to hear it.</p><ul class=\"exl\"><li><span class=\"say\">The new session will begin on the first of April.</span><div class=\"why\">A calendar fact.</div></li><li><span class=\"say\">She will be nineteen in August.</span><div class=\"why\">Arithmetic, not intention.</div></li><li><span class=\"say\">Sunset in Morinda will be at 6:54 this evening.</span><div class=\"why\">A fact that is already decided by the planet.</div></li></ul><div class=\"mk\"><div class=\"why\">Future facts take <em>will</em>, never <em>going to</em>. <em>He is going to be nineteen</em> sounds as though he has planned his own birthday.</div></div></section>", "<section class=\"card\"><h3>The words that give it away</h3><p>Certain words almost always point to one form.</p><ul class='exl'><li><b>Look at… · Careful! · Watch out! · Don't…</b> → evidence → <b>going to</b></li><li><b>I think · I'm sure · I expect · probably · perhaps · maybe</b> → opinion → <b>will</b></li><li><b>I promise · Shall I…? · Here, let me</b> → offer or promise → <b>will</b></li><li><b>Yes, I've decided · that's why I…</b> → earlier plan → <b>going to</b></li></ul></section>", "<section class=\"card pun\"><h3>ਪੰਜਾਬੀ ਵਿੱਚ ਸਮਝੋ</h3><p lang=\"pa\" class=\"pa\">ਸਵਾਲ ਸਿਰਫ਼ ਇੱਕ ਪੁੱਛੋ — <b>ਫ਼ੈਸਲਾ ਕਦੋਂ ਹੋਇਆ?</b> ਪਹਿਲਾਂ ਹੋ ਚੁੱਕਾ ਸੀ → <b>going to</b>। ਹੁਣੇ ਹੋ ਰਿਹਾ ਹੈ → <b>will</b>। ਸਬੂਤ ਸਾਹਮਣੇ ਦਿਸ ਰਿਹਾ ਹੈ → <b>going to</b>। ਸਿਰਫ਼ ਆਪਣੀ ਰਾਇ ਹੈ (I think, I'm sure, probably) → <b>will</b>। ਉਮਰ, ਮੌਸਮ, ਤਾਰੀਖ਼ ਵਰਗੇ ਪੱਕੇ ਤੱਥ → <b>will</b>।</p></section>", "<section class=\"card mist\"><h3>Common mistakes</h3><div class=\"mk\"><div class=\"bad\">✗ Governments probably will have to spend more.</div><div class=\"good\">✓ Governments will probably have to spend more.</div><div class='why'><i>Probably</i> goes after <i>will</i> and before the verb.</div></div><div class=\"mk\"><div class=\"bad\">✗ He won't probably come.</div><div class=\"good\">✓ He probably won't come.</div><div class='why'>With the negative, <i>probably</i> moves in front of <i>won't</i>.</div></div><div class=\"mk\"><div class=\"bad\">✗ I am going to be twenty next month.</div><div class=\"good\">✓ I will be twenty next month.</div><div class='why'>Your age is a future fact, not a plan you made.</div></div><div class=\"mk\"><div class=\"bad\">✗ Do you think it is going to be difficult?</div><div class=\"good\">✓ Do you think it will be difficult?</div><div class='why'><i>Do you think…?</i> asks for an opinion, so <i>will</i>.</div></div></section>", "<section class=\"card exam\"><h3>IELTS tip</h3><p>Task 2 is a essay of opinion, so it runs on <i>will</i>: <i>governments will have to invest</i>, <i>this trend will probably continue</i>. Save <i>going to</i> for the one or two places where you are pointing at evidence you have just given.</p></section>"], "sets": [{"title": "A · The mixed drill", "instr": "Twenty-four sentences, every use mixed together. Read the whole sentence before you decide — the clue is almost always outside the gap.", "items": [{"t": "fill", "q": "Look at him — ___ (he / drop) that tray.", "a": [["he is going to drop", "he's going to drop"]], "e": "<em>Look at him</em> hands you the evidence."}, {"t": "fill", "q": "I think the fees ___ (rise) again next session.", "a": [["will rise", "'ll rise"]], "e": "<em>I think</em> marks an opinion, and opinions take <em>will</em>."}, {"t": "fill", "q": "\"Your phone is ringing.\" \"___ (I / get) it.\"", "a": [["i will get", "i'll get"]], "e": "Decided at the moment of speaking."}, {"t": "fill", "q": "___ (we / move) to a bigger building in October — we signed last week.", "a": [["we are going to move", "we're moving", "we are moving", "we're going to move"]], "e": "Signed papers mean a settled plan. The present continuous is just as good here."}, {"t": "fill", "q": "The sun ___ (set) at 6:54 this evening.", "a": [["will set", "sets", "'ll set"]], "e": "A fact about the future. <em>Sets</em> is also natural — the sun keeps a timetable."}, {"t": "fill", "q": "\"Why have you taken out the ladder?\" \"___ (I / change) the bulb.\"", "a": [["i am going to change", "i'm going to change"]], "e": "The ladder is evidence that the plan came first."}, {"t": "fill", "q": "___ (she / be) twenty in November.", "a": [["she will be", "she'll be"]], "e": "Nobody plans their own age. Future fact, so <em>will</em>."}, {"t": "fill", "q": "Don't lean on that table — ___ (it / collapse).", "a": [["it is going to collapse", "it's going to collapse"]], "e": "You can see the table wobbling. Present evidence."}, {"t": "fill", "q": "I'm sure ___ (she / pass) this time.", "a": [["she will pass", "she'll pass"]], "e": "<em>I'm sure</em> signals an opinion."}, {"t": "fill", "q": "\"We've run out of paper.\" \"___ (I / print) it at the shop, then.\"", "a": [["i will print", "i'll print"]], "e": "A decision produced on the spot, in reply."}, {"t": "fill", "q": "The office ___ (not / open) before ten on Sundays.", "a": [["will not open", "won't open", "doesn't open", "does not open"]], "e": "A standing fact. Both the future and the present simple are correct."}, {"t": "fill", "q": "\"Have you decided?\" \"Yes — ___ (we / hire) one more teacher.\"", "a": [["we are going to hire", "we're going to hire"]], "e": "<em>Yes, we've decided</em> — the decision exists already."}, {"t": "fill", "q": "Those two have been arguing all morning. One of them ___ (walk) out.", "a": [["is going to walk", "'s going to walk"]], "e": "The argument is the evidence in front of you."}, {"t": "fill", "q": "The new session ___ (begin) on the first of April.", "a": [["will begin", "begins", "'ll begin"]], "e": "An official future. <em>Begins</em> is the timetable version of the same fact."}, {"t": "fill", "q": "\"That box looks heavy.\" \"___ (I / help) you.\"", "a": [["i will help", "i'll help"]], "e": "An offer."}, {"t": "fill", "q": "He has written four lines and the time is up in a minute. ___ (he / not / finish).", "a": [["he is not going to finish", "he'sn't going to finish", "he isn't going to finish", "he's not going to finish"]], "e": "The half-empty page is the evidence, so <em>going to</em> is the better answer here."}, {"t": "fill", "q": "I expect the result ___ (come) out by the end of the month.", "a": [["will come", "'ll come"]], "e": "<em>I expect</em> — an opinion."}, {"t": "fill", "q": "___ (we / visit) my uncle in Ludhiana on Sunday; it is all arranged.", "a": [["we are going to visit", "we're visiting", "we are visiting", "we're going to visit"]], "e": "<em>All arranged</em> allows either the plan form or the arrangement form."}, {"t": "fill", "q": "Careful! ___ (you / spill) the tea.", "a": [["you are going to spill", "you're going to spill"]], "e": "The tilting cup is the evidence."}, {"t": "fill", "q": "\"Will there be a mock test?\" \"Yes, and ___ (I / mark) it myself.\"", "a": [["i will mark", "i'll mark"]], "e": "A promise."}, {"t": "fill", "q": "Perhaps nobody ___ (notice) the change.", "a": [["will notice", "won'tice", "'ll notice"]], "e": "<em>Perhaps</em> marks a guess."}, {"t": "fill", "q": "Look at the petrol gauge — ___ (we / run) out before Morinda.", "a": [["we are going to run", "we're going to run"]], "e": "The gauge is the evidence. <em>Look at</em> is the giveaway."}, {"t": "fill", "q": "I promise ___ (I / not / be) late again.", "a": [["i will not be", "i won't be", "i'll not be"]], "e": "A promise, so <em>will</em>, whatever the evidence says."}, {"t": "fill", "q": "\"Who is going to lock up?\" \"Nobody has volunteered, so ___ (I / do) it.\"", "a": [["i will do", "i'll do"]], "e": "He decides in the silence after the question."}]}], "next": "Present Forms for the Future"};
+(function(){
+  var $ = function(id){return document.getElementById(id)};
+  document.title = D.title + " · Pioneer Education";
+  $("chip").textContent = D.chip ? D.chip : D.test ? "Final Test" : ("Lesson " + D.n + " of " + D.total);
+  $("unit").textContent = D.unit || "Pronouns unit"; $("ttl").textContent = D.title; $("sub").textContent = D.sub;
+
+  function speak(t){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-GB";u.rate=0.9;speechSynthesis.speak(u);}catch(e){}}
+  function videoHTML(u){
+    var m=u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+    if(m) return '<div class="video"><iframe src="https://www.youtube.com/embed/'+m[1]+'" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>';
+    return '<div class="video"><video src="'+u+'" controls playsinline preload="metadata"></video></div>';
+  }
+  var L = $("learn");
+  if(D.video && VIDEO_URL) L.insertAdjacentHTML("beforeend",'<section class="card"><h3>🎬 Watch the video lesson</h3>'+videoHTML(VIDEO_URL)+'</section>');
+  L.insertAdjacentHTML("beforeend", D.learn.join(""));
+  if(D.js){try{new Function(D.js)();}catch(e){console.error(e)}}
+  L.insertAdjacentHTML("beforeend",'<div class="btns"><button class="btn pri" id="goP">Start practice →</button></div>');
+  L.addEventListener("click",function(e){var s=e.target.closest(".say");if(s)speak(s.textContent.replace(/\(.*?\)/g,""));});
+
+  function tab(p){ $("learn").classList.toggle("hide",p); $("practice").classList.toggle("hide",!p);
+    $("tLearn").classList.toggle("on",!p); $("tPractice").classList.toggle("on",p);
+    if(!p) $("result").classList.add("hide"); else if(done===total) $("result").classList.remove("hide");
+    window.scrollTo(0,0);}
+  $("tLearn").onclick=function(){tab(false)}; $("tPractice").onclick=function(){tab(true)};
+  $("goP").onclick=function(){tab(true)};
+
+  var total=0, done=0, score=0;
+  D.sets.forEach(function(s){total+=s.items.length});
+  function norm(x){return String(x).toLowerCase().replace(/[’‘`´]/g,"'").replace(/\s+/g," ").replace(/[.!?,]+$/,"").trim();}
+  function esc(x){return String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+  function upd(){ $("pbar").style.width=(total?done/total*100:0)+"%"; $("stat").textContent="✓ "+score+" · "+done+"/"+total;
+    if(done===total) showResult(); }
+  function fb(el,ok,correct,exp){ el.className="fb show "+(ok?"ok":"no");
+    el.innerHTML=(ok?"✔ Correct!":"✘ Correct answer: <b>"+esc(correct)+"</b>")+(exp?'<span class="ex2">'+exp+'</span>':""); }
+
+  function build(){
+    var P=$("practice"); P.innerHTML=""; done=0; score=0; var n=0;
+    D.sets.forEach(function(s){
+      var sec=document.createElement("div"); sec.className="set";
+      sec.innerHTML="<h2>"+s.title+"</h2><p class='instr'>"+s.instr+"</p>"+(s.intro||""); P.appendChild(sec);
+      s.items.forEach(function(it){
+        n++; var q=document.createElement("div"); q.className="q"; q.dataset.state="";
+        if(it.t==="mcq"){
+          q.innerHTML='<p class="qt"><span class="qn">'+n+'</span>'+esc(it.q).replace(/___/g,'<span class="blank"></span>')+'</p><div class="opts"></div><div class="fb"></div>';
+          var box=q.querySelector(".opts");
+          it.o.forEach(function(o,i){var b=document.createElement("button");b.className="opt";b.textContent=o;
+            b.onclick=function(){ if(q.dataset.state)return; var ok=i===it.a; q.dataset.state=ok?"ok":"no";
+              box.querySelectorAll(".opt").forEach(function(x,j){x.disabled=true; if(j===it.a)x.classList.add("right"); else if(j===i)x.classList.add("wrong");});
+              done++; if(ok)score++; fb(q.querySelector(".fb"),ok,it.o[it.a],it.e); upd(); };
+            box.appendChild(b);});
+        } else if(it.t==="reveal"){
+          q.innerHTML='<p class="qt"><span class="qn">'+n+'</span><span lang="pa" class="pa">'+esc(it.q)+'</span></p>'
+            +'<textarea class="fi" rows="2" style="width:100%" placeholder="Write your English sentence here (optional)…"></textarea>'
+            +'<button class="chk">Show answer</button><div class="fb"></div><div class="opts hide" style="margin-top:8px"><button class="opt sg">✓ I got it</button><button class="opt sb">✗ Not yet</button></div>';
+          var rb=q.querySelector(".chk"), rf=q.querySelector(".fb"), ro=q.querySelector(".opts");
+          rb.onclick=function(){ rb.disabled=true; rf.className="fb show ok"; rf.style.background="var(--bg)"; rf.style.color="var(--ink)";
+            rf.innerHTML="<b>Model answer:</b> <span class='say'>"+esc(it.a)+"</span>"+(it.e?'<span class="ex2">'+it.e+'</span>':""); ro.classList.remove("hide"); };
+          function grade(ok){ if(q.dataset.state)return; q.dataset.state=ok?"ok":"no"; done++; if(ok)score++;
+            ro.querySelectorAll(".opt").forEach(function(x){x.disabled=true;}); (ok?ro.querySelector(".sg"):ro.querySelector(".sb")).classList.add(ok?"right":"wrong"); upd(); }
+          ro.querySelector(".sg").onclick=function(){grade(true)}; ro.querySelector(".sb").onclick=function(){grade(false)};
+          q.addEventListener("click",function(e){var sy=e.target.closest(".say");if(sy)speak(sy.textContent);});
+        } else {
+          var parts=it.q.split("___"), h='<p class="qt"><span class="qn">'+n+'</span>';
+          parts.forEach(function(p,i){ h+=esc(p); if(i<parts.length-1) h+='<input class="fi"'+(it.a[i][0].length>18?' style="width:100%;display:block;margin-top:8px"':'')+' autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="answer '+(i+1)+'">'; });
+          h+='</p><button class="chk">Check</button><div class="fb"></div>'; q.innerHTML=h;
+          var ins=q.querySelectorAll("input.fi"), btn=q.querySelector(".chk");
+          function check(){ if(q.dataset.state)return; var all=true, empty=false;
+            ins.forEach(function(x){if(!x.value.trim())empty=true;}); if(empty){ins.forEach(function(x){if(!x.value.trim())x.focus();});return;}
+            ins.forEach(function(x,i){ var acc=it.a[i].map(norm); var ok=acc.indexOf(norm(x.value))>-1; x.classList.add(ok?"right":"wrong"); x.disabled=true; if(!ok)all=false; });
+            q.dataset.state=all?"ok":"no"; btn.disabled=true; done++; if(all)score++;
+            fb(q.querySelector(".fb"),all,it.a.map(function(a){return a[0]}).join(" / "),it.e); upd(); }
+          btn.onclick=check; ins.forEach(function(x){x.addEventListener("keydown",function(e){if(e.key==="Enter"){e.preventDefault();check();}});});
+        }
+        sec.appendChild(q);
+      });
+    });
+    $("result").classList.add("hide"); upd();
+  }
+  function showResult(){
+    var pct=Math.round(score/total*100), R=$("result");
+    var msg = pct>=90?"Outstanding! 🏆": pct>=80?"Excellent work! 🌟": pct>=60?"Good — review the red answers and try again. 💪":"Keep practising — reread the Learn section, then try again. 📘";
+    var share="I scored "+score+"/"+total+" ("+pct+"%) in "+(D.share?D.share:D.test?(D.unit||"Pronouns")+" Final Test":(D.unit||"Pronouns")+" Lesson "+D.n+": "+D.title)+" — Pioneer Education, Morinda";
+    R.innerHTML='<div class="big">'+pct+'%</div><p><b>'+score+' / '+total+'</b> correct</p><p>'+msg+'</p>'
+      +'<div class="btns"><button class="btn" id="rv">Review mistakes</button><button class="btn pri" id="ag">Try again</button>'
+      +'<a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(share)+'">Share on WhatsApp</a></div>'
+      +(D.next?'<p class="next">Next: '+D.next+'</p>':'');
+    R.classList.remove("hide");
+    $("ag").onclick=function(){build();window.scrollTo(0,0);};
+    $("rv").onclick=function(){var w=document.querySelector('.q[data-state="no"]'); if(w)w.scrollIntoView({behavior:"smooth",block:"center"}); else this.textContent="No mistakes 🎉";};
+  }
+  build();
+})();
+</script>
+</body>
+</html>
