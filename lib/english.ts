@@ -63,6 +63,13 @@ export const ENGLISH: EnglishItem[] = [
     blurb: "The mistakes that cost marks in nouns, pronouns and adjectives — 442 sentences over 26 rules, each with the correction, the reason behind it, and a quiz.",
     tags: ["Grammar", "All levels"],
   },
+  {
+    id: "future-forms",
+    file: "future-forms.html",
+    title: "Future Forms — will, going to and the rest",
+    blurb: "Ten units on will, going to, the present forms and future time clauses — 154 marked items, with the reason behind every answer and a thirty-question test.",
+    tags: ["Grammar", "All levels"],
+  },
 ];
 
 export const englishItem = (id: string) => ENGLISH.find((p) => p.id === id) ?? null;
