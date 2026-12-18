@@ -66,3 +66,19 @@ export const ENGLISH: EnglishItem[] = [
 ];
 
 export const englishItem = (id: string) => ENGLISH.find((p) => p.id === id) ?? null;
+
+/** Pioneer video lessons on the English tenses, in teaching order. Shown on
+ *  the English page, and each one also inside the trainer unit (A1–B2) and
+ *  course lesson that teaches that tense. */
+export const TENSE_VIDEOS: { title: string; url: string }[] = [
+  { title: "Present Simple", url: "https://youtu.be/-YfAPgsJmtg" },
+  { title: "Present Continuous", url: "https://youtu.be/VLj7OXvqJ68" },
+  { title: "Present Perfect", url: "https://youtu.be/8R4z9JrU3IA" },
+  { title: "Present Perfect Continuous", url: "https://youtu.be/CTOMBSybGRI" },
+  { title: "Past Simple", url: "https://youtu.be/D1MtbZIETZc" },
+  { title: "Past Continuous", url: "https://youtu.be/EItNi6bex00" },
+  { title: "Past Perfect", url: "https://youtu.be/eClxV0s_SIA" },
+  { title: "Past Perfect Continuous", url: "https://youtu.be/_Ke1_8RyTxk" },
+  { title: "Future Simple", url: "https://youtu.be/tew3In_jPVI" },
+  { title: "Future Continuous", url: "https://youtu.be/-Qw38RT1FsA" },
+];

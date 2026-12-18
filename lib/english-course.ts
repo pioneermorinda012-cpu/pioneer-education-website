@@ -809,6 +809,9 @@ export const VIDEOS: Record<string, string> = {
   "quant-3": "https://youtu.be/4nuhuE5SCG8", // How to use some and any in English
   "adj-1": "https://youtu.be/bUgF4opXeuY", // How to use adjectives in English
   "adj-4": "https://youtu.be/-3n7qRvQhCU", // How to use suffix in English
+  "be-2": "https://youtu.be/-YfAPgsJmtg", // Present Simple
+  "had-2": "https://youtu.be/eClxV0s_SIA", // Past Perfect
+  "descpast-1": "https://youtu.be/EItNi6bex00", // Past Continuous
 };
 
 /** Every lesson in learning order, with where it sits. */

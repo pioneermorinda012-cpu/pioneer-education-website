@@ -744,6 +744,29 @@ const B = {
       var a=_s(r); return {t:a[0],hi:a[1]||'',pa:a[2]||''}; })}; },
   write:function(t,prompt,points,model){ return {typ:'schreiben',t:t,prompt:prompt,punkte:points,muster:model}; }
 };
+/* Pioneer YouTube lessons, shown under a unit's introduction - not as a block,
+   because saved progress is kept by block position. The player loads only
+   when the student opens it. */
+var VIDS = {"b1_tenses":[["-YfAPgsJmtg","Present Simple"],["VLj7OXvqJ68","Present Continuous"],["8R4z9JrU3IA","Present Perfect"],["CTOMBSybGRI","Present Perfect Continuous"],["D1MtbZIETZc","Past Simple"],["EItNi6bex00","Past Continuous"],["eClxV0s_SIA","Past Perfect"],["_Ke1_8RyTxk","Past Perfect Continuous"],["tew3In_jPVI","Future Simple"],["-Qw38RT1FsA","Future Continuous"]],"b1_ppc":[["8R4z9JrU3IA","Present Perfect"],["CTOMBSybGRI","Present Perfect Continuous"]],"b1_pperf":[["eClxV0s_SIA","Past Perfect"],["_Ke1_8RyTxk","Past Perfect Continuous"]]};
+function videoBox(list){
+  var wrap=document.createElement("div"); wrap.className="vid-box";
+  wrap.style.cssText="margin:16px 0 4px;display:grid;gap:10px";
+  list.forEach(function(v){
+    var d=document.createElement("details");
+    d.style.cssText="border:1.5px solid rgba(0,0,0,.12);border-radius:12px;padding:10px 14px;background:rgba(219,106,12,.06)";
+    d.innerHTML='<summary style="cursor:pointer;font-weight:700">Video lesson: '+v[1]+'</summary>';
+    d.addEventListener("toggle",function(){
+      if(d.open && !d.querySelector("iframe")){
+        var fr=document.createElement("div");
+        fr.style.cssText="position:relative;padding-top:56.25%;margin-top:10px;border-radius:10px;overflow:hidden;background:#000";
+        fr.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v[0]+'?rel=0" title="'+v[1]+' video lesson" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>';
+        d.appendChild(fr);
+      }
+    });
+    wrap.appendChild(d);
+  });
+  return wrap;
+}
 function UNIT(id,g,kat,t,sub,lead,leadHi,leadPa,blocks){
   STATIONEN.push({id:id,g:g,kat:kat,t:t,en:sub,lead:lead,leadHi:leadHi,leadPa:leadPa,bloecke:blocks});
 }
@@ -2288,6 +2311,7 @@ function renderStation(idx){
   if(st.lead) head.appendChild(el('p','lead', esc(st.lead)));
   if(st.leadHi) head.appendChild(el('p','lead trl hi', esc(st.leadHi)));
   if(st.leadPa) head.appendChild(el('p','lead trl pa', esc(st.leadPa)));
+  if(VIDS[st.id]) head.appendChild(videoBox(VIDS[st.id]));
   main.appendChild(head);
 
   st.bloecke.forEach(function(b,i){ main.appendChild(renderBlock(st,b,i)); });
