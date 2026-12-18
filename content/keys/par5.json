@@ -1,0 +1,246 @@
+{
+ "1": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "2": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "3": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "4": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "5": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "6": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "7": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "8": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "9": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "10": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "11": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "12": {
+  "accept": [
+   "competition model",
+   "a competition model"
+  ],
+  "display": "(a) competition model"
+ },
+ "13": {
+  "accept": [
+   "20 percent",
+   "20%",
+   "by 20 percent"
+  ],
+  "display": "(by) 20 percent"
+ },
+ "14": {
+  "accept": [
+   "I"
+  ],
+  "display": "I"
+ },
+ "15": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "16": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "17": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "18": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "19": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "20": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "21": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "22": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "23": {
+  "accept": [
+   "G"
+  ],
+  "display": "G — trade"
+ },
+ "24": {
+  "accept": [
+   "B"
+  ],
+  "display": "B — components"
+ },
+ "25": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — container ships"
+ },
+ "26": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — tariffs"
+ },
+ "27": {
+  "accept": [
+   "i"
+  ],
+  "display": "i — The reaction of the Inuit community to climate change"
+ },
+ "28": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi — A difficult landscape"
+ },
+ "29": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii — Alternative sources of essential supplies"
+ },
+ "30": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii — Negative effects on well-being"
+ },
+ "31": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv — Respect for Inuit opinion grows"
+ },
+ "32": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii — Understanding of climate change remains limited"
+ },
+ "33": {
+  "accept": [
+   "farming"
+  ],
+  "display": "farming"
+ },
+ "34": {
+  "accept": [
+   "fish"
+  ],
+  "display": "fish"
+ },
+ "35": {
+  "accept": [
+   "sea mammals",
+   "sea-mammals"
+  ],
+  "display": "sea mammals"
+ },
+ "36": {
+  "accept": [
+   "Thule"
+  ],
+  "display": "Thule"
+ },
+ "37": {
+  "accept": [
+   "islands"
+  ],
+  "display": "islands"
+ },
+ "38": {
+  "accept": [
+   "nomadic"
+  ],
+  "display": "nomadic"
+ },
+ "39": {
+  "accept": [
+   "nature"
+  ],
+  "display": "nature"
+ },
+ "40": {
+  "accept": [
+   "imported"
+  ],
+  "display": "imported"
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "1": {
+  "accept": [
+   "keep-fit studio",
+   "keep fit studio",
+   "keep-fit",
+   "keep fit"
+  ],
+  "display": "(a) keep-fit (studio)"
+ },
+ "2": {
+  "accept": [
+   "swimming"
+  ],
+  "display": "swimming"
+ },
+ "3": {
+  "accept": [
+   "yoga",
+   "yoga classes"
+  ],
+  "display": "yoga (classes)"
+ },
+ "4": {
+  "accept": [
+   "salad bar",
+   "a salad bar"
+  ],
+  "display": "(a) salad bar"
+ },
+ "5": {
+  "accept": [
+   "500",
+   "£500"
+  ],
+  "display": "500"
+ },
+ "6": {
+  "accept": [
+   "1",
+   "£1"
+  ],
+  "display": "1"
+ },
+ "7": {
+  "accept": [
+   "10am to 4.30pm",
+   "10 to 4.30",
+   "10am 4.30pm",
+   "10 am to 4.30 pm",
+   "10.00 to 4.30",
+   "10am-4.30pm"
+  ],
+  "display": "10(am) to 4.30(pm)"
+ },
+ "8": {
+  "accept": [
+   "180",
+   "£180"
+  ],
+  "display": "180"
+ },
+ "9": {
+  "accept": [
+   "assessment"
+  ],
+  "display": "assessment"
+ },
+ "10": {
+  "accept": [
+   "Kynchley"
+  ],
+  "display": "Kynchley"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B — given separate entrance"
+ },
+ "12": {
+  "accept": [
+   "G"
+  ],
+  "display": "G — temporarily closed"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — reduced in number"
+ },
+ "14": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — doubled in number"
+ },
+ "15": {
+  "accept": [
+   "E"
+  ],
+  "display": "E — replaced"
+ },
+ "16": {
+  "accept": [
+   "D"
+  ],
+  "display": "D — increased in size"
+ },
+ "17": {
+  "accept": [
+   "19th",
+   "October 19th",
+   "the 19th",
+   "19"
+  ],
+  "display": "(October the) 19th"
+ },
+ "18": {
+  "accept": [
+   "7",
+   "7.00",
+   "seven"
+  ],
+  "display": "7"
+ },
+ "19": {
+  "accept": [
+   "Monday and Thursday",
+   "Monday Thursday",
+   "Thursday and Monday",
+   "Monday & Thursday"
+  ],
+  "display": "Monday and Thursday"
+ },
+ "20": {
+  "accept": [
+   "18",
+   "£18"
+  ],
+  "display": "18"
+ },
+ "21": {
+  "accept": [
+   "A"
+  ],
+  "display": "A — attend a class"
+ },
+ "22": {
+  "accept": [
+   "in advance"
+  ],
+  "display": "in advance"
+ },
+ "23": {
+  "accept": [
+   "nursery"
+  ],
+  "display": "nursery"
+ },
+ "24": {
+  "accept": [
+   "annual fee",
+   "annual fees"
+  ],
+  "display": "annual fee"
+ },
+ "25": {
+  "accept": [
+   "tutor"
+  ],
+  "display": "tutor"
+ },
+ "26": {
+  "any": [
+   "laptops",
+   "printers"
+  ],
+  "pick": 2,
+  "lead": 26,
+  "idx": 0,
+  "display": "laptops / printers  (Q26–27, either order)"
+ },
+ "27": {
+  "any": [
+   "laptops",
+   "printers"
+  ],
+  "pick": 2,
+  "lead": 26,
+  "idx": 1,
+  "display": "laptops / printers  (Q26–27, either order)"
+ },
+ "28": {
+  "accept": [
+   "report writing",
+   "report-writing"
+  ],
+  "display": "report writing"
+ },
+ "29": {
+  "accept": [
+   "marketing"
+  ],
+  "display": "marketing"
+ },
+ "30": {
+  "accept": [
+   "Individual"
+  ],
+  "display": "Individual"
+ },
+ "31": {
+  "accept": [
+   "feed"
+  ],
+  "display": "feed"
+ },
+ "32": {
+  "accept": [
+   "metal and leather",
+   "metal leather",
+   "leather and metal",
+   "leather metal"
+  ],
+  "display": "metal and leather"
+ },
+ "33": {
+  "accept": [
+   "restrictions",
+   "restriction"
+  ],
+  "display": "restrictions"
+ },
+ "34": {
+  "accept": [
+   "ships"
+  ],
+  "display": "ships"
+ },
+ "35": {
+  "accept": [
+   "England"
+  ],
+  "display": "England"
+ },
+ "36": {
+  "accept": [
+   "built"
+  ],
+  "display": "built"
+ },
+ "37": {
+  "accept": [
+   "property"
+  ],
+  "display": "property"
+ },
+ "38": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 38,
+  "idx": 0,
+  "display": "C, E and F  (Q38–40, any order)"
+ },
+ "39": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 38,
+  "idx": 1,
+  "display": "C, E and F  (Q38–40, any order)"
+ },
+ "40": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 38,
+  "idx": 2,
+  "display": "C, E and F  (Q38–40, any order)"
+ }
+}

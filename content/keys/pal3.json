@@ -1,0 +1,251 @@
+{
+ "1": {
+  "accept": [
+   "Select"
+  ],
+  "display": "Select"
+ },
+ "2": {
+  "accept": [
+   "27.01.1973",
+   "27/01/1973",
+   "27 January 1973",
+   "27.1.1973"
+  ],
+  "display": "27.01.1973"
+ },
+ "3": {
+  "accept": [
+   "15 Riverside"
+  ],
+  "display": "15 Riverside"
+ },
+ "4": {
+  "accept": [
+   "2 weeks",
+   "two weeks"
+  ],
+  "display": "2 weeks"
+ },
+ "5": {
+  "accept": [
+   "616295"
+  ],
+  "display": "616295"
+ },
+ "6": {
+  "accept": [
+   "engineer"
+  ],
+  "display": "engineer"
+ },
+ "7": {
+  "accept": [
+   "month",
+   "months"
+  ],
+  "display": "month"
+ },
+ "8": {
+  "accept": [
+   "2000",
+   "2,000"
+  ],
+  "display": "2,000"
+ },
+ "9": {
+  "accept": [
+   "month"
+  ],
+  "display": "month"
+ },
+ "10": {
+  "accept": [
+   "internet"
+  ],
+  "display": "internet"
+ },
+ "11": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "12": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "15": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "16": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "17": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "18": {
+  "accept": [
+   "field"
+  ],
+  "display": "field"
+ },
+ "19": {
+  "accept": [
+   "footbridge"
+  ],
+  "display": "footbridge"
+ },
+ "20": {
+  "accept": [
+   "viewpoint"
+  ],
+  "display": "viewpoint"
+ },
+ "21": {
+  "accept": [
+   "entertainment industry"
+  ],
+  "display": "entertainment industry"
+ },
+ "22": {
+  "accept": [
+   "telephone interviews"
+  ],
+  "display": "telephone interviews"
+ },
+ "23": {
+  "accept": [
+   "30",
+   "thirty"
+  ],
+  "display": "30"
+ },
+ "24": {
+  "accept": [
+   "male and female"
+  ],
+  "display": "male and female"
+ },
+ "25": {
+  "accept": [
+   "jazz"
+  ],
+  "display": "jazz"
+ },
+ "26": {
+  "accept": [
+   "classical"
+  ],
+  "display": "classical"
+ },
+ "27": {
+  "accept": [
+   "concerts"
+  ],
+  "display": "concerts"
+ },
+ "28": {
+  "accept": [
+   "department stores"
+  ],
+  "display": "department stores"
+ },
+ "29": {
+  "accept": [
+   "club"
+  ],
+  "display": "club"
+ },
+ "30": {
+  "accept": [
+   "opera house"
+  ],
+  "display": "opera house"
+ },
+ "31": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "32": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "33": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "34": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "35": {
+  "accept": [
+   "people"
+  ],
+  "display": "people"
+ },
+ "36": {
+  "accept": [
+   "water and sand",
+   "water sand",
+   "sand and water"
+  ],
+  "display": "water and sand"
+ },
+ "37": {
+  "accept": [
+   "Scotland"
+  ],
+  "display": "Scotland"
+ },
+ "38": {
+  "accept": [
+   "outside"
+  ],
+  "display": "outside"
+ },
+ "39": {
+  "accept": [
+   "local"
+  ],
+  "display": "local"
+ },
+ "40": {
+  "accept": [
+   "tops"
+  ],
+  "display": "tops"
+ }
+}

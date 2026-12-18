@@ -1,0 +1,252 @@
+{
+ "1": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "2": {
+  "accept": [
+   "v"
+  ],
+  "display": "v"
+ },
+ "3": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "4": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "5": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "6": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "7": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "8": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "9": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "10": {
+  "accept": [
+   "cheese"
+  ],
+  "display": "cheese"
+ },
+ "11": {
+  "accept": [
+   "tourism",
+   "tourist",
+   "tour"
+  ],
+  "display": "tourism"
+ },
+ "12": {
+  "accept": [
+   "pottery"
+  ],
+  "display": "pottery"
+ },
+ "13": {
+  "accept": [
+   "jewellery",
+   "jewelry"
+  ],
+  "display": "jewellery"
+ },
+ "14": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "15": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "16": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "17": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "18": {
+  "accept": [
+   "F"
+  ],
+  "display": "F — sharp"
+ },
+ "19": {
+  "accept": [
+   "I"
+  ],
+  "display": "I — unexpectedly"
+ },
+ "20": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — quickly"
+ },
+ "21": {
+  "accept": [
+   "K"
+  ],
+  "display": "K — contracts"
+ },
+ "22": {
+  "accept": [
+   "E"
+  ],
+  "display": "E — warm"
+ },
+ "23": {
+  "accept": [
+   "L"
+  ],
+  "display": "L — disputed"
+ },
+ "24": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "25": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "26": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "27": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "28": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "29": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "30": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "31": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "32": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "33": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "34": {
+  "accept": [
+   "temperatures"
+  ],
+  "display": "temperatures"
+ },
+ "35": {
+  "accept": [
+   "day-neutral",
+   "day-neutral plants"
+  ],
+  "display": "day-neutral"
+ },
+ "36": {
+  "accept": [
+   "food",
+   "food resources",
+   "adequate food",
+   "adequate food resources"
+  ],
+  "display": "food"
+ },
+ "37": {
+  "accept": [
+   "insects",
+   "fertilization by insects",
+   "fertilisation by insects"
+  ],
+  "display": "insects"
+ },
+ "38": {
+  "accept": [
+   "rainfall",
+   "suitable rainfall"
+  ],
+  "display": "rainfall"
+ },
+ "39": {
+  "accept": [
+   "sugarcane"
+  ],
+  "display": "sugarcane"
+ },
+ "40": {
+  "accept": [
+   "classification"
+  ],
+  "display": "classification"
+ }
+}

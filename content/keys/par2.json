@@ -1,0 +1,263 @@
+{
+ "1": {
+  "accept": [
+   "candlewax"
+  ],
+  "display": "candlewax"
+ },
+ "2": {
+  "accept": [
+   "synthetic"
+  ],
+  "display": "synthetic"
+ },
+ "3": {
+  "accept": [
+   "chemistry"
+  ],
+  "display": "chemistry"
+ },
+ "4": {
+  "accept": [
+   "Novalak"
+  ],
+  "display": "Novalak"
+ },
+ "5": {
+  "accept": [
+   "fillers"
+  ],
+  "display": "fillers"
+ },
+ "6": {
+  "accept": [
+   "hexa"
+  ],
+  "display": "hexa"
+ },
+ "7": {
+  "accept": [
+   "raw"
+  ],
+  "display": "raw"
+ },
+ "8": {
+  "accept": [
+   "pressure"
+  ],
+  "display": "pressure"
+ },
+ "9": {
+  "any": [
+   "B",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 9,
+  "idx": 0,
+  "display": "B and C  (Q9–10, either order)"
+ },
+ "10": {
+  "any": [
+   "B",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 9,
+  "idx": 1,
+  "display": "B and C  (Q9–10, either order)"
+ },
+ "11": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "12": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "13": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "16": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "17": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "18": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "19": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "20": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "21": {
+  "accept": [
+   "problem solving"
+  ],
+  "display": "problem solving"
+ },
+ "22": {
+  "accept": [
+   "temporal lobes"
+  ],
+  "display": "temporal lobes"
+ },
+ "23": {
+  "accept": [
+   "evaluating information"
+  ],
+  "display": "evaluating information"
+ },
+ "24": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "25": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "26": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "27": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "28": {
+  "accept": [
+   "Latin"
+  ],
+  "display": "Latin"
+ },
+ "29": {
+  "accept": [
+   "doctors"
+  ],
+  "display": "doctors"
+ },
+ "30": {
+  "any": [
+   "technical vocabulary",
+   "grammatical resources"
+  ],
+  "pick": 2,
+  "lead": 30,
+  "idx": 0,
+  "display": "technical vocabulary / grammatical resources  (Q30–31, either order)"
+ },
+ "31": {
+  "any": [
+   "technical vocabulary",
+   "grammatical resources"
+  ],
+  "pick": 2,
+  "lead": 30,
+  "idx": 1,
+  "display": "technical vocabulary / grammatical resources  (Q30–31, either order)"
+ },
+ "32": {
+  "accept": [
+   "Royal Society"
+  ],
+  "display": "Royal Society"
+ },
+ "33": {
+  "accept": [
+   "German"
+  ],
+  "display": "German"
+ },
+ "34": {
+  "accept": [
+   "industrial revolution"
+  ],
+  "display": "industrial revolution"
+ },
+ "35": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "36": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "37": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "38": {
+  "accept": [
+   "popular"
+  ],
+  "display": "popular"
+ },
+ "39": {
+  "accept": [
+   "Principia",
+   "the Principia",
+   "Newton's Principia",
+   "mathematical treatise"
+  ],
+  "display": "Principia"
+ },
+ "40": {
+  "accept": [
+   "local",
+   "more local",
+   "local audience"
+  ],
+  "display": "local"
+ }
+}

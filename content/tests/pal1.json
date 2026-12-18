@@ -1,0 +1,585 @@
+{
+ "name": "Academic Listening Practice Test 1",
+ "mode": "listening",
+ "blurb": "4 sections · 40 questions · one 23-minute recording",
+ "minutes": 40,
+ "total": 40,
+ "sectionStarts": [
+  0,
+  441,
+  727,
+  1067
+ ],
+ "bandsListening": [
+  [
+   39,
+   9
+  ],
+  [
+   37,
+   8.5
+  ],
+  [
+   35,
+   8
+  ],
+  [
+   32,
+   7.5
+  ],
+  [
+   30,
+   7
+  ],
+  [
+   26,
+   6.5
+  ],
+  [
+   23,
+   6
+  ],
+  [
+   18,
+   5.5
+  ],
+  [
+   16,
+   5
+  ],
+  [
+   13,
+   4.5
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   8,
+   3.5
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   4,
+   2.5
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "rules": [
+  "Press <b>Start the recording</b> when you are ready. It runs about 23 minutes and plays straight through once, as in the exam — it cannot be paused, skipped or sped up.",
+  "The page turns to each new section on its own. Keep up with the recording.",
+  "Write your answers as you listen. There is no second chance.",
+  "Spelling counts. Capital letters and punctuation do not."
+ ],
+ "catalogue": {
+  "set": "Pioneer Academic",
+  "label": "Academic Listening 1",
+  "order": 11,
+  "id": "pal1",
+  "skill": "AL",
+  "skillLabel": "Academic Listening"
+ },
+ "sections": [
+  {
+   "label": "Section 1",
+   "qs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–4",
+     "instr": "Complete the notes below. Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "heading": "Notes on sports club",
+     "lines": [
+      "<b>Example</b> — Name of club: <b>Kingswell</b>",
+      "<b>Facilities available</b>",
+      {
+       "t": "golf",
+       "bullet": true
+      },
+      {
+       "t": "{{1}}",
+       "bullet": true
+      },
+      {
+       "t": "{{2}}",
+       "bullet": true
+      },
+      "<b>Classes available</b>",
+      {
+       "t": "kick-boxing",
+       "bullet": true
+      },
+      {
+       "t": "{{3}}",
+       "bullet": true
+      },
+      "<b>Additional facility</b>",
+      {
+       "t": "{{4}} (restaurant opening soon)",
+       "bullet": true
+      }
+     ]
+    },
+    {
+     "title": "Questions 5–8",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO NUMBERS</b> for each answer.",
+     "heading": "MEMBERSHIP SCHEMES",
+     "table": [
+      [
+       {
+        "t": "Type",
+        "h": true
+       },
+       {
+        "t": "Use of facilities",
+        "h": true
+       },
+       {
+        "t": "Cost of classes",
+        "h": true
+       },
+       {
+        "t": "Times",
+        "h": true
+       },
+       {
+        "t": "Joining fee",
+        "h": true
+       },
+       {
+        "t": "Annual subscription fee",
+        "h": true
+       }
+      ],
+      [
+       "GOLD",
+       "All",
+       "Free",
+       "Any time",
+       "£250",
+       "£ {{5}}"
+      ],
+      [
+       "SILVER",
+       "All",
+       "£ {{6}}",
+       "from {{7}}",
+       "£225",
+       "£300"
+      ],
+      [
+       "BRONZE",
+       "Restricted",
+       "£3",
+       "from 10.30 to 3.30, weekdays only",
+       "£50",
+       "£ {{8}}"
+      ]
+     ]
+    },
+    {
+     "title": "Questions 9 and 10",
+     "instr": "Complete the sentences below. Write <b>ONE WORD ONLY</b> for each answer.",
+     "lines": [
+      "9  To join the centre, you need to book an instructor's {{9}}.",
+      "10  To book a trial session, speak to David {{10}} (0458 95311)."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 2",
+   "qs": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "groups": [
+    {
+     "title": "Questions 11–16",
+     "instr": "What change has been made to each part of the theatre? Write the correct letter, <b>A–G</b>, next to questions 11–16.",
+     "bankTitle": "Changes",
+     "bank": [
+      [
+       "A",
+       "doubled in number"
+      ],
+      [
+       "B",
+       "given separate entrance"
+      ],
+      [
+       "C",
+       "reduced in number"
+      ],
+      [
+       "D",
+       "increased in size"
+      ],
+      [
+       "E",
+       "replaced"
+      ],
+      [
+       "F",
+       "strengthened"
+      ],
+      [
+       "G",
+       "temporarily closed"
+      ]
+     ],
+     "compact": true,
+     "opts": [
+      {
+       "l": "A",
+       "t": "A"
+      },
+      {
+       "l": "B",
+       "t": "B"
+      },
+      {
+       "l": "C",
+       "t": "C"
+      },
+      {
+       "l": "D",
+       "t": "D"
+      },
+      {
+       "l": "E",
+       "t": "E"
+      },
+      {
+       "l": "F",
+       "t": "F"
+      },
+      {
+       "l": "G",
+       "t": "G"
+      }
+     ],
+     "questions": [
+      {
+       "n": 11,
+       "stem": "box office"
+      },
+      {
+       "n": 12,
+       "stem": "shop"
+      },
+      {
+       "n": 13,
+       "stem": "ordinary seats"
+      },
+      {
+       "n": 14,
+       "stem": "seats for wheelchair users"
+      },
+      {
+       "n": 15,
+       "stem": "lifts"
+      },
+      {
+       "n": 16,
+       "stem": "dressing rooms"
+      }
+     ]
+    },
+    {
+     "title": "Questions 17–20",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "heading": "RIVENDEN CITY THEATRE",
+     "table": [
+      [
+       {
+        "t": "Play",
+        "h": true
+       },
+       {
+        "t": "Dates",
+        "h": true
+       },
+       {
+        "t": "Starting time",
+        "h": true
+       },
+       {
+        "t": "Tickets available",
+        "h": true
+       },
+       {
+        "t": "Price",
+        "h": true
+       }
+      ],
+      [
+       "Royal Hunt of the Sun",
+       "October 13th to {{17}}",
+       "{{18}} pm",
+       "for {{19}}",
+       "£ {{20}}"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 3",
+   "qs": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "groups": [
+    {
+     "title": "Question 21",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "questions": [
+      {
+       "n": 21,
+       "stem": "What is Brian going to do before the course starts?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "attend a class"
+        },
+        {
+         "l": "B",
+         "t": "write a report"
+        },
+        {
+         "l": "C",
+         "t": "read a book"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Questions 22–25",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "table": [
+      [
+       {
+        "t": "College facilities",
+        "h": true
+       },
+       {
+        "t": "Information",
+        "h": true
+       }
+      ],
+      [
+       "Refectory",
+       "inform them {{22}} about special dietary requirements"
+      ],
+      [
+       "{{23}}",
+       "long waiting list, apply now"
+      ],
+      [
+       "Careers advice",
+       "long waiting list, apply now"
+      ],
+      [
+       "Fitness centre",
+       "reduced {{24}} for students"
+      ],
+      [
+       "Library",
+       "includes books, journals, equipment room containing audio-visual materials"
+      ],
+      [
+       "Computers",
+       "ask your {{25}} to arrange a password with the technical support team"
+      ]
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instr": "Complete the notes below. Write <b>NO MORE THAN TWO WORDS</b> for each answer. <b>NB</b> Questions 26 and 27 may be answered in either order.",
+     "heading": "Business Centre",
+     "lines": [
+      "The Business Resource Centre contains materials such as books and manuals to be used for training. It is possible to hire {{26}} and {{27}}. There are materials for working on study skills (e.g. {{28}}) and other subjects include finance and {{29}}. {{30}} membership costs £50 per year."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 4",
+   "qs": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "groups": [
+    {
+     "title": "Questions 31–37",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "heading": "Social history of the East End of London",
+     "table": [
+      [
+       {
+        "t": "Period",
+        "h": true
+       },
+       {
+        "t": "Situation",
+        "h": true
+       }
+      ],
+      [
+       "1st–4th centuries",
+       "Produce from the area was used to {{31}} the people of London."
+      ],
+      [
+       "5th–10th centuries",
+       "New technology allowed the production of goods made of {{32}}."
+      ],
+      [
+       "11th century",
+       "Lack of {{33}} in the East End encouraged the growth of businesses."
+      ],
+      [
+       "16th century",
+       "Construction of facilities for the building of {{34}} stimulated international trade.\n\nAgricultural workers came from other parts of {{35}} to look for work."
+      ],
+      [
+       "17th century",
+       "Marshes were drained to provide land that could be {{36}} on."
+      ],
+      [
+       "19th century",
+       "Inhabitants lived in conditions of great {{37}} with very poor sanitation."
+      ]
+     ]
+    },
+    {
+     "title": "Questions 38–40",
+     "instr": "Choose <b>THREE</b> letters, <b>A–G</b>. Which <b>THREE</b> of the following problems are mentioned in connection with 20th century housing in the East End? <b>NB</b> Your answers may be given in any order.",
+     "bankTitle": "Problems",
+     "bank": [
+      [
+       "A",
+       "unsympathetic landlords"
+      ],
+      [
+       "B",
+       "unclean water"
+      ],
+      [
+       "C",
+       "heating problems"
+      ],
+      [
+       "D",
+       "high rents"
+      ],
+      [
+       "E",
+       "overcrowding"
+      ],
+      [
+       "F",
+       "poor standards of building"
+      ],
+      [
+       "G",
+       "houses catching fire"
+      ]
+     ],
+     "compact": true,
+     "opts": [
+      {
+       "l": "A",
+       "t": "A"
+      },
+      {
+       "l": "B",
+       "t": "B"
+      },
+      {
+       "l": "C",
+       "t": "C"
+      },
+      {
+       "l": "D",
+       "t": "D"
+      },
+      {
+       "l": "E",
+       "t": "E"
+      },
+      {
+       "l": "F",
+       "t": "F"
+      },
+      {
+       "l": "G",
+       "t": "G"
+      }
+     ],
+     "questions": [
+      {
+       "n": 38,
+       "stem": "First problem"
+      },
+      {
+       "n": 39,
+       "stem": "Second problem"
+      },
+      {
+       "n": 40,
+       "stem": "Third problem"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "pal1",
+ "mediaUrls": {
+  "audio_main": "/practice/media/pal1/audio_main.mp3"
+ },
+ "audioId": "audio_main"
+}

@@ -1,0 +1,778 @@
+{
+ "id": "par8",
+ "name": "Academic Reading Practice Test 8",
+ "mode": "reading",
+ "blurb": "3 passages · 40 questions · 60 minutes",
+ "minutes": 60,
+ "total": 40,
+ "bandsReading": [
+  [
+   39,
+   9
+  ],
+  [
+   37,
+   8.5
+  ],
+  [
+   35,
+   8
+  ],
+  [
+   33,
+   7.5
+  ],
+  [
+   30,
+   7
+  ],
+  [
+   27,
+   6.5
+  ],
+  [
+   23,
+   6
+  ],
+  [
+   19,
+   5.5
+  ],
+  [
+   15,
+   5
+  ],
+  [
+   13,
+   4.5
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   8,
+   3.5
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   4,
+   2.5
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "rules": [
+  "You have 60 minutes for all three passages and 40 questions.",
+  "Read the instructions above each group carefully — the word limit changes.",
+  "Spelling counts. Capital letters and punctuation do not.",
+  "Answer all 40 questions. There is no penalty for a wrong answer."
+ ],
+ "catalogue": {
+  "set": "Pioneer Academic",
+  "label": "Academic Reading 8",
+  "order": 8,
+  "id": "par8",
+  "skill": "AR",
+  "skillLabel": "Academic Reading"
+ },
+ "sections": [
+  {
+   "label": "Passage 1",
+   "qs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "passage": {
+    "title": "Doctoring sales",
+    "paras": [
+     {
+      "l": "A",
+      "t": "A few months ago Kim Schaefer, sales representative of a minor global pharmaceutical company, walked into a medical center in New York to bring information and free samples of her company's latest products. That day she was lucky- a doctor was available to see her. 'The last rep offered me a trip to Florida. What do you have?' the physician asked. He was only half joking."
+     },
+     {
+      "l": "B",
+      "t": "What was on offer that day was a pair of tickets for a New York musical. But on any given day what Schaefer can offer is typical for today's drugs rep -a car trunk full of promotional gifts and gadgets, a budget that could buy lunches and dinners for a small county hundreds of free drug samples and the freedom to give a physician $200 to prescribe her new product to the next six patients who fit the drug's profile. And she also has a few $ 1,000 honoraria to offer in exchange for doctors' attendance at her company's next educational lecture."
+     },
+     {
+      "l": "C",
+      "t": "Selling Pharmaceuticals is a daily exercise in ethical judgment. Salespeople like Schaefer walk the line between the common practice of buying a prospect's time with a free meal, and bribing doctors to prescribe their drugs. They work in an industry highly criticized for its sales and marketing practices, but find themselves in the middle of the age-old chicken-or-egg question - businesses won't use strategies that don't work, so are doctors to blame for the escalating extravagance of pharmaceutical marketing? Or is it the industry's responsibility to decide the boundaries?"
+     },
+     {
+      "l": "D",
+      "t": "The explosion in the sheer number of salespeople in the Reid- and the amount of funding used to promote their causes- forces close examination of the pressures, influences and relationships between drug reps and doctors. Salespeople provide much-needed information and education to physicians. In many cases the glossy brochures, article reprints and prescriptions they deliver are primary sources of drug education for healthcare givers. With the huge investment the industry has placed in face-to-face selling, sales people have essentially become specialists in one drug or group of drugs - a tremendous advantage in getting the attention of busy doctors in need of quick information."
+     },
+     {
+      "l": "E",
+      "t": "But the sales push rarely stops in the office. The flashy brochures and pamphlets left by the sales reps are often followed up with meals at expensive restaurants, meetings in warm and sunny places, and an inundation of promotional gadgets. Rarely do patients watch a doctor write with a pen that isn't emblazoned with a drug's name, or see a nurse use a tablet not bearing a pharmaceutical company's logo. Millions of dollars are spent by pharmaceutical companies on promotional products like coffee mugs, shirts, umbrellas, and golf balls. Money well spent? It's hard to tell. I've been the recipient of golf balls from one company and I use them, but it doesn't make me prescribe their medicine,' says one doctor.' I tend to think I'm not influenced by what they give me.'"
+     },
+     {
+      "l": "F",
+      "t": "Free samples of new and expensive drugs might be the single most effective way of getting doctors and patients to become loyal to a product. Salespeople hand out hundreds of dollars' worth of samples each week-$7.2 billion worth of them in one year. Though few comprehensive studies have been conducted, one by the University of Washington investigated how drug sample availability affected what physicians prescribe. A total of 131 doctors self-reported their prescribing patterns-the conclusion was that the availability of samples led them to dispense and prescribe drugs that differed from their preferred drug choice."
+     },
+     {
+      "l": "G",
+      "t": "The bottom line is that pharmaceutical companies as a whole invest more in marketing than they do in research and development. And patients are the ones who pay-in the form of sky-rocketing prescription prices for every pen that's handed out, every free theatre ticket, and every steak dinner eaten. In the end, the fact remains that pharmaceutical companies have every right to make a profit and will continue to find new ways to increase sales. But as the medical world continues to grapple with what's acceptable and what's not, it is clear that companies must continue to be heavily scrutinized for their sales and marketing strategies."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 1–7",
+     "instr": "Reading Passage 1 has seven paragraphs, <b>A–G</b>. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, <b>i–x</b>.",
+     "bankTitle": "List of Headings",
+     "bank": [
+      [
+       "i",
+       "Not all doctors are persuaded"
+      ],
+      [
+       "ii",
+       "Choosing the best offers"
+      ],
+      [
+       "iii",
+       "Who is responsible for the increase in promotions?"
+      ],
+      [
+       "iv",
+       "Fighting the drug companies"
+      ],
+      [
+       "v",
+       "An example of what doctors expect from drug companies"
+      ],
+      [
+       "vi",
+       "Gifts include financial incentives"
+      ],
+      [
+       "vii",
+       "Research shows that promotion works"
+      ],
+      [
+       "viii",
+       "The high costs of research"
+      ],
+      [
+       "ix",
+       "The positive side of drugs promotion"
+      ],
+      [
+       "x",
+       "Who really pays for doctors' free gifts?"
+      ]
+     ],
+     "compact": true,
+     "opts": [
+      {
+       "l": "i",
+       "t": "i"
+      },
+      {
+       "l": "ii",
+       "t": "ii"
+      },
+      {
+       "l": "iii",
+       "t": "iii"
+      },
+      {
+       "l": "iv",
+       "t": "iv"
+      },
+      {
+       "l": "v",
+       "t": "v"
+      },
+      {
+       "l": "vi",
+       "t": "vi"
+      },
+      {
+       "l": "vii",
+       "t": "vii"
+      },
+      {
+       "l": "viii",
+       "t": "viii"
+      },
+      {
+       "l": "ix",
+       "t": "ix"
+      },
+      {
+       "l": "x",
+       "t": "x"
+      }
+     ],
+     "questions": [
+      {
+       "n": 1,
+       "stem": "Paragraph A"
+      },
+      {
+       "n": 2,
+       "stem": "Paragraph B"
+      },
+      {
+       "n": 3,
+       "stem": "Paragraph C"
+      },
+      {
+       "n": 4,
+       "stem": "Paragraph D"
+      },
+      {
+       "n": 5,
+       "stem": "Paragraph E"
+      },
+      {
+       "n": 6,
+       "stem": "Paragraph F"
+      },
+      {
+       "n": 7,
+       "stem": "Paragraph G"
+      }
+     ]
+    },
+    {
+     "title": "Questions 8–13",
+     "instr": "Do the following statements agree with the claims of the writer in Reading Passage 1? Write <b>YES</b> if the statement agrees with the claims of the writer, <b>NO</b> if the statement contradicts the claims of the writer, or <b>NOT GIVEN</b> if it is impossible to say what the writer thinks about this.",
+     "opts": [
+      {
+       "l": "YES",
+       "t": "YES"
+      },
+      {
+       "l": "NO",
+       "t": "NO"
+      },
+      {
+       "l": "NOT GIVEN",
+       "t": "NOT GIVEN"
+      }
+     ],
+     "questions": [
+      {
+       "n": 8,
+       "stem": "Sales representatives like Kim Schaefer work to a very limited budget."
+      },
+      {
+       "n": 9,
+       "stem": "Kim Schaefer's marketing technique may be open to criticism on moral grounds."
+      },
+      {
+       "n": 10,
+       "stem": "The information provided by drug companies is of little use to doctors."
+      },
+      {
+       "n": 11,
+       "stem": "Evidence of drug promotion is clearly visible in the healthcare environment."
+      },
+      {
+       "n": 12,
+       "stem": "The drug companies may give free drug samples to patients without doctors' prescriptions."
+      },
+      {
+       "n": 13,
+       "stem": "It is legitimate for drug companies to make money."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Passage 2",
+   "qs": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "passage": {
+    "title": "Literate women make better mothers?",
+    "paras": [
+     {
+      "t": "Children in developing countries are healthier and more likely to survive past the age of five when their mothers can read and write. Experts in public health accepted this idea decades ago, but until now no one has been able to show that a woman's ability to read in itself improves her children's chances of survival."
+     },
+     {
+      "t": "Most literate women learnt to read in primary school, and the fact that a woman has had an education may simply indicate her family's wealth or that it values its children more highly. Now a long-term study carried out in Nicaragua has eliminated these factors by showing that teaching reading to poor adult women, who would otherwise have remained illiterate, has a direct effect on their children's health and survival."
+     },
+     {
+      "t": "In 1979, the government of Nicaragua established a number of social programmes, including a National Literacy Crusade. By 1985, about 300,000 illiterate adults from all over the country, many of whom had never attended primary school, had learnt how to read, write and use numbers."
+     },
+     {
+      "t": "During this period, researchers from the Liverpool School of Tropical Medicine, the Central American Institute of Health in Nicaragua, the National Autonomous University of Nicaragua and the Costa Rican Institute of Health interviewed nearly 3,000 women, some of whom had learnt to read as children, some during the literacy crusade and some who had never learnt at all. The women were asked how many children they had given birth to and how many of them had died in infancy. The research teams also examined the surviving children to find out how well-nourished they were."
+     },
+     {
+      "t": "The investigators' findings were striking. In the late 1970s, the infant mortality rate for the children of illiterate mothers was around 110 deaths per thousand live births. At this point in their lives, Those mothers who later went on to learn to read had a similar level of child mortality(105/1000).For women educated in primary school, however, the infant mortality rate was significantly lower, at 80 per thousand."
+     },
+     {
+      "t": "In 1985, after the National Literacy Crusade had ended, the infant mortality figures for those who remained illiterate and for those educated in primary school remained more or less unchanged. For those women who learnt to read through the campaign, the infant mortality rate was 84 per thousand, an impressive 21 points lower than for those women who were still illiterate. The children of the newly-literate mothers were also better nourished than those of women who could not read."
+     },
+     {
+      "t": "Why are the children of literate mothers better off? According to Peter Sandiford of the Liverpool School of Tropical Medicine, no one knows for certain. Child health was not on the curriculum during the women's lessons, so he and his colleagues are looking at other factors. They are working with the same group of 3,000 women, to try to find out whether reading mothers make better use of hospitals and clinics, opt for smaller families, exert more control at home, learn modem childcare techniques more quickly, or whether they merely have more respect for themselves and their children."
+     },
+     {
+      "t": "The Nicaraguan study may have important implications for governments and aid agencies that need to know where to direct their resources. Sandiford says that there is increasing evidence that female education, at any age, is 'an important health intervention in its own right' .The results of the study lend support to the World Bank's recommendation that education budgets in developing countries should be increased, not just to help their economies, but also to improve child health. 'We've known for a long time that maternal education is important,' says John Cleland of the London School of Hygiene and Tropical Medicine. 'But we thought that even if we started educating girls today, we'd have to wait a generation for the pay-off. The Nicaraguan study suggests we may be able to bypass that.'"
+     },
+     {
+      "t": "Cleland warns that the Nicaraguan crusade was special in many ways, and similar campaigns elsewhere might not work as well. It is notoriously difficult to teach adults skills that do not have an immediate impact on their everyday lives, and many literacy campaigns in other countries have been much less successful. 'The crusade was part of a larger effort to bring a better life to the people,' says Cleland. Replicating these conditions in other countries will be a major challenge for development workers."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 14–18",
+     "instr": "Complete the summary using the list of words, <b>A–J</b>, below. <b>NB</b> You may use any letter more than once.",
+     "bankTitle": "Word list",
+     "bank": [
+      [
+       "A",
+       "child literacy"
+      ],
+      [
+       "B",
+       "men and women"
+      ],
+      [
+       "C",
+       "an international research team"
+      ],
+      [
+       "D",
+       "medical care"
+      ],
+      [
+       "E",
+       "mortality"
+      ],
+      [
+       "F",
+       "maternal literacy"
+      ],
+      [
+       "G",
+       "adults and children"
+      ],
+      [
+       "H",
+       "paternal literacy"
+      ],
+      [
+       "I",
+       "a National Literacy Crusade"
+      ],
+      [
+       "J",
+       "family wealth"
+      ]
+     ],
+     "compact": true,
+     "lines": [
+      "The Nicaraguan National Literacy Crusade aimed to teach large numbers of illiterate {{14}} to read and write. Public health experts have known for many years that there is a connection between child health and {{15}}. However, it has not previously been known whether these two factors were directly linked or not. This question has been investigated by {{16}} in Nicaragua. As a result, factors such as {{17}} and attitudes to children have been eliminated, and it has been shown that {{18}} can in itself improve infant health and survival."
+     ]
+    },
+    {
+     "title": "Questions 19–24",
+     "instr": "Do the following statements agree with the claims of the writer in Reading Passage 2? Write <b>YES</b> if the statement agrees with the claims of the writer, <b>NO</b> if the statement contradicts the claims of the writer, or <b>NOT GIVEN</b> if it is impossible to say what the writer thinks about this.",
+     "opts": [
+      {
+       "l": "YES",
+       "t": "YES"
+      },
+      {
+       "l": "NO",
+       "t": "NO"
+      },
+      {
+       "l": "NOT GIVEN",
+       "t": "NOT GIVEN"
+      }
+     ],
+     "questions": [
+      {
+       "n": 19,
+       "stem": "About a thousand of the women interviewed by the researchers had learnt to read when they were children."
+      },
+      {
+       "n": 20,
+       "stem": "Before the National Literacy Crusade, illiterate women had approximately the same levels of infant mortality as those who had learnt to read in primary school."
+      },
+      {
+       "n": 21,
+       "stem": "Before and after the National Literacy Crusade, the child mortality rate for the illiterate women stayed at about 110 deaths for each thousand live births."
+      },
+      {
+       "n": 22,
+       "stem": "The women who had learnt to read through the National Literacy Crusade showed the greatest change in infant mortality levels."
+      },
+      {
+       "n": 23,
+       "stem": "The women who had learnt to read through the National Literacy Crusade had the lowest rates of child mortality."
+      },
+      {
+       "n": 24,
+       "stem": "After the National Literacy Crusade, the children of the women who remained illiterate were found to be severely malnourished."
+      }
+     ]
+    },
+    {
+     "title": "Questions 25 and 26",
+     "instr": "Choose <b>TWO</b> letters, <b>A–E</b>. Which <b>TWO</b> important implications drawn from the Nicaraguan study are mentioned by the writer of the passage? <b>NB</b> Your answers may be given in either order.",
+     "bankTitle": "Implications",
+     "bank": [
+      [
+       "A",
+       "It is better to educate mature women than young girls."
+      ],
+      [
+       "B",
+       "Similar campaigns in other countries would be equally successful."
+      ],
+      [
+       "C",
+       "The effects of maternal literacy programmes can be seen very quickly."
+      ],
+      [
+       "D",
+       "Improving child health can quickly affect a country's economy."
+      ],
+      [
+       "E",
+       "Money spent on female education will improve child health."
+      ]
+     ],
+     "compact": true,
+     "opts": [
+      {
+       "l": "A",
+       "t": "A"
+      },
+      {
+       "l": "B",
+       "t": "B"
+      },
+      {
+       "l": "C",
+       "t": "C"
+      },
+      {
+       "l": "D",
+       "t": "D"
+      },
+      {
+       "l": "E",
+       "t": "E"
+      }
+     ],
+     "questions": [
+      {
+       "n": 25,
+       "stem": "First implication"
+      },
+      {
+       "n": 26,
+       "stem": "Second implication"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Passage 3",
+   "qs": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "passage": {
+    "title": "Bullying",
+    "paras": [
+     {
+      "l": "A",
+      "t": "Bullying can take a variety of forms, from the verbal -being taunted or called hurtful names- to the physical- being kicked or shoved- as well as indirect forms, such as being excluded from social groups. A survey I conducted with Irene Whitney found that in British primary schools up to a quarter of pupils reported experience of bullying, which in about one in ten cases was persistent. There was less bullying in secondary schools, with about one in twenty-five suffering persistent bullying, but these cases may be particularly recalcitrant."
+     },
+     {
+      "l": "B",
+      "t": "Bullying is clearly unpleasant and can make the child experiencing it feel unworthy and depressed. In extreme cases, it can even lead to suicide, though this is thankfully rare. Victimised pupils are more likely to experience difficulties with interpersonal relationships as adults, while children who persistently bully are more likely to grow up to be physically violent, and convicted of anti-social offences."
+     },
+     {
+      "l": "C",
+      "t": "Until recently, not much was known about the topic, and little help was available to teachers to deal with bullying. Perhaps as a consequence, schools would often deny the problem. 'There is no bullying at this school' has been a common refrain, almost certainly all true. Fortunately, more schools are now saying: There is not much bullying here, but when it occurs we have a clear policy for dealing with it.'"
+     },
+     {
+      "l": "D",
+      "t": "Three factors are involved in this change. First is an awareness of the severity of the problem. Second, a number of resources to help tackle bullying have become available in Britain. For example, the Scottish Collllcil for Research in Education produced a package of materials, Action Against Bullying, circulated to all schools in England and Wales as well as in Scotland in summer 1992, with a second pack, Supporting Schools Against Bullying, produced the following year. In Ireland, Guidelines on Countering Bullying Behaviour in Post-Primary Schools was published in 1993. Third, there is evidence that these materials work, and that schools can achieve something. This comes from carefully conducted 'before and after I evaluations of interventions in schools, monitored by a research team. In Norway, after an intervention campaign was introduced nationally, an evaluation of forty-two schools suggested that, over a two-year period, bullying was halved. The Sheffield investigation, which involved sixteen primary schools and seven secondary schools, found that most schools succeeded in reducing bullying."
+     },
+     {
+      "l": "E",
+      "t": "Evidence suggests that a key step is to develop a policy on bullying, saying clearly what is meant by bullying, and giving explicit guidelines on what will be done if it occurs, what record will be kept, who will be informed, what sanctions will be employed. The policy should be developed through consultation, over a period of time- not just imposed from the head teacher's office! Pupils, parents and staff should feel they have been involved in the policy, which needs to be disseminated and implemented effectively.\n\nOther actions can be taken to back up the policy. There are ways of dealing with the topic through the curriculum, using video, drama and literature. These are useful for raising awareness, and can best be tied into early phases of development while the school is starting to discuss the issue of bullying. They are also useful in renewing the policy for new pupils or revising it in the light of experience. But curriculum work alone may only have short-term effects; it should be an addition to policy work, not a substitute.\n\nThere are also ways of working with individual pupils, or in small groups. Assertiveness training for pupils who are liable to be victims is worthwhile, and certain approaches to group bullying such as 'no blame', can be useful in changing the behavior of bullying pupils without confronting them directly, although other sanctions may be needed for those who continue with persistent bullying.\n\nWork in the playground is important, too. One helpful step is to train lunchtime supervisors to distinguish bullying from playful fighting and help them break up conflicts. Another possibility is to improve the playground environment so that pupils are less likely to be led into bullying from boredom or frustration."
+     },
+     {
+      "l": "F",
+      "t": "With these developments, schools can expect that at least the most serious kinds of bullying can largely be prevented. The more effort put in and the wider the whole school involvement, the more substantial the results are likely to be. The reduction in bullying - and the consequent improvement in pupil happiness- is surely a worthwhile objective."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 27–30",
+     "instr": "Reading Passage 3 has six sections, <b>A–F</b>. Choose the correct heading for sections <b>A–D</b> from the list of headings below. Write the correct number, <b>i–vii</b>.",
+     "bankTitle": "List of Headings",
+     "bank": [
+      [
+       "i",
+       "The role of video violence"
+      ],
+      [
+       "ii",
+       "The failure of government policy"
+      ],
+      [
+       "iii",
+       "Reasons for the increased rate of bullying"
+      ],
+      [
+       "iv",
+       "Research into how common bullying is in British schools"
+      ],
+      [
+       "v",
+       "The reaction from schools to enquiries about bullying"
+      ],
+      [
+       "vi",
+       "The effect of bullying on the children involved"
+      ],
+      [
+       "vii",
+       "Developments that have led to a new approach by schools"
+      ]
+     ],
+     "compact": true,
+     "opts": [
+      {
+       "l": "i",
+       "t": "i"
+      },
+      {
+       "l": "ii",
+       "t": "ii"
+      },
+      {
+       "l": "iii",
+       "t": "iii"
+      },
+      {
+       "l": "iv",
+       "t": "iv"
+      },
+      {
+       "l": "v",
+       "t": "v"
+      },
+      {
+       "l": "vi",
+       "t": "vi"
+      },
+      {
+       "l": "vii",
+       "t": "vii"
+      }
+     ],
+     "questions": [
+      {
+       "n": 27,
+       "stem": "Section A"
+      },
+      {
+       "n": 28,
+       "stem": "Section B"
+      },
+      {
+       "n": 29,
+       "stem": "Section C"
+      },
+      {
+       "n": 30,
+       "stem": "Section D"
+      }
+     ]
+    },
+    {
+     "title": "Questions 31–34",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+     "questions": [
+      {
+       "n": 31,
+       "stem": "A recent survey found that in British secondary schools",
+       "opts": [
+        {
+         "l": "A",
+         "t": "there was more bullying than had previously been the case."
+        },
+        {
+         "l": "B",
+         "t": "there was less bullying than in primary schools."
+        },
+        {
+         "l": "C",
+         "t": "cases of persistent bullying were very common."
+        },
+        {
+         "l": "D",
+         "t": "indirect forms of bullying were particularly difficult to deal with."
+        }
+       ]
+      },
+      {
+       "n": 32,
+       "stem": "Children who are bullied",
+       "opts": [
+        {
+         "l": "A",
+         "t": "are twice as likely to commit suicide as the average person."
+        },
+        {
+         "l": "B",
+         "t": "find it more difficult to relate to adults."
+        },
+        {
+         "l": "C",
+         "t": "are less likely to be violent in later life."
+        },
+        {
+         "l": "D",
+         "t": "may have difficulty forming relationships in later life."
+        }
+       ]
+      },
+      {
+       "n": 33,
+       "stem": "The writer thinks that the declaration 'There is no bullying at this school'",
+       "opts": [
+        {
+         "l": "A",
+         "t": "is no longer true in many schools."
+        },
+        {
+         "l": "B",
+         "t": "was not in fact made by many schools."
+        },
+        {
+         "l": "C",
+         "t": "reflected the school's lack of concern."
+        },
+        {
+         "l": "D",
+         "t": "reflected a lack of knowledge and resources."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "stem": "What were the findings of research carried out in Norway?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "Bullying declined by 50% after an anti-bullying campaign."
+        },
+        {
+         "l": "B",
+         "t": "Twenty-one schools reduced bullying as a result of an anti-bullying campaign."
+        },
+        {
+         "l": "C",
+         "t": "Two years is the optimum length for an anti-bullying campaign."
+        },
+        {
+         "l": "D",
+         "t": "Bullying is a less serious problem in Norway than in the UK."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–39",
+     "instr": "Complete the summary. Choose <b>NO MORE THAN TWO WORDS</b> from the passage for each answer.",
+     "heading": "What steps should schools take to reduce bullying?",
+     "lines": [
+      "The most important step is for the school authorities to produce a {{35}} which makes the school's attitude towards bullying quite clear. It should include detailed {{36}} as to how the school and its staff will react if bullying occurs.",
+      "In addition, action can be taken through the {{37}}. This is particularly useful in the early part of the process, as a way of raising awareness and encouraging discussion. On its own, however, it is insufficient to bring about a permanent solution.",
+      "Effective work can also be done with individual pupils and small groups. For example, potential {{38}} of bullying can be trained to be more self-confident. Or again, in dealing with group bullying, a 'no blame' approach, which avoids confronting the offender too directly, is often effective.",
+      "Playground supervision will be more effective if members of staff are trained to recognize the difference between bullying and mere {{39}}."
+     ]
+    },
+    {
+     "title": "Question 40",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+     "questions": [
+      {
+       "n": 40,
+       "stem": "Which of the following is the most suitable title for Reading Passage 3?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "Bullying: what parents can do"
+        },
+        {
+         "l": "B",
+         "t": "Bullying: are the media to blame?"
+        },
+        {
+         "l": "C",
+         "t": "Bullying: the link with academic failure"
+        },
+        {
+         "l": "D",
+         "t": "Bullying: from crisis management to prevention"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mediaUrls": {}
+}

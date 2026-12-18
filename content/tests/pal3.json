@@ -1,0 +1,465 @@
+{
+ "name": "Academic Listening Practice Test 3",
+ "mode": "listening",
+ "blurb": "4 sections · 40 questions · one 26-minute recording",
+ "minutes": 40,
+ "total": 40,
+ "sectionStarts": [
+  0,
+  405,
+  809,
+  1149
+ ],
+ "bandsListening": [
+  [
+   39,
+   9
+  ],
+  [
+   37,
+   8.5
+  ],
+  [
+   35,
+   8
+  ],
+  [
+   32,
+   7.5
+  ],
+  [
+   30,
+   7
+  ],
+  [
+   26,
+   6.5
+  ],
+  [
+   23,
+   6
+  ],
+  [
+   18,
+   5.5
+  ],
+  [
+   16,
+   5
+  ],
+  [
+   13,
+   4.5
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   8,
+   3.5
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   4,
+   2.5
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "rules": [
+  "Press <b>Start the recording</b> when you are ready. It runs about 26 minutes and plays straight through once, as in the exam — it cannot be paused, skipped or sped up.",
+  "The page turns to each new section on its own. Keep up with the recording.",
+  "Write your answers as you listen. There is no second chance.",
+  "Spelling counts. Capital letters and punctuation do not."
+ ],
+ "catalogue": {
+  "set": "Pioneer Academic",
+  "label": "Academic Listening 3",
+  "order": 13,
+  "id": "pal3",
+  "skill": "AL",
+  "skillLabel": "Academic Listening"
+ },
+ "sections": [
+  {
+   "label": "Section 1",
+   "qs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–10",
+     "instr": "Complete the form below. Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+     "heading": "OPENING A BANK ACCOUNT",
+     "lines": [
+      "<b>Example</b> — Application for a: <b>Current</b> bank account",
+      {
+       "t": "Type of current account: the '{{1}}' account",
+       "bullet": true
+      },
+      {
+       "t": "Full name of applicant: Pieter Henes",
+       "bullet": true
+      },
+      {
+       "t": "Date of birth: {{2}}",
+       "bullet": true
+      },
+      {
+       "t": "Joint account holder(s): No",
+       "bullet": true
+      },
+      {
+       "t": "Current address: {{3}}, Exeter",
+       "bullet": true
+      },
+      {
+       "t": "Time at current address: {{4}}",
+       "bullet": true
+      },
+      {
+       "t": "Previous address: Rielsdorf 2, Utrecht, Holland",
+       "bullet": true
+      },
+      {
+       "t": "Telephone: work {{5}}",
+       "bullet": true
+      },
+      {
+       "t": "Occupation: {{6}}",
+       "bullet": true
+      },
+      {
+       "t": "Identity (security): name of his {{7}}: Siti",
+       "bullet": true
+      },
+      {
+       "t": "Opening sum: €{{8}}, to be transferred from Fransen Bank, Utrecht",
+       "bullet": true
+      },
+      {
+       "t": "Statements: every {{9}}",
+       "bullet": true
+      },
+      {
+       "t": "Requests: supply information about the bank's {{10}} service",
+       "bullet": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 2",
+   "qs": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "groups": [
+    {
+     "title": "Questions 11–13",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "heading": "THE HISTORY OF ROSEWOOD HOUSE",
+     "questions": [
+      {
+       "n": 11,
+       "stem": "When the writer Sebastian George first saw Rosewood House, he",
+       "opts": [
+        {
+         "l": "A",
+         "t": "thought he might rent it."
+        },
+        {
+         "l": "B",
+         "t": "felt it was too expensive for him."
+        },
+        {
+         "l": "C",
+         "t": "was unsure whether to buy it."
+        }
+       ]
+      },
+      {
+       "n": 12,
+       "stem": "Before buying the house, George had",
+       "opts": [
+        {
+         "l": "A",
+         "t": "experienced severe family problems."
+        },
+        {
+         "l": "B",
+         "t": "struggled to become a successful author."
+        },
+        {
+         "l": "C",
+         "t": "suffered a serious illness."
+        }
+       ]
+      },
+      {
+       "n": 13,
+       "stem": "According to the speaker, George viewed Rosewood House as",
+       "opts": [
+        {
+         "l": "A",
+         "t": "a rich source of material for his books."
+        },
+        {
+         "l": "B",
+         "t": "a way to escape from his work."
+        },
+        {
+         "l": "C",
+         "t": "a typical building of the region."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Questions 14–17",
+     "instr": "Label the map below. Write the correct letter, <b>A–J</b>, next to questions 14–17.",
+     "img": "fig1",
+     "imgCap": "ROSEWOOD HOUSE AND GARDENS",
+     "questions": [
+      {
+       "n": 14,
+       "stem": "Pear Alley"
+      },
+      {
+       "n": 15,
+       "stem": "Mulberry Garden"
+      },
+      {
+       "n": 16,
+       "stem": "Shop"
+      },
+      {
+       "n": 17,
+       "stem": "Tea Room"
+      }
+     ]
+    },
+    {
+     "title": "Questions 18–20",
+     "instr": "Complete the sentences below. Write <b>ONE WORD ONLY</b> for each answer.",
+     "heading": "RIVER WALK",
+     "lines": [
+      "18  You can walk through the {{18}} that goes along the river bank.",
+      "19  You can go over the {{19}} and then into a wooded area.",
+      "20  On your way back, you could also go up to the {{20}}."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 3",
+   "qs": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "groups": [
+    {
+     "title": "Questions 21–24",
+     "instr": "Complete the sentences below. Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "heading": "MARKETING ASSIGNMENT",
+     "lines": [
+      "21  For their assignment, the students must investigate one part of the {{21}}.",
+      "22  The method the students must use to collect data is {{22}}.",
+      "23  In total, the students must interview {{23}} people.",
+      "24  Jack thinks the music preferences of {{24}} listeners are similar."
+     ]
+    },
+    {
+     "title": "Questions 25–30",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "heading": "Marketing Survey: Music Preferences",
+     "table": [
+      [
+       {
+        "t": "Category",
+        "h": true
+       },
+       {
+        "t": "Options",
+        "h": true
+       }
+      ],
+      [
+       "Age group of interviewee",
+       "25 or under\n\n45 or over"
+      ],
+      [
+       "Music preferences",
+       "Pop\n\n{{25}}\n\nFolk\n\nEasy listening\n\n{{26}}"
+      ],
+      [
+       "Medium for listening to music",
+       "Radio\n\nCD\n\nTV\n\n{{27}}"
+      ],
+      [
+       "Source of music",
+       "Music shops\n\n{{28}}\n\nInternet"
+      ],
+      [
+       "Places for listening to music",
+       "Disco\n\nPub\n\n{{29}}\n\nConcert hall\n\n{{30}}"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 4",
+   "qs": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "groups": [
+    {
+     "title": "Questions 31–34",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "heading": "IRELAND IN THE NEOLITHIC PERIOD",
+     "questions": [
+      {
+       "n": 31,
+       "stem": "According to the speaker, it is not clear",
+       "opts": [
+        {
+         "l": "A",
+         "t": "when the farming economy was introduced to Ireland."
+        },
+        {
+         "l": "B",
+         "t": "why people began to farm in Ireland."
+        },
+        {
+         "l": "C",
+         "t": "where the early Irish farmers came from."
+        }
+       ]
+      },
+      {
+       "n": 32,
+       "stem": "What point does the speaker make about breeding animals in Neolithic Ireland?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "Their numbers must have been above a certain level."
+        },
+        {
+         "l": "B",
+         "t": "They were under threat from wild animals."
+        },
+        {
+         "l": "C",
+         "t": "Some species died out during this period."
+        }
+       ]
+      },
+      {
+       "n": 33,
+       "stem": "What does the speaker say about the transportation of animals?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "Livestock would have limited the distance the farmers could sail."
+        },
+        {
+         "l": "B",
+         "t": "Neolithic boats were too primitive to have been used."
+        },
+        {
+         "l": "C",
+         "t": "Probably only a few breeding animals were imported."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "stem": "What is the main evidence for cereal crops in Neolithic Ireland?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "the remains of burnt grain in pots"
+        },
+        {
+         "l": "B",
+         "t": "the marks left on pots by grains"
+        },
+        {
+         "l": "C",
+         "t": "the patterns painted on the surface of pots"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Questions 35–40",
+     "instr": "Complete the sentences below. Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "img": "fig2",
+     "imgCap": "Ireland, Scotland and England",
+     "lines": [
+      "<b>STONE TOOLS</b>",
+      "35  Ploughs could either have been pulled by {{35}} or by cattle. The farmers needed homes which were permanent dwellings.",
+      "36  In the final stages of axe-making {{36}} were necessary for grinding and polishing.",
+      "37  Irish axes were exported from Ireland to {{37}} and England.",
+      "<b>POTTERY MAKING</b>",
+      "The colonisers used clay to make pots.",
+      "38  The {{38}} of the pots was often polished to make them watertight.",
+      "39  Clay from {{39}} areas was generally used.",
+      "40  Decoration was only put around the {{40}} of the earliest pots."
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "pal3",
+ "mediaUrls": {
+  "fig1": "/practice/media/pal3/fig1.jpeg",
+  "fig2": "/practice/media/pal3/fig2.jpeg",
+  "audio_main": "/practice/media/pal3/audio_main.mp3"
+ },
+ "audioId": "audio_main"
+}

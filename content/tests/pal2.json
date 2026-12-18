@@ -1,0 +1,558 @@
+{
+ "name": "Academic Listening Practice Test 2",
+ "mode": "listening",
+ "blurb": "4 sections · 40 questions · one 25-minute recording",
+ "minutes": 40,
+ "total": 40,
+ "sectionStarts": [
+  0,
+  406,
+  738,
+  1106
+ ],
+ "bandsListening": [
+  [
+   39,
+   9
+  ],
+  [
+   37,
+   8.5
+  ],
+  [
+   35,
+   8
+  ],
+  [
+   32,
+   7.5
+  ],
+  [
+   30,
+   7
+  ],
+  [
+   26,
+   6.5
+  ],
+  [
+   23,
+   6
+  ],
+  [
+   18,
+   5.5
+  ],
+  [
+   16,
+   5
+  ],
+  [
+   13,
+   4.5
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   8,
+   3.5
+  ],
+  [
+   6,
+   3
+  ],
+  [
+   4,
+   2.5
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "rules": [
+  "Press <b>Start the recording</b> when you are ready. It runs about 25 minutes and plays straight through once, as in the exam — it cannot be paused, skipped or sped up.",
+  "The page turns to each new section on its own. Keep up with the recording.",
+  "Write your answers as you listen. There is no second chance.",
+  "Spelling counts. Capital letters and punctuation do not."
+ ],
+ "catalogue": {
+  "set": "Pioneer Academic",
+  "label": "Academic Listening 2",
+  "order": 12,
+  "id": "pal2",
+  "skill": "AL",
+  "skillLabel": "Academic Listening"
+ },
+ "sections": [
+  {
+   "label": "Section 1",
+   "qs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "groups": [
+    {
+     "title": "Questions 1–5",
+     "instr": "Complete the notes below. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "heading": "CHILDREN'S ART AND CRAFT WORKSHOPS",
+     "lines": [
+      {
+       "t": "Adult must accompany children under {{1}}",
+       "bullet": true
+      },
+      {
+       "t": "Cost: £2.50",
+       "bullet": true
+      },
+      {
+       "t": "Workshops held in: Winter House, {{2}} street",
+       "bullet": true
+      },
+      {
+       "t": "Security device: must push the {{3}} to open door",
+       "bullet": true
+      },
+      {
+       "t": "Should leave car behind the {{4}}",
+       "bullet": true
+      },
+      {
+       "t": "Book workshops by phoning the {{5}} (on 200765)",
+       "bullet": true
+      }
+     ]
+    },
+    {
+     "title": "Questions 6–10",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO WORDS</b> for each answer.",
+     "heading": "Next two workshops",
+     "table": [
+      [
+       {
+        "t": "Date",
+        "h": true
+       },
+       {
+        "t": "Workshop title",
+        "h": true
+       },
+       {
+        "t": "Children advised to wear",
+        "h": true
+       },
+       {
+        "t": "Please bring (if possible)",
+        "h": true
+       }
+      ],
+      [
+       "16/11",
+       "Building {{6}}",
+       "{{7}}",
+       "{{8}}"
+      ],
+      [
+       "23/11",
+       "'{{9}}'",
+       "(nothing special)",
+       "{{10}}"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 2",
+   "qs": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "groups": [
+    {
+     "title": "Questions 11–14",
+     "instr": "Complete the sentences below. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "heading": "TRAIN INFORMATION",
+     "lines": [
+      "11  Local services depart from {{11}} Railway Station.",
+      "12  National services depart from the {{12}} Railway Station.",
+      "13  Trains for London depart every {{13}} each day during the week.",
+      "14  The price of a first class ticket includes {{14}}."
+     ]
+    },
+    {
+     "title": "Questions 15–17",
+     "instr": "Complete the table below. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+     "table": [
+      [
+       {
+        "t": "Type of ticket",
+        "h": true
+       },
+       {
+        "t": "Details",
+        "h": true
+       }
+      ],
+      [
+       "Standard open",
+       "No restrictions"
+      ],
+      [
+       "Supersave",
+       "Travel after 8.45"
+      ],
+      [
+       "Special",
+       "Travel after {{15}} and at weekends"
+      ],
+      [
+       "{{16}}",
+       "Buy at least six days ahead, limited numbers,\n\n{{17}} essential"
+      ]
+     ]
+    },
+    {
+     "title": "Questions 18–20",
+     "instr": "Choose <b>THREE</b> letters, <b>A–G</b>. Which <b>THREE</b> attractions can you visit at present by train from Trebirch? <b>NB</b> Your answers may be given in any order.",
+     "bankTitle": "Attractions",
+     "bank": [
+      [
+       "A",
+       "a science museum"
+      ],
+      [
+       "B",
+       "a theme park"
+      ],
+      [
+       "C",
+       "a climbing wall"
+      ],
+      [
+       "D",
+       "a mining museum"
+      ],
+      [
+       "E",
+       "an aquarium"
+      ],
+      [
+       "F",
+       "a castle"
+      ],
+      [
+       "G",
+       "a zoo"
+      ]
+     ],
+     "compact": true,
+     "opts": [
+      {
+       "l": "A",
+       "t": "A"
+      },
+      {
+       "l": "B",
+       "t": "B"
+      },
+      {
+       "l": "C",
+       "t": "C"
+      },
+      {
+       "l": "D",
+       "t": "D"
+      },
+      {
+       "l": "E",
+       "t": "E"
+      },
+      {
+       "l": "F",
+       "t": "F"
+      },
+      {
+       "l": "G",
+       "t": "G"
+      }
+     ],
+     "questions": [
+      {
+       "n": 18,
+       "stem": "First attraction"
+      },
+      {
+       "n": 19,
+       "stem": "Second attraction"
+      },
+      {
+       "n": 20,
+       "stem": "Third attraction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 3",
+   "qs": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "groups": [
+    {
+     "title": "Questions 21–25",
+     "instr": "Complete the table below. Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "heading": "Dissertation Tutorial Record (Education) — Name: Sandy Gibbons",
+     "table": [
+      [
+       {
+        "t": "Targets previously agreed",
+        "h": true
+       },
+       {
+        "t": "Work completed",
+        "h": true
+       },
+       {
+        "t": "Further action suggested",
+        "h": true
+       }
+      ],
+      [
+       "Investigate suitable data analysis software",
+       "Read IT {{21}}\n\nSpoken to Jane Prince, Head of the {{22}}",
+       "Sign up for some software practice sessions"
+      ],
+      [
+       "Prepare a {{23}} for survey",
+       "Completed and sent for review",
+       "Add questions in section three on {{24}}"
+      ],
+      [
+       "Further reading about discipline",
+       "Read Banerjee\n\nN.B. Couldn't find Ericsson's essays on managing the {{25}}",
+       "Obtain from library through special loans service"
+      ]
+     ]
+    },
+    {
+     "title": "Questions 26–30",
+     "instr": "Complete the table below. Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+     "heading": "New Targets",
+     "table": [
+      [
+       {
+        "t": "Specific suggestion",
+        "h": true
+       },
+       {
+        "t": "Timing",
+        "h": true
+       }
+      ],
+      [
+       "Do further work on Chapter 1 (give the title: Context {{26}})\n\nAdd statistics on the {{27}} in various zones\n\nInclude more references to works dated after {{28}}",
+       "By the {{29}}"
+      ],
+      [
+       "Prepare list of main sections for Chapter 2\n\nUse index cards to help in organisation",
+       "Before starting the {{30}}"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 4",
+   "qs": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "groups": [
+    {
+     "title": "Questions 31–37",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b> or <b>C</b>.",
+     "heading": "The history of moving pictures",
+     "questions": [
+      {
+       "n": 31,
+       "stem": "Some photographs of a horse running showed",
+       "opts": [
+        {
+         "l": "A",
+         "t": "all feet off the ground."
+        },
+        {
+         "l": "B",
+         "t": "at least one foot on the ground."
+        },
+        {
+         "l": "C",
+         "t": "two feet off the ground."
+        }
+       ]
+      },
+      {
+       "n": 32,
+       "stem": "The Scotsman employed by Edison",
+       "opts": [
+        {
+         "l": "A",
+         "t": "designed a system to use the technology Edison had invented."
+        },
+        {
+         "l": "B",
+         "t": "used available technology to make a new system."
+        },
+        {
+         "l": "C",
+         "t": "was already an expert in motion picture technology."
+        }
+       ]
+      },
+      {
+       "n": 33,
+       "stem": "One major problem with the first system was that",
+       "opts": [
+        {
+         "l": "A",
+         "t": "only one person could be filmed."
+        },
+        {
+         "l": "B",
+         "t": "people could only see very short films."
+        },
+        {
+         "l": "C",
+         "t": "the camera was very heavy."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "stem": "Rival systems started to appear in Europe after people had",
+       "opts": [
+        {
+         "l": "A",
+         "t": "been told about the American system."
+        },
+        {
+         "l": "B",
+         "t": "seen the American system."
+        },
+        {
+         "l": "C",
+         "t": "used the American system."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "stem": "In 1895, a famous new system was developed by",
+       "opts": [
+        {
+         "l": "A",
+         "t": "a French team working alone."
+        },
+        {
+         "l": "B",
+         "t": "a French and German team working together."
+        },
+        {
+         "l": "C",
+         "t": "a German team who invented the word 'cinema'."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "stem": "Longer films were not made at the time because of problems involving",
+       "opts": [
+        {
+         "l": "A",
+         "t": "the subject matter."
+        },
+        {
+         "l": "B",
+         "t": "the camera."
+        },
+        {
+         "l": "C",
+         "t": "the film projector."
+        }
+       ]
+      },
+      {
+       "n": 37,
+       "stem": "The 'Lantham Loop' invention relied on",
+       "opts": [
+        {
+         "l": "A",
+         "t": "removing tension between the film reels."
+        },
+        {
+         "l": "B",
+         "t": "adding three more film reels to the system."
+        },
+        {
+         "l": "C",
+         "t": "making one of the film reels more effective."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Questions 38–40",
+     "instr": "Complete the sentences below. Write <b>NO MORE THAN THREE WORDS</b> for each answer.",
+     "lines": [
+      "38  The first motion picture was called The {{38}}.",
+      "39  {{39}} were used for the first time on film in 1926.",
+      "40  Subtitles were added to The Light of New York because of its {{40}}."
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "pal2",
+ "mediaUrls": {
+  "audio_main": "/practice/media/pal2/audio_main.mp3"
+ },
+ "audioId": "audio_main"
+}

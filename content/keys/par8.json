@@ -1,0 +1,253 @@
+{
+ "1": {
+  "accept": [
+   "v"
+  ],
+  "display": "v — An example of what doctors expect from drug companies"
+ },
+ "2": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi — Gifts include financial incentives"
+ },
+ "3": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii — Who is responsible for the increase in promotions?"
+ },
+ "4": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix — The positive side of drugs promotion"
+ },
+ "5": {
+  "accept": [
+   "i"
+  ],
+  "display": "i — Not all doctors are persuaded"
+ },
+ "6": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii — Research shows that promotion works"
+ },
+ "7": {
+  "accept": [
+   "x"
+  ],
+  "display": "x — Who really pays for doctors' free gifts?"
+ },
+ "8": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "9": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "10": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "11": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "12": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "13": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "14": {
+  "accept": [
+   "B"
+  ],
+  "display": "B — men and women"
+ },
+ "15": {
+  "accept": [
+   "F"
+  ],
+  "display": "F — maternal literacy"
+ },
+ "16": {
+  "accept": [
+   "C"
+  ],
+  "display": "C — an international research team"
+ },
+ "17": {
+  "accept": [
+   "J"
+  ],
+  "display": "J — family wealth"
+ },
+ "18": {
+  "accept": [
+   "F"
+  ],
+  "display": "F — maternal literacy"
+ },
+ "19": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "20": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "21": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "22": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "23": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "24": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "25": {
+  "any": [
+   "C",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 25,
+  "idx": 0,
+  "display": "C and E  (Q25–26, either order)"
+ },
+ "26": {
+  "any": [
+   "C",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 25,
+  "idx": 1,
+  "display": "C and E  (Q25–26, either order)"
+ },
+ "27": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv — Research into how common bullying is in British schools"
+ },
+ "28": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi — The effect of bullying on the children involved"
+ },
+ "29": {
+  "accept": [
+   "v"
+  ],
+  "display": "v — The reaction from schools to enquiries about bullying"
+ },
+ "30": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii — Developments that have led to a new approach by schools"
+ },
+ "31": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "32": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "33": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "34": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "35": {
+  "accept": [
+   "policy"
+  ],
+  "display": "policy"
+ },
+ "36": {
+  "accept": [
+   "guidelines",
+   "explicit guidelines"
+  ],
+  "display": "(explicit) guidelines"
+ },
+ "37": {
+  "accept": [
+   "curriculum",
+   "school curriculum"
+  ],
+  "display": "(school) curriculum"
+ },
+ "38": {
+  "accept": [
+   "victims"
+  ],
+  "display": "victims"
+ },
+ "39": {
+  "accept": [
+   "playful fighting",
+   "play fighting"
+  ],
+  "display": "playful fighting"
+ },
+ "40": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ }
+}

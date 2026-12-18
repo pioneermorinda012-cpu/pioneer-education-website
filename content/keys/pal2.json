@@ -1,0 +1,280 @@
+{
+ "1": {
+  "accept": [
+   "8",
+   "eight"
+  ],
+  "display": "8"
+ },
+ "2": {
+  "accept": [
+   "Tamer",
+   "in Tamer",
+   "on Tamer"
+  ],
+  "display": "(in/on) Tamer"
+ },
+ "3": {
+  "accept": [
+   "green button",
+   "the green button"
+  ],
+  "display": "green button"
+ },
+ "4": {
+  "accept": [
+   "library"
+  ],
+  "display": "library"
+ },
+ "5": {
+  "accept": [
+   "educational department",
+   "education department"
+  ],
+  "display": "educational department"
+ },
+ "6": {
+  "accept": [
+   "castles",
+   "castle"
+  ],
+  "display": "castles"
+ },
+ "7": {
+  "accept": [
+   "old clothes"
+  ],
+  "display": "old clothes"
+ },
+ "8": {
+  "accept": [
+   "bottle tops",
+   "bottle top"
+  ],
+  "display": "bottle tops"
+ },
+ "9": {
+  "accept": [
+   "Undersea Worlds"
+  ],
+  "display": "Undersea Worlds"
+ },
+ "10": {
+  "accept": [
+   "silver paper"
+  ],
+  "display": "silver paper"
+ },
+ "11": {
+  "accept": [
+   "King Street"
+  ],
+  "display": "King Street"
+ },
+ "12": {
+  "accept": [
+   "central"
+  ],
+  "display": "central"
+ },
+ "13": {
+  "accept": [
+   "half hours",
+   "two and a half hours",
+   "30 minutes",
+   "thirty minutes"
+  ],
+  "display": "half hours / 30 minutes"
+ },
+ "14": {
+  "accept": [
+   "refreshments"
+  ],
+  "display": "refreshments"
+ },
+ "15": {
+  "accept": [
+   "10.15",
+   "10:15",
+   "1015"
+  ],
+  "display": "10.15"
+ },
+ "16": {
+  "accept": [
+   "Advance"
+  ],
+  "display": "Advance"
+ },
+ "17": {
+  "accept": [
+   "reservations",
+   "seat reservations",
+   "reservation"
+  ],
+  "display": "(seat) reservations"
+ },
+ "18": {
+  "any": [
+   "C",
+   "D",
+   "G"
+  ],
+  "pick": 3,
+  "lead": 18,
+  "idx": 0,
+  "display": "C, D and G  (Q18–20, any order)"
+ },
+ "19": {
+  "any": [
+   "C",
+   "D",
+   "G"
+  ],
+  "pick": 3,
+  "lead": 18,
+  "idx": 1,
+  "display": "C, D and G  (Q18–20, any order)"
+ },
+ "20": {
+  "any": [
+   "C",
+   "D",
+   "G"
+  ],
+  "pick": 3,
+  "lead": 18,
+  "idx": 2,
+  "display": "C, D and G  (Q18–20, any order)"
+ },
+ "21": {
+  "accept": [
+   "catalogues",
+   "catalogs",
+   "catalogue",
+   "catalog"
+  ],
+  "display": "catalogue(s)"
+ },
+ "22": {
+  "accept": [
+   "computer centre",
+   "computer center"
+  ],
+  "display": "computer centre"
+ },
+ "23": {
+  "accept": [
+   "checklist"
+  ],
+  "display": "checklist"
+ },
+ "24": {
+  "accept": [
+   "teaching experience"
+  ],
+  "display": "teaching experience"
+ },
+ "25": {
+  "accept": [
+   "classroom"
+  ],
+  "display": "classroom"
+ },
+ "26": {
+  "accept": [
+   "review"
+  ],
+  "display": "review"
+ },
+ "27": {
+  "accept": [
+   "schools"
+  ],
+  "display": "schools"
+ },
+ "28": {
+  "accept": [
+   "2000",
+   "the year 2000",
+   "year 2000"
+  ],
+  "display": "(the year) 2000"
+ },
+ "29": {
+  "accept": [
+   "end of term",
+   "end of the term"
+  ],
+  "display": "end of term"
+ },
+ "30": {
+  "accept": [
+   "research"
+  ],
+  "display": "research"
+ },
+ "31": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "32": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "33": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "34": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "37": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "38": {
+  "accept": [
+   "Great Train Robbery",
+   "The Great Train Robbery"
+  ],
+  "display": "Great Train Robbery"
+ },
+ "39": {
+  "accept": [
+   "sound effects"
+  ],
+  "display": "sound effects"
+ },
+ "40": {
+  "accept": [
+   "poor sound quality",
+   "sound quality"
+  ],
+  "display": "poor sound quality"
+ }
+}

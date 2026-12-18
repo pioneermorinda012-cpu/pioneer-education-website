@@ -1,0 +1,272 @@
+{
+ "1": {
+  "accept": [
+   "75",
+   "£75"
+  ],
+  "display": "75"
+ },
+ "2": {
+  "accept": [
+   "cheque",
+   "check"
+  ],
+  "display": "cheque / check"
+ },
+ "3": {
+  "accept": [
+   "15",
+   "£15"
+  ],
+  "display": "15"
+ },
+ "4": {
+  "accept": [
+   "25",
+   "£25"
+  ],
+  "display": "25"
+ },
+ "5": {
+  "accept": [
+   "10 minutes",
+   "10 minute",
+   "10 mins",
+   "10 min"
+  ],
+  "display": "10 minute(s)"
+ },
+ "6": {
+  "accept": [
+   "conference pack"
+  ],
+  "display": "conference pack"
+ },
+ "7": {
+  "accept": [
+   "South"
+  ],
+  "display": "South"
+ },
+ "8": {
+  "accept": [
+   "library"
+  ],
+  "display": "library"
+ },
+ "9": {
+  "accept": [
+   "5",
+   "£5"
+  ],
+  "display": "5"
+ },
+ "10": {
+  "accept": [
+   "21A"
+  ],
+  "display": "21A"
+ },
+ "11": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "12": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "tax"
+  ],
+  "display": "tax"
+ },
+ "15": {
+  "accept": [
+   "security"
+  ],
+  "display": "security"
+ },
+ "16": {
+  "accept": [
+   "ground floor"
+  ],
+  "display": "ground floor"
+ },
+ "17": {
+  "accept": [
+   "lecture room 311",
+   "room 311"
+  ],
+  "display": "lecture room 311"
+ },
+ "18": {
+  "accept": [
+   "Safety at Work"
+  ],
+  "display": "Safety at Work"
+ },
+ "19": {
+  "accept": [
+   "Main Hall"
+  ],
+  "display": "Main Hall"
+ },
+ "20": {
+  "accept": [
+   "team leaders"
+  ],
+  "display": "team leaders"
+ },
+ "21": {
+  "accept": [
+   "reference"
+  ],
+  "display": "reference"
+ },
+ "22": {
+  "accept": [
+   "textbooks"
+  ],
+  "display": "textbooks"
+ },
+ "23": {
+  "accept": [
+   "secondary"
+  ],
+  "display": "secondary"
+ },
+ "24": {
+  "accept": [
+   "primary"
+  ],
+  "display": "primary"
+ },
+ "25": {
+  "accept": [
+   "back"
+  ],
+  "display": "back"
+ },
+ "26": {
+  "accept": [
+   "overdue books",
+   "overdue ones",
+   "overdue"
+  ],
+  "display": "overdue books / ones"
+ },
+ "27": {
+  "accept": [
+   "7 working days",
+   "seven working days"
+  ],
+  "display": "7 working days"
+ },
+ "28": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 28,
+  "idx": 0,
+  "display": "C, E and F  (Q28–30, any order)"
+ },
+ "29": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 28,
+  "idx": 1,
+  "display": "C, E and F  (Q28–30, any order)"
+ },
+ "30": {
+  "any": [
+   "C",
+   "E",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 28,
+  "idx": 2,
+  "display": "C, E and F  (Q28–30, any order)"
+ },
+ "31": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "32": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "33": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "34": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "35": {
+  "accept": [
+   "1450",
+   "1,450"
+  ],
+  "display": "1,450"
+ },
+ "36": {
+  "accept": [
+   "disease"
+  ],
+  "display": "disease"
+ },
+ "37": {
+  "accept": [
+   "prince",
+   "wealthy prince"
+  ],
+  "display": "(wealthy) prince"
+ },
+ "38": {
+  "accept": [
+   "diet"
+  ],
+  "display": "diet"
+ },
+ "39": {
+  "accept": [
+   "attack humans",
+   "attack people"
+  ],
+  "display": "attack humans"
+ },
+ "40": {
+  "accept": [
+   "leadership"
+  ],
+  "display": "leadership"
+ }
+}
