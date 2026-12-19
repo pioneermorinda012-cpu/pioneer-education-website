@@ -302,6 +302,24 @@ export const COURSE: CourseStage[] = [
     ]
    },
    {
+    "key": "usedto",
+    "title": "Used To / Be Used To / Get Used To",
+    "lessons": [
+     {
+      "id": "usedto-1",
+      "title": "Used To: Past Habits and States",
+      "test": false,
+      "questions": 21
+     },
+     {
+      "id": "usedto-2",
+      "title": "Be Used To and Get Used To",
+      "test": false,
+      "questions": 30
+     }
+    ]
+   },
+   {
     "key": "future",
     "title": "The Future: will & going to",
     "lessons": [
@@ -862,6 +880,7 @@ export const VIDEOS: Record<string, string> = {
   "descpast-1": "https://youtu.be/EItNi6bex00", // Past Continuous
   "future-2": "https://youtu.be/tew3In_jPVI", // Future Simple
   "future-6": "https://youtu.be/-Qw38RT1FsA", // Future Continuous
+  "usedto-1": "https://youtu.be/K3hAACBvsU4", // Used to
 };
 
 /** Every lesson in learning order, with where it sits. */
