@@ -1,0 +1,249 @@
+{
+ "1": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "2": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "3": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "4": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "5": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "6": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "7": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "8": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "11": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "12": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "13": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "14": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "15": {
+  "accept": [
+   "duties"
+  ],
+  "display": "duties"
+ },
+ "16": {
+  "accept": [
+   "objective"
+  ],
+  "display": "objective"
+ },
+ "17": {
+  "accept": [
+   "negotiate"
+  ],
+  "display": "negotiate"
+ },
+ "18": {
+  "accept": [
+   "relevant"
+  ],
+  "display": "relevant"
+ },
+ "19": {
+  "accept": [
+   "connection"
+  ],
+  "display": "connection"
+ },
+ "20": {
+  "accept": [
+   "modest"
+  ],
+  "display": "modest"
+ },
+ "21": {
+  "accept": [
+   "supervisor",
+   "supervisors"
+  ],
+  "display": "supervisor"
+ },
+ "22": {
+  "accept": [
+   "15 days",
+   "15",
+   "fifteen days",
+   "fifteen"
+  ],
+  "display": "15 days"
+ },
+ "23": {
+  "accept": [
+   "demolition"
+  ],
+  "display": "demolition"
+ },
+ "24": {
+  "accept": [
+   "5 years",
+   "five years"
+  ],
+  "display": "5 years"
+ },
+ "25": {
+  "accept": [
+   "hazards"
+  ],
+  "display": "hazards"
+ },
+ "26": {
+  "accept": [
+   "practical"
+  ],
+  "display": "practical"
+ },
+ "27": {
+  "accept": [
+   "tuition"
+  ],
+  "display": "tuition"
+ },
+ "28": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "29": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "30": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "31": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "32": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "33": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "34": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "35": {
+  "accept": [
+   "horses",
+   "galloping horses",
+   "horses galloping"
+  ],
+  "display": "horses"
+ },
+ "36": {
+  "accept": [
+   "swords"
+  ],
+  "display": "swords"
+ },
+ "37": {
+  "accept": [
+   "conductor"
+  ],
+  "display": "conductor"
+ },
+ "38": {
+  "accept": [
+   "machinery"
+  ],
+  "display": "machinery"
+ },
+ "39": {
+  "accept": [
+   "miners"
+  ],
+  "display": "miners"
+ },
+ "40": {
+  "accept": [
+   "poverty"
+  ],
+  "display": "poverty"
+ }
+}

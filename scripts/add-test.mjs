@@ -38,7 +38,7 @@ const SKILLS = {
   al: { code: "AL", label: "Academic Listening", mode: "listening" },
   ar: { code: "AR", label: "Academic Reading", mode: "reading" },
   gl: { code: "GL", label: "GT Listening", mode: "listening" },
-  gr: { code: "GR", label: "GT Reading", mode: "reading" },
+  gr: { code: "GR", label: "General Training Reading", mode: "reading" },
 };
 
 const exists = async (p) => { try { await fs.access(p); return true; } catch { return false; } };

@@ -1,0 +1,247 @@
+{
+ "1": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "2": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "3": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "4": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "5": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "6": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "7": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "8": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "11": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "12": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "13": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "volunteers"
+  ],
+  "display": "volunteers"
+ },
+ "16": {
+  "accept": [
+   "consultants"
+  ],
+  "display": "consultants"
+ },
+ "17": {
+  "accept": [
+   "decisions"
+  ],
+  "display": "decisions"
+ },
+ "18": {
+  "accept": [
+   "efficiency"
+  ],
+  "display": "efficiency"
+ },
+ "19": {
+  "accept": [
+   "confidence"
+  ],
+  "display": "confidence"
+ },
+ "20": {
+  "accept": [
+   "involvement"
+  ],
+  "display": "involvement"
+ },
+ "21": {
+  "accept": [
+   "aim"
+  ],
+  "display": "aim"
+ },
+ "22": {
+  "accept": [
+   "range"
+  ],
+  "display": "range"
+ },
+ "23": {
+  "accept": [
+   "selection"
+  ],
+  "display": "selection"
+ },
+ "24": {
+  "accept": [
+   "details"
+  ],
+  "display": "details"
+ },
+ "25": {
+  "accept": [
+   "evaluation"
+  ],
+  "display": "evaluation"
+ },
+ "26": {
+  "accept": [
+   "implementation"
+  ],
+  "display": "implementation"
+ },
+ "27": {
+  "accept": [
+   "lessons"
+  ],
+  "display": "lessons"
+ },
+ "28": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "29": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "32": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "33": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "34": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "35": {
+  "accept": [
+   "Treasury"
+  ],
+  "display": "Treasury"
+ },
+ "36": {
+  "accept": [
+   "commemorative coin",
+   "coin"
+  ],
+  "display": "commemorative coin"
+ },
+ "37": {
+  "accept": [
+   "ornamental stars",
+   "stars"
+  ],
+  "display": "ornamental stars"
+ },
+ "38": {
+  "accept": [
+   "word Britain",
+   "Britain"
+  ],
+  "display": "word Britain"
+ },
+ "39": {
+  "accept": [
+   "red ink",
+   "ink"
+  ],
+  "display": "red ink"
+ },
+ "40": {
+  "accept": [
+   "colour",
+   "color"
+  ],
+  "display": "colour"
+ }
+}

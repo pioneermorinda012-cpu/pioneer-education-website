@@ -2546,5 +2546,33 @@
   "mode": "reading",
   "sections": 5,
   "keyed": true
+ },
+ {
+  "id": "pgr25",
+  "skill": "GR",
+  "skillLabel": "General Training Reading",
+  "set": "Pioneer General Training",
+  "label": "General Training Reading 25",
+  "order": 25,
+  "name": "General Training Reading 25",
+  "minutes": 60,
+  "total": 40,
+  "mode": "reading",
+  "sections": 5,
+  "keyed": true
+ },
+ {
+  "id": "pgr26",
+  "skill": "GR",
+  "skillLabel": "General Training Reading",
+  "set": "Pioneer General Training",
+  "label": "General Training Reading 26",
+  "order": 26,
+  "name": "General Training Reading 26",
+  "minutes": 60,
+  "total": 40,
+  "mode": "reading",
+  "sections": 5,
+  "keyed": true
  }
 ]
