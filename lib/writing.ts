@@ -85,7 +85,17 @@ export function forStudent(t: WritingTask): WritingTask {
   return rest;
 }
 
-/* ---------- Task 2 topic vocabulary (content/writing/task2-vocab.json) ---------- */
+/* ---------- topic vocabulary ----------
+ *
+ * Task 2 topics (content/writing/task2-vocab.json) and GT Task 1 letters
+ * (content/writing/task1gt-vocab.json) both carry a block of words above the
+ * question. A letter's block is written in two layers: the words that
+ * particular task needs, then the language its TYPE always needs — a
+ * complaint reaches for different phrases from a thank-you note, and that
+ * part is the same whichever complaint it is.
+ *
+ * Academic Task 1 has none: the chart supplies its own vocabulary in its
+ * labels, and a student describing it has the words in front of them. */
 
 export type TopicVocab = {
   /** topic words with a short meaning */
@@ -95,11 +105,16 @@ export type TopicVocab = {
   collocations: string[];
 };
 
-/** The vocabulary for one Task 2 topic, or null (none written, or a mock test). */
+/** The vocabulary for one Task 2 topic or one GT letter, or null (none
+    written, a mock test, or an Academic chart). */
 export async function topicVocab(task: WritingTask): Promise<TopicVocab | null> {
-  if (task.kind !== "task2" || task.mock) return null;
+  if (task.mock) return null;
+  const file =
+    task.kind === "task2" ? "task2-vocab.json" :
+    task.kind === "gt1"   ? "task1gt-vocab.json" : null;
+  if (!file) return null;
   try {
-    const all = JSON.parse(await fs.readFile(path.join(CONTENT, "task2-vocab.json"), "utf8")) as Record<string, TopicVocab>;
+    const all = JSON.parse(await fs.readFile(path.join(CONTENT, file), "utf8")) as Record<string, TopicVocab>;
     return all[task.id] ?? null;
   } catch {
     return null;

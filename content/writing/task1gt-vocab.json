@@ -1,0 +1,2496 @@
+{
+ "wg-01": {
+  "words": [
+   {
+    "w": "delivery slot",
+    "m": "the day and time a shop promises to deliver"
+   },
+   {
+    "w": "damaged in transit",
+    "m": "broken while being carried to you"
+   },
+   {
+    "w": "upholstery",
+    "m": "the covering and padding on a sofa or chair"
+   },
+   {
+    "w": "rectify",
+    "m": "to put a mistake right"
+   },
+   {
+    "w": "compensation",
+    "m": "money paid to you because of a loss or trouble"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-02": {
+  "words": [
+   {
+    "w": "guide",
+    "m": "a person who shows visitors round and explains things"
+   },
+   {
+    "w": "exhibit",
+    "m": "an object on display"
+   },
+   {
+    "w": "articulate",
+    "m": "able to explain things clearly in speech"
+   },
+   {
+    "w": "shift",
+    "m": "a fixed period of work, e.g. 9 to 2"
+   },
+   {
+    "w": "induction",
+    "m": "the training you get when you start a job"
+   },
+   {
+    "w": "suitable",
+    "m": "right for a particular job or purpose"
+   },
+   {
+    "w": "relevant experience",
+    "m": "experience that is useful for this job"
+   },
+   {
+    "w": "available",
+    "m": "free and able to work at that time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I want this job.",
+    "better": "I should like to apply for the position advertised in Saturday's paper."
+   },
+   {
+    "basic": "I am good with people.",
+    "better": "I have three years' experience of dealing with the public, which I enjoy."
+   },
+   {
+    "basic": "I can work weekends.",
+    "better": "I am available on Saturdays and Sundays, and on weekday evenings after six."
+   }
+  ],
+  "collocations": [
+   "I should like to apply for",
+   "I believe I would be well suited to",
+   "relevant experience",
+   "in my current role",
+   "at your convenience",
+   "I enclose my CV"
+  ]
+ },
+ "wg-03": {
+  "words": [
+   {
+    "w": "intermittent",
+    "m": "stopping and starting, not steady"
+   },
+   {
+    "w": "broadband",
+    "m": "a fast internet connection"
+   },
+   {
+    "w": "downtime",
+    "m": "time when a service is not working"
+   },
+   {
+    "w": "engineer",
+    "m": "the person a company sends to fix a fault"
+   },
+   {
+    "w": "working from home",
+    "m": "doing your job at home instead of an office"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-04": {
+  "words": [
+   {
+    "w": "amenity",
+    "m": "something provided for public use, like a bench or a path"
+   },
+   {
+    "w": "well lit",
+    "m": "having enough light to feel safe"
+   },
+   {
+    "w": "play area",
+    "m": "the part of a park set aside for children"
+   },
+   {
+    "w": "maintain",
+    "m": "to keep something in good condition"
+   },
+   {
+    "w": "residents",
+    "m": "the people who live in an area"
+   },
+   {
+    "w": "improvement",
+    "m": "a change that makes something better"
+   },
+   {
+    "w": "facility",
+    "m": "something provided for people to use"
+   },
+   {
+    "w": "benefit",
+    "m": "to be helped by something"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "The park needs more bins.",
+    "better": "A few more bins along the main path would make a noticeable difference."
+   },
+   {
+    "basic": "People would like it.",
+    "better": "I am certain local families would benefit from such a change."
+   },
+   {
+    "basic": "Please think about it.",
+    "better": "I hope the council will give these suggestions serious consideration."
+   }
+  ],
+  "collocations": [
+   "I should like to suggest that",
+   "would make a noticeable difference",
+   "would benefit from",
+   "give serious consideration to",
+   "many residents feel that",
+   "a simple step would be"
+  ]
+ },
+ "wg-05": {
+  "words": [
+   {
+    "w": "lost property",
+    "m": "the office that keeps things left behind"
+   },
+   {
+    "w": "carriage",
+    "m": "one section of a train"
+   },
+   {
+    "w": "overhead rack",
+    "m": "the shelf above the seats on a train"
+   },
+   {
+    "w": "descriptive",
+    "m": "giving enough detail to identify something"
+   },
+   {
+    "w": "retrieve",
+    "m": "to get something back"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-06": {
+  "words": [
+   {
+    "w": "defer",
+    "m": "to put off until later, officially"
+   },
+   {
+    "w": "enrolment",
+    "m": "signing on for a course"
+   },
+   {
+    "w": "intake",
+    "m": "a group of students starting at the same time"
+   },
+   {
+    "w": "prior commitment",
+    "m": "something you had already agreed to do"
+   },
+   {
+    "w": "reschedule",
+    "m": "to arrange for a different time"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-07": {
+  "words": [
+   {
+    "w": "annual leave",
+    "m": "paid holiday from work"
+   },
+   {
+    "w": "in advance",
+    "m": "before the time it is needed"
+   },
+   {
+    "w": "workload",
+    "m": "the amount of work you have to do"
+   },
+   {
+    "w": "deputise",
+    "m": "to do someone's job while they are away"
+   },
+   {
+    "w": "notice",
+    "m": "warning given before something happens"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-08": {
+  "words": [
+   {
+    "w": "unsocial hours",
+    "m": "times when noise disturbs other people, e.g. late at night"
+   },
+   {
+    "w": "partition wall",
+    "m": "a thin wall between two homes"
+   },
+   {
+    "w": "consideration",
+    "m": "thinking about how your actions affect others"
+   },
+   {
+    "w": "amicably",
+    "m": "in a friendly way, without argument"
+   },
+   {
+    "w": "escalate",
+    "m": "to take a problem to a higher authority"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-09": {
+  "words": [
+   {
+    "w": "colleague",
+    "m": "a person you work with"
+   },
+   {
+    "w": "initiative",
+    "m": "the ability to decide and act without being told"
+   },
+   {
+    "w": "aptitude",
+    "m": "a natural ability for something"
+   },
+   {
+    "w": "vouch for",
+    "m": "to say from your own knowledge that someone is reliable"
+   },
+   {
+    "w": "professional development",
+    "m": "training that makes you better at your job"
+   },
+   {
+    "w": "conscientious",
+    "m": "careful and serious about doing work well"
+   },
+   {
+    "w": "without hesitation",
+    "m": "with no doubt at all"
+   },
+   {
+    "w": "asset",
+    "m": "a person or thing that is very useful"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "She is a good worker.",
+    "better": "She is one of the most conscientious people I have worked with."
+   },
+   {
+    "basic": "She would do well on the course.",
+    "better": "I am confident she would get a great deal out of the course."
+   },
+   {
+    "basic": "I recommend her.",
+    "better": "I recommend her without hesitation."
+   }
+  ],
+  "collocations": [
+   "I recommend her without hesitation",
+   "one of the most conscientious",
+   "a real asset to",
+   "I am confident she would",
+   "in the three years I have known",
+   "I should be happy to say more"
+  ]
+ },
+ "wg-10": {
+  "words": [
+   {
+    "w": "tenancy",
+    "m": "the period for which you rent a place"
+   },
+   {
+    "w": "wear and tear",
+    "m": "normal damage from everyday use"
+   },
+   {
+    "w": "deduct",
+    "m": "to take an amount off a total"
+   },
+   {
+    "w": "deposit",
+    "m": "money held as security when you rent"
+   },
+   {
+    "w": "at my own expense",
+    "m": "paid for by me"
+   },
+   {
+    "w": "apologise",
+    "m": "to say you are sorry"
+   },
+   {
+    "w": "disturbance",
+    "m": "noise or trouble that upsets other people"
+   },
+   {
+    "w": "make amends",
+    "m": "to do something to put a wrong right"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Sorry about the noise.",
+    "better": "I am writing to apologise for the disturbance caused by the work on our flat."
+   },
+   {
+    "basic": "It won't happen again.",
+    "better": "I have asked the builders to stop before six, so it will not happen again."
+   },
+   {
+    "basic": "I want to make it up to you.",
+    "better": "I should like to make amends, and have left a small gift at your door."
+   }
+  ],
+  "collocations": [
+   "I am writing to apologise for",
+   "I realise how annoying this must have been",
+   "I can assure you that",
+   "I hope you will accept my apologies",
+   "put this right",
+   "it was never my intention to"
+  ]
+ },
+ "wg-11": {
+  "words": [
+   {
+    "w": "house-sit",
+    "m": "to live in someone's home while they are away"
+   },
+   {
+    "w": "put your mind at rest",
+    "m": "to stop you worrying"
+   },
+   {
+    "w": "go to any trouble",
+    "m": "to make a special effort"
+   },
+   {
+    "w": "token of thanks",
+    "m": "a small gift to say thank you"
+   },
+   {
+    "w": "return the favour",
+    "m": "to help someone who helped you"
+   },
+   {
+    "w": "thoughtful",
+    "m": "kind, and showing you thought about the other person"
+   },
+   {
+    "w": "hospitality",
+    "m": "the kindness of someone who has you to stay"
+   },
+   {
+    "w": "treasure",
+    "m": "to value something very much"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Thanks for the photos.",
+    "better": "Thank you so much for the photos — they brought the whole week back."
+   },
+   {
+    "basic": "Your house was nice.",
+    "better": "You made us feel so at home that we were sorry to leave."
+   },
+   {
+    "basic": "Sorry I didn't write.",
+    "better": "I'm sorry I've taken so long to write; work has been mad since we got back."
+   }
+  ],
+  "collocations": [
+   "thank you so much for",
+   "it was so kind of you to",
+   "I can't tell you how much",
+   "we had a wonderful time",
+   "I'm sorry I've taken so long",
+   "do let me know"
+  ]
+ },
+ "wg-12": {
+  "words": [
+   {
+    "w": "milestone",
+    "m": "an important point, like a 50th birthday"
+   },
+   {
+    "w": "do",
+    "m": "an informal word for a party"
+   },
+   {
+    "w": "RSVP",
+    "m": "please reply to this invitation"
+   },
+   {
+    "w": "catch up",
+    "m": "to talk about what has happened since you last met"
+   },
+   {
+    "w": "the more the merrier",
+    "m": "the more people come, the better"
+   },
+   {
+    "w": "occasion",
+    "m": "a special event"
+   },
+   {
+    "w": "make it",
+    "m": "to be able to come"
+   },
+   {
+    "w": "put you up",
+    "m": "to let you stay at your home"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Please come to my party.",
+    "better": "I'd love you to come — it wouldn't be the same without you."
+   },
+   {
+    "basic": "It is on Saturday.",
+    "better": "It's on Saturday the 14th, from about seven, at my place."
+   },
+   {
+    "basic": "You can sleep at my house.",
+    "better": "We can easily put you up for the night, so don't worry about getting home."
+   }
+  ],
+  "collocations": [
+   "I'd love you to come",
+   "it wouldn't be the same without you",
+   "do say you'll come",
+   "we can put you up",
+   "let me know either way",
+   "any chance you could"
+  ]
+ },
+ "wg-13": {
+  "words": [
+   {
+    "w": "get your bearings",
+    "m": "to work out where everything is"
+   },
+   {
+    "w": "commute",
+    "m": "the journey to and from work"
+   },
+   {
+    "w": "the going rate",
+    "m": "the normal price for something"
+   },
+   {
+    "w": "off the beaten track",
+    "m": "away from the usual tourist places"
+   },
+   {
+    "w": "settle in",
+    "m": "to get used to a new place"
+   },
+   {
+    "w": "worth it",
+    "m": "good enough to be worth the trouble or money"
+   },
+   {
+    "w": "downside",
+    "m": "the bad part of something otherwise good"
+   },
+   {
+    "w": "get the hang of",
+    "m": "to learn how to do something"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Camping is good.",
+    "better": "I think you'd love it — there's nothing like waking up to that much quiet."
+   },
+   {
+    "basic": "But it can be bad too.",
+    "better": "The one downside is the weather; a wet weekend under canvas is no fun at all."
+   },
+   {
+    "basic": "You should take warm clothes.",
+    "better": "If I were you, I'd pack far more warm clothes than you think you'll need."
+   }
+  ],
+  "collocations": [
+   "if I were you, I'd",
+   "the one downside is",
+   "it's well worth",
+   "you'd love",
+   "take my advice",
+   "whatever you do, don't"
+  ]
+ },
+ "wg-14": {
+  "words": [
+   {
+    "w": "clash",
+    "m": "when two events happen at the same time"
+   },
+   {
+    "w": "heartbroken",
+    "m": "extremely sad and disappointed"
+   },
+   {
+    "w": "there in spirit",
+    "m": "thinking of them although you cannot be there"
+   },
+   {
+    "w": "make it up to you",
+    "m": "to do something good later to balance a letdown"
+   },
+   {
+    "w": "toast",
+    "m": "a short speech wishing someone well"
+   },
+   {
+    "w": "apologise",
+    "m": "to say you are sorry"
+   },
+   {
+    "w": "disturbance",
+    "m": "noise or trouble that upsets other people"
+   },
+   {
+    "w": "make amends",
+    "m": "to do something to put a wrong right"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Sorry about the noise.",
+    "better": "I am writing to apologise for the disturbance caused by the work on our flat."
+   },
+   {
+    "basic": "It won't happen again.",
+    "better": "I have asked the builders to stop before six, so it will not happen again."
+   },
+   {
+    "basic": "I want to make it up to you.",
+    "better": "I should like to make amends, and have left a small gift at your door."
+   }
+  ],
+  "collocations": [
+   "I am writing to apologise for",
+   "I realise how annoying this must have been",
+   "I can assure you that",
+   "I hope you will accept my apologies",
+   "put this right",
+   "it was never my intention to"
+  ]
+ },
+ "wg-15": {
+  "words": [
+   {
+    "w": "reliability",
+    "m": "how often a service does what it promises"
+   },
+   {
+    "w": "timetable",
+    "m": "the printed list of times a bus or train runs"
+   },
+   {
+    "w": "rush hour",
+    "m": "the busiest travelling time of day"
+   },
+   {
+    "w": "knock-on effect",
+    "m": "the way one delay causes others"
+   },
+   {
+    "w": "review the route",
+    "m": "to look again at where and when a bus runs"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-16": {
+  "words": [
+   {
+    "w": "organiser",
+    "m": "the person who plans and runs an event"
+   },
+   {
+    "w": "rapport",
+    "m": "an easy, friendly understanding with people"
+   },
+   {
+    "w": "budget",
+    "m": "the money set aside for something"
+   },
+   {
+    "w": "liaise",
+    "m": "to work with others and keep them informed"
+   },
+   {
+    "w": "morale",
+    "m": "how cheerful and willing a group feels"
+   },
+   {
+    "w": "suitable",
+    "m": "right for a particular job or purpose"
+   },
+   {
+    "w": "relevant experience",
+    "m": "experience that is useful for this job"
+   },
+   {
+    "w": "available",
+    "m": "free and able to work at that time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I want this job.",
+    "better": "I should like to apply for the position advertised in Saturday's paper."
+   },
+   {
+    "basic": "I am good with people.",
+    "better": "I have three years' experience of dealing with the public, which I enjoy."
+   },
+   {
+    "basic": "I can work weekends.",
+    "better": "I am available on Saturdays and Sundays, and on weekday evenings after six."
+   }
+  ],
+  "collocations": [
+   "I should like to apply for",
+   "I believe I would be well suited to",
+   "relevant experience",
+   "in my current role",
+   "at your convenience",
+   "I enclose my CV"
+  ]
+ },
+ "wg-17": {
+  "words": [
+   {
+    "w": "congested",
+    "m": "too full of cars to move easily"
+   },
+   {
+    "w": "obstruct",
+    "m": "to block the way"
+   },
+   {
+    "w": "access",
+    "m": "the way in and out"
+   },
+   {
+    "w": "mutual",
+    "m": "shared by both or all sides"
+   },
+   {
+    "w": "rota",
+    "m": "a list showing whose turn it is"
+   },
+   {
+    "w": "improvement",
+    "m": "a change that makes something better"
+   },
+   {
+    "w": "facility",
+    "m": "something provided for people to use"
+   },
+   {
+    "w": "benefit",
+    "m": "to be helped by something"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "The park needs more bins.",
+    "better": "A few more bins along the main path would make a noticeable difference."
+   },
+   {
+    "basic": "People would like it.",
+    "better": "I am certain local families would benefit from such a change."
+   },
+   {
+    "basic": "Please think about it.",
+    "better": "I hope the council will give these suggestions serious consideration."
+   }
+  ],
+  "collocations": [
+   "I should like to suggest that",
+   "would make a noticeable difference",
+   "would benefit from",
+   "give serious consideration to",
+   "many residents feel that",
+   "a simple step would be"
+  ]
+ },
+ "wg-18": {
+  "words": [
+   {
+    "w": "spacious",
+    "m": "having plenty of room"
+   },
+   {
+    "w": "neighbourhood",
+    "m": "the area around where you live"
+   },
+   {
+    "w": "within walking distance",
+    "m": "close enough to walk to"
+   },
+   {
+    "w": "do it up",
+    "m": "to repair and improve a house"
+   },
+   {
+    "w": "housewarming",
+    "m": "a party to celebrate a new home"
+   },
+   {
+    "w": "settle in",
+    "m": "to get used to a new place"
+   },
+   {
+    "w": "come round",
+    "m": "to visit someone's home"
+   },
+   {
+    "w": "ages",
+    "m": "a very long time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I have a new job.",
+    "better": "Guess what — I've finally got that job I told you about!"
+   },
+   {
+    "basic": "The house is nice.",
+    "better": "It's not huge, but it gets the sun all afternoon and there's a proper garden."
+   },
+   {
+    "basic": "Come and see me.",
+    "better": "You must come over and see it — bring the kids and stay the weekend."
+   }
+  ],
+  "collocations": [
+   "guess what",
+   "I couldn't wait to tell you",
+   "it feels like ages since",
+   "you must come over",
+   "write back soon",
+   "give my love to"
+  ]
+ },
+ "wg-19": {
+  "words": [
+   {
+    "w": "unauthorised",
+    "m": "not approved or allowed by you"
+   },
+   {
+    "w": "statement",
+    "m": "the monthly list of what you spent"
+   },
+   {
+    "w": "transaction",
+    "m": "a single payment in or out"
+   },
+   {
+    "w": "dispute",
+    "m": "to formally say an amount is wrong"
+   },
+   {
+    "w": "freeze the account",
+    "m": "to stop any further use of it"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-20": {
+  "words": [
+   {
+    "w": "secondment",
+    "m": "a temporary move to another part of a company"
+   },
+   {
+    "w": "broaden",
+    "m": "to make wider — of experience or knowledge"
+   },
+   {
+    "w": "head office",
+    "m": "the main office of a company"
+   },
+   {
+    "w": "transferable skills",
+    "m": "abilities that are useful in any job"
+   },
+   {
+    "w": "handover",
+    "m": "passing your work to someone else"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-21": {
+  "words": [
+   {
+    "w": "cheque book",
+    "m": "a book of printed forms for paying money"
+   },
+   {
+    "w": "process",
+    "m": "to deal with something officially, step by step"
+   },
+   {
+    "w": "overdue",
+    "m": "later than it should be"
+   },
+   {
+    "w": "assured",
+    "m": "promised firmly"
+   },
+   {
+    "w": "follow up",
+    "m": "to check again after a first attempt"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-22": {
+  "words": [
+   {
+    "w": "specification",
+    "m": "the exact details of what a product does"
+   },
+   {
+    "w": "guarantee",
+    "m": "a promise to repair or replace a faulty item"
+   },
+   {
+    "w": "in stock",
+    "m": "available in the shop now"
+   },
+   {
+    "w": "delivery charge",
+    "m": "what you pay to have it brought to you"
+   },
+   {
+    "w": "energy rating",
+    "m": "how much electricity an appliance uses"
+   },
+   {
+    "w": "enquire",
+    "m": "to ask for information"
+   },
+   {
+    "w": "confirm",
+    "m": "to make certain, in writing"
+   },
+   {
+    "w": "facilities",
+    "m": "the services and equipment a place provides"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "How much is it?",
+    "better": "Could you please let me know the total cost for the two nights?"
+   },
+   {
+    "basic": "What is there to do?",
+    "better": "I should also be grateful for details of any activities in the area."
+   },
+   {
+    "basic": "Write back to me.",
+    "better": "I look forward to receiving your confirmation in due course."
+   }
+  ],
+  "collocations": [
+   "I am writing to enquire about",
+   "could you please let me know",
+   "I should also be grateful for",
+   "in due course",
+   "I look forward to your confirmation",
+   "at your earliest convenience"
+  ]
+ },
+ "wg-23": {
+  "words": [
+   {
+    "w": "hospitality",
+    "m": "the restaurant and hotel industry"
+   },
+   {
+    "w": "silver service",
+    "m": "a formal way of serving food at the table"
+   },
+   {
+    "w": "peak times",
+    "m": "the busiest hours"
+   },
+   {
+    "w": "courteous",
+    "m": "polite and respectful"
+   },
+   {
+    "w": "stamina",
+    "m": "the strength to keep going for a long time"
+   },
+   {
+    "w": "suitable",
+    "m": "right for a particular job or purpose"
+   },
+   {
+    "w": "relevant experience",
+    "m": "experience that is useful for this job"
+   },
+   {
+    "w": "available",
+    "m": "free and able to work at that time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I want this job.",
+    "better": "I should like to apply for the position advertised in Saturday's paper."
+   },
+   {
+    "basic": "I am good with people.",
+    "better": "I have three years' experience of dealing with the public, which I enjoy."
+   },
+   {
+    "basic": "I can work weekends.",
+    "better": "I am available on Saturdays and Sundays, and on weekday evenings after six."
+   }
+  ],
+  "collocations": [
+   "I should like to apply for",
+   "I believe I would be well suited to",
+   "relevant experience",
+   "in my current role",
+   "at your convenience",
+   "I enclose my CV"
+  ]
+ },
+ "wg-24": {
+  "words": [
+   {
+    "w": "baggage reclaim",
+    "m": "where you collect your bags at an airport"
+   },
+   {
+    "w": "reference number",
+    "m": "the number that identifies your case"
+   },
+   {
+    "w": "itinerary",
+    "m": "the plan of your journey"
+   },
+   {
+    "w": "essentials",
+    "m": "the things you cannot manage without"
+   },
+   {
+    "w": "liable",
+    "m": "legally responsible"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-25": {
+  "words": [
+   {
+    "w": "overdrawn",
+    "m": "having taken out more money than you have"
+   },
+   {
+    "w": "in credit",
+    "m": "having money left in the account"
+   },
+   {
+    "w": "charge",
+    "m": "money a bank takes for a service"
+   },
+   {
+    "w": "erroneous",
+    "m": "wrong, made by mistake"
+   },
+   {
+    "w": "waive",
+    "m": "to agree not to charge something"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-26": {
+  "words": [
+   {
+    "w": "renew",
+    "m": "to extend the loan of a book"
+   },
+   {
+    "w": "fine",
+    "m": "money you pay as a penalty"
+   },
+   {
+    "w": "bedridden",
+    "m": "unable to get out of bed because of illness"
+   },
+   {
+    "w": "in person",
+    "m": "going there yourself, not by phone or post"
+   },
+   {
+    "w": "extension",
+    "m": "extra time allowed"
+   },
+   {
+    "w": "circumstances",
+    "m": "the facts of a situation, often outside your control"
+   },
+   {
+    "w": "unforeseen",
+    "m": "not expected, and impossible to plan for"
+   },
+   {
+    "w": "postpone",
+    "m": "to move something to a later date"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I can't start on Monday.",
+    "better": "I regret that, owing to circumstances beyond my control, I shall not be able to start on Monday."
+   },
+   {
+    "basic": "My family had a problem.",
+    "better": "My father was taken into hospital last week and I am needed at home."
+   },
+   {
+    "basic": "I can start later.",
+    "better": "I should be able to begin on the 15th, if that is acceptable to you."
+   }
+  ],
+  "collocations": [
+   "owing to circumstances beyond my control",
+   "I regret to inform you that",
+   "I very much hope that",
+   "if that is acceptable",
+   "I apologise for any inconvenience",
+   "at the earliest opportunity"
+  ]
+ },
+ "wg-27": {
+  "words": [
+   {
+    "w": "withdraw",
+    "m": "to stop taking part in a course"
+   },
+   {
+    "w": "conflict",
+    "m": "when two things cannot both happen"
+   },
+   {
+    "w": "commitment",
+    "m": "something you have promised to do"
+   },
+   {
+    "w": "regrettably",
+    "m": "sadly — a formal way of saying it"
+   },
+   {
+    "w": "resume",
+    "m": "to start again after a break"
+   },
+   {
+    "w": "circumstances",
+    "m": "the facts of a situation, often outside your control"
+   },
+   {
+    "w": "unforeseen",
+    "m": "not expected, and impossible to plan for"
+   },
+   {
+    "w": "postpone",
+    "m": "to move something to a later date"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I can't start on Monday.",
+    "better": "I regret that, owing to circumstances beyond my control, I shall not be able to start on Monday."
+   },
+   {
+    "basic": "My family had a problem.",
+    "better": "My father was taken into hospital last week and I am needed at home."
+   },
+   {
+    "basic": "I can start later.",
+    "better": "I should be able to begin on the 15th, if that is acceptable to you."
+   }
+  ],
+  "collocations": [
+   "owing to circumstances beyond my control",
+   "I regret to inform you that",
+   "I very much hope that",
+   "if that is acceptable",
+   "I apologise for any inconvenience",
+   "at the earliest opportunity"
+  ]
+ },
+ "wg-28": {
+  "words": [
+   {
+    "w": "land a job",
+    "m": "to succeed in getting a job"
+   },
+   {
+    "w": "prospects",
+    "m": "the chances of doing well in the future"
+   },
+   {
+    "w": "probation",
+    "m": "the first months of a job, when you are being watched"
+   },
+   {
+    "w": "relocate",
+    "m": "to move to another place for work"
+   },
+   {
+    "w": "over the moon",
+    "m": "extremely happy"
+   },
+   {
+    "w": "settle in",
+    "m": "to get used to a new place"
+   },
+   {
+    "w": "come round",
+    "m": "to visit someone's home"
+   },
+   {
+    "w": "ages",
+    "m": "a very long time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I have a new job.",
+    "better": "Guess what — I've finally got that job I told you about!"
+   },
+   {
+    "basic": "The house is nice.",
+    "better": "It's not huge, but it gets the sun all afternoon and there's a proper garden."
+   },
+   {
+    "basic": "Come and see me.",
+    "better": "You must come over and see it — bring the kids and stay the weekend."
+   }
+  ],
+  "collocations": [
+   "guess what",
+   "I couldn't wait to tell you",
+   "it feels like ages since",
+   "you must come over",
+   "write back soon",
+   "give my love to"
+  ]
+ },
+ "wg-29": {
+  "words": [
+   {
+    "w": "renovation",
+    "m": "major repair and improvement work"
+   },
+   {
+    "w": "drilling",
+    "m": "making holes with a power tool — very noisy"
+   },
+   {
+    "w": "forewarn",
+    "m": "to tell someone before something happens"
+   },
+   {
+    "w": "unreasonable hour",
+    "m": "a time too early or too late to make noise"
+   },
+   {
+    "w": "bear with",
+    "m": "to be patient with"
+   },
+   {
+    "w": "apologise",
+    "m": "to say you are sorry"
+   },
+   {
+    "w": "disturbance",
+    "m": "noise or trouble that upsets other people"
+   },
+   {
+    "w": "make amends",
+    "m": "to do something to put a wrong right"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Sorry about the noise.",
+    "better": "I am writing to apologise for the disturbance caused by the work on our flat."
+   },
+   {
+    "basic": "It won't happen again.",
+    "better": "I have asked the builders to stop before six, so it will not happen again."
+   },
+   {
+    "basic": "I want to make it up to you.",
+    "better": "I should like to make amends, and have left a small gift at your door."
+   }
+  ],
+  "collocations": [
+   "I am writing to apologise for",
+   "I realise how annoying this must have been",
+   "I can assure you that",
+   "I hope you will accept my apologies",
+   "put this right",
+   "it was never my intention to"
+  ]
+ },
+ "wg-30": {
+  "words": [
+   {
+    "w": "commence",
+    "m": "to begin — a formal word"
+   },
+   {
+    "w": "notice period",
+    "m": "the time you must work before leaving an old job"
+   },
+   {
+    "w": "unavoidable",
+    "m": "impossible to prevent"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble caused to someone else"
+   },
+   {
+    "w": "firm date",
+    "m": "a date that will not change"
+   },
+   {
+    "w": "circumstances",
+    "m": "the facts of a situation, often outside your control"
+   },
+   {
+    "w": "unforeseen",
+    "m": "not expected, and impossible to plan for"
+   },
+   {
+    "w": "postpone",
+    "m": "to move something to a later date"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I can't start on Monday.",
+    "better": "I regret that, owing to circumstances beyond my control, I shall not be able to start on Monday."
+   },
+   {
+    "basic": "My family had a problem.",
+    "better": "My father was taken into hospital last week and I am needed at home."
+   },
+   {
+    "basic": "I can start later.",
+    "better": "I should be able to begin on the 15th, if that is acceptable to you."
+   }
+  ],
+  "collocations": [
+   "owing to circumstances beyond my control",
+   "I regret to inform you that",
+   "I very much hope that",
+   "if that is acceptable",
+   "I apologise for any inconvenience",
+   "at the earliest opportunity"
+  ]
+ },
+ "wg-31": {
+  "words": [
+   {
+    "w": "expansion",
+    "m": "making something bigger"
+   },
+   {
+    "w": "flight path",
+    "m": "the route planes take over the ground"
+   },
+   {
+    "w": "noise pollution",
+    "m": "noise at a level that harms daily life"
+   },
+   {
+    "w": "green belt",
+    "m": "protected open land round a town"
+   },
+   {
+    "w": "consultation",
+    "m": "asking the public before deciding"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-32": {
+  "words": [
+   {
+    "w": "appliance",
+    "m": "a machine used in the home"
+   },
+   {
+    "w": "under warranty",
+    "m": "still covered by the maker's promise to repair"
+   },
+   {
+    "w": "defective",
+    "m": "faulty from the start"
+   },
+   {
+    "w": "fobbed off",
+    "m": "put off with an excuse instead of help"
+   },
+   {
+    "w": "replacement",
+    "m": "a new one given instead"
+   },
+   {
+    "w": "dissatisfied",
+    "m": "not happy with something you paid for"
+   },
+   {
+    "w": "faulty",
+    "m": "not working as it should"
+   },
+   {
+    "w": "inconvenience",
+    "m": "trouble and difficulty caused to you"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I am angry about the service.",
+    "better": "I am writing to express my dissatisfaction with the service I received."
+   },
+   {
+    "basic": "You sent it late.",
+    "better": "The item arrived a full week after the date I was given."
+   },
+   {
+    "basic": "Please fix this.",
+    "better": "I would be grateful if you could resolve this matter within seven days."
+   }
+  ],
+  "collocations": [
+   "express my dissatisfaction",
+   "on several occasions",
+   "fall short of",
+   "a full refund",
+   "resolve the matter",
+   "I trust you will"
+  ]
+ },
+ "wg-33": {
+  "words": [
+   {
+    "w": "policy",
+    "m": "the document setting out what insurance covers"
+   },
+   {
+    "w": "claim",
+    "m": "a formal request for money from an insurer"
+   },
+   {
+    "w": "valuation",
+    "m": "a statement of what something is worth"
+   },
+   {
+    "w": "sentimental value",
+    "m": "worth that comes from feelings, not money"
+   },
+   {
+    "w": "reimburse",
+    "m": "to pay someone back"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-34": {
+  "words": [
+   {
+    "w": "ambience",
+    "m": "the feeling and atmosphere of a place"
+   },
+   {
+    "w": "presentation",
+    "m": "how the food is arranged and looks"
+   },
+   {
+    "w": "seamless",
+    "m": "happening smoothly, with no awkward gaps"
+   },
+   {
+    "w": "accommodate",
+    "m": "to make room for, or to meet a request"
+   },
+   {
+    "w": "word of mouth",
+    "m": "people recommending a place to each other"
+   },
+   {
+    "w": "attentive",
+    "m": "noticing what people need and helping quickly"
+   },
+   {
+    "w": "impeccable",
+    "m": "perfect, with nothing wrong at all"
+   },
+   {
+    "w": "commend",
+    "m": "to praise someone formally"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "The food was nice.",
+    "better": "The food was outstanding — the lamb in particular was cooked to perfection."
+   },
+   {
+    "basic": "The staff were good.",
+    "better": "Your staff were attentive without ever being intrusive."
+   },
+   {
+    "basic": "Tell the staff thank you.",
+    "better": "I should be grateful if you would pass on my thanks to everyone involved."
+   }
+  ],
+  "collocations": [
+   "I should like to commend",
+   "cooked to perfection",
+   "attentive without being intrusive",
+   "a memorable evening",
+   "pass on my thanks",
+   "we shall certainly return"
+  ]
+ },
+ "wg-35": {
+  "words": [
+   {
+    "w": "voluntary",
+    "m": "unpaid, done because you want to"
+   },
+   {
+    "w": "heritage",
+    "m": "the history and culture passed down to us"
+   },
+   {
+    "w": "archive",
+    "m": "a collection of old records kept safely"
+   },
+   {
+    "w": "front of house",
+    "m": "the part of a job dealing with visitors"
+   },
+   {
+    "w": "commit to",
+    "m": "to promise to do regularly"
+   },
+   {
+    "w": "suitable",
+    "m": "right for a particular job or purpose"
+   },
+   {
+    "w": "relevant experience",
+    "m": "experience that is useful for this job"
+   },
+   {
+    "w": "available",
+    "m": "free and able to work at that time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I want this job.",
+    "better": "I should like to apply for the position advertised in Saturday's paper."
+   },
+   {
+    "basic": "I am good with people.",
+    "better": "I have three years' experience of dealing with the public, which I enjoy."
+   },
+   {
+    "basic": "I can work weekends.",
+    "better": "I am available on Saturdays and Sundays, and on weekday evenings after six."
+   }
+  ],
+  "collocations": [
+   "I should like to apply for",
+   "I believe I would be well suited to",
+   "relevant experience",
+   "in my current role",
+   "at your convenience",
+   "I enclose my CV"
+  ]
+ },
+ "wg-36": {
+  "words": [
+   {
+    "w": "native speaker",
+    "m": "someone who grew up speaking a language"
+   },
+   {
+    "w": "immerse",
+    "m": "to surround someone with a language so they learn it"
+   },
+   {
+    "w": "age-appropriate",
+    "m": "suited to how old the children are"
+   },
+   {
+    "w": "live-in",
+    "m": "living in the house where you work"
+   },
+   {
+    "w": "references",
+    "m": "letters from people who can speak for you"
+   },
+   {
+    "w": "suitable",
+    "m": "right for a particular job or purpose"
+   },
+   {
+    "w": "relevant experience",
+    "m": "experience that is useful for this job"
+   },
+   {
+    "w": "available",
+    "m": "free and able to work at that time"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "I want this job.",
+    "better": "I should like to apply for the position advertised in Saturday's paper."
+   },
+   {
+    "basic": "I am good with people.",
+    "better": "I have three years' experience of dealing with the public, which I enjoy."
+   },
+   {
+    "basic": "I can work weekends.",
+    "better": "I am available on Saturdays and Sundays, and on weekday evenings after six."
+   }
+  ],
+  "collocations": [
+   "I should like to apply for",
+   "I believe I would be well suited to",
+   "relevant experience",
+   "in my current role",
+   "at your convenience",
+   "I enclose my CV"
+  ]
+ },
+ "wg-37": {
+  "words": [
+   {
+    "w": "en suite",
+    "m": "with its own bathroom"
+   },
+   {
+    "w": "full board",
+    "m": "all meals included in the price"
+   },
+   {
+    "w": "vacancy",
+    "m": "a free room"
+   },
+   {
+    "w": "sea view",
+    "m": "a room that looks out over the sea"
+   },
+   {
+    "w": "off-peak",
+    "m": "outside the busiest season, and cheaper"
+   },
+   {
+    "w": "enquire",
+    "m": "to ask for information"
+   },
+   {
+    "w": "confirm",
+    "m": "to make certain, in writing"
+   },
+   {
+    "w": "facilities",
+    "m": "the services and equipment a place provides"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "How much is it?",
+    "better": "Could you please let me know the total cost for the two nights?"
+   },
+   {
+    "basic": "What is there to do?",
+    "better": "I should also be grateful for details of any activities in the area."
+   },
+   {
+    "basic": "Write back to me.",
+    "better": "I look forward to receiving your confirmation in due course."
+   }
+  ],
+  "collocations": [
+   "I am writing to enquire about",
+   "could you please let me know",
+   "I should also be grateful for",
+   "in due course",
+   "I look forward to your confirmation",
+   "at your earliest convenience"
+  ]
+ },
+ "wg-38": {
+  "words": [
+   {
+    "w": "time off",
+    "m": "days away from work"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   },
+   {
+    "w": "outstanding",
+    "m": "not yet finished"
+   },
+   {
+    "w": "at short notice",
+    "m": "with very little warning"
+   },
+   {
+    "w": "flexible",
+    "m": "able to change to suit the situation"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-39": {
+  "words": [
+   {
+    "w": "landlord",
+    "m": "the person who owns the place you rent"
+   },
+   {
+    "w": "damp",
+    "m": "unwanted water in walls, which causes mould"
+   },
+   {
+    "w": "boiler",
+    "m": "the machine that heats water and radiators"
+   },
+   {
+    "w": "habitable",
+    "m": "fit and safe to live in"
+   },
+   {
+    "w": "see to it",
+    "m": "to deal with something"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-40": {
+  "words": [
+   {
+    "w": "snapshot",
+    "m": "an informal photograph"
+   },
+   {
+    "w": "made us so welcome",
+    "m": "treated us with great kindness as guests"
+   },
+   {
+    "w": "meant to write",
+    "m": "intended to write but did not"
+   },
+   {
+    "w": "flat out",
+    "m": "extremely busy"
+   },
+   {
+    "w": "spare room",
+    "m": "a bedroom kept for guests"
+   },
+   {
+    "w": "thoughtful",
+    "m": "kind, and showing you thought about the other person"
+   },
+   {
+    "w": "hospitality",
+    "m": "the kindness of someone who has you to stay"
+   },
+   {
+    "w": "treasure",
+    "m": "to value something very much"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Thanks for the photos.",
+    "better": "Thank you so much for the photos — they brought the whole week back."
+   },
+   {
+    "basic": "Your house was nice.",
+    "better": "You made us feel so at home that we were sorry to leave."
+   },
+   {
+    "basic": "Sorry I didn't write.",
+    "better": "I'm sorry I've taken so long to write; work has been mad since we got back."
+   }
+  ],
+  "collocations": [
+   "thank you so much for",
+   "it was so kind of you to",
+   "I can't tell you how much",
+   "we had a wonderful time",
+   "I'm sorry I've taken so long",
+   "do let me know"
+  ]
+ },
+ "wg-41": {
+  "words": [
+   {
+    "w": "term time",
+    "m": "the weeks when classes are running"
+   },
+   {
+    "w": "casual work",
+    "m": "a job with no fixed hours"
+   },
+   {
+    "w": "living costs",
+    "m": "what it costs you to live each month"
+   },
+   {
+    "w": "put in a word",
+    "m": "to speak to someone on your behalf"
+   },
+   {
+    "w": "keep an eye out",
+    "m": "to watch for something useful"
+   },
+   {
+    "w": "grateful",
+    "m": "thankful — used to ask politely"
+   },
+   {
+    "w": "arrange",
+    "m": "to organise something so it happens"
+   },
+   {
+    "w": "cover",
+    "m": "to do someone's work while they are away"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Can I have two weeks off?",
+    "better": "I am writing to ask whether it would be possible to take two weeks' leave."
+   },
+   {
+    "basic": "I need it because of my family.",
+    "better": "My sister is getting married, and I am expected to be there for the week."
+   },
+   {
+    "basic": "Someone can do my work.",
+    "better": "Ravinder has kindly agreed to cover my duties while I am away."
+   }
+  ],
+  "collocations": [
+   "I would be grateful if",
+   "I wonder whether it might be possible to",
+   "at your earliest convenience",
+   "I would appreciate it if",
+   "hand over my work",
+   "I do hope this is acceptable"
+  ]
+ },
+ "wg-42": {
+  "words": [
+   {
+    "w": "pitch a tent",
+    "m": "to put up a tent"
+   },
+   {
+    "w": "site",
+    "m": "the field where campers stay"
+   },
+   {
+    "w": "kit",
+    "m": "the equipment you need"
+   },
+   {
+    "w": "the elements",
+    "m": "the weather, especially bad weather"
+   },
+   {
+    "w": "roughing it",
+    "m": "living without normal comforts"
+   },
+   {
+    "w": "worth it",
+    "m": "good enough to be worth the trouble or money"
+   },
+   {
+    "w": "downside",
+    "m": "the bad part of something otherwise good"
+   },
+   {
+    "w": "get the hang of",
+    "m": "to learn how to do something"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Camping is good.",
+    "better": "I think you'd love it — there's nothing like waking up to that much quiet."
+   },
+   {
+    "basic": "But it can be bad too.",
+    "better": "The one downside is the weather; a wet weekend under canvas is no fun at all."
+   },
+   {
+    "basic": "You should take warm clothes.",
+    "better": "If I were you, I'd pack far more warm clothes than you think you'll need."
+   }
+  ],
+  "collocations": [
+   "if I were you, I'd",
+   "the one downside is",
+   "it's well worth",
+   "you'd love",
+   "take my advice",
+   "whatever you do, don't"
+  ]
+ },
+ "wg-43": {
+  "words": [
+   {
+    "w": "module",
+    "m": "one unit of a university course"
+   },
+   {
+    "w": "tutor",
+    "m": "the teacher who guides your work"
+   },
+   {
+    "w": "workload",
+    "m": "how much study there is to do"
+   },
+   {
+    "w": "personal statement",
+    "m": "the essay you write on a university application"
+   },
+   {
+    "w": "open day",
+    "m": "a day when a university shows visitors round"
+   },
+   {
+    "w": "worth it",
+    "m": "good enough to be worth the trouble or money"
+   },
+   {
+    "w": "downside",
+    "m": "the bad part of something otherwise good"
+   },
+   {
+    "w": "get the hang of",
+    "m": "to learn how to do something"
+   }
+  ],
+  "upgrades": [
+   {
+    "basic": "Camping is good.",
+    "better": "I think you'd love it — there's nothing like waking up to that much quiet."
+   },
+   {
+    "basic": "But it can be bad too.",
+    "better": "The one downside is the weather; a wet weekend under canvas is no fun at all."
+   },
+   {
+    "basic": "You should take warm clothes.",
+    "better": "If I were you, I'd pack far more warm clothes than you think you'll need."
+   }
+  ],
+  "collocations": [
+   "if I were you, I'd",
+   "the one downside is",
+   "it's well worth",
+   "you'd love",
+   "take my advice",
+   "whatever you do, don't"
+  ]
+ }
+}
