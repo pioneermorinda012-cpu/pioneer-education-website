@@ -93,7 +93,7 @@ async function main() {
      * al-/ar-/gl-/gr- prefixes still understood. */
     const m = id.match(/^(?:([ag])([lr])-|.*?([lr])\d+$)/);
     const letter = m ? (m[3] ?? m[2]) : null;
-    const track = m && m[1] ? m[1] : (/^gt/.test(id) ? "g" : "a");
+    const track = m && m[1] ? m[1] : (/^(?:gt|pgr)/.test(id) ? "g" : "a");   // pgr = Pioneer GT Reading
     const skill = letter ? SKILLS[`${track}${letter}`] : null;
     if (!skill) {
       rejected.push(`${f} — could not tell if this is reading or listening. ` +

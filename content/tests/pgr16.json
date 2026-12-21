@@ -1,1 +1,655 @@
-{"id":"pgr16","name":"General Training Reading 16","mode":"reading","blurb":"5 texts · 40 questions · 60 minutes","minutes":60,"total":40,"bandsReading":[[40,9],[39,8.5],[37,8],[36,7.5],[34,7],[32,6.5],[30,6],[27,5.5],[23,5],[19,4.5],[15,4],[12,3.5],[9,3],[6,2.5],[0,2]],"rules":["You have 60 minutes for all three sections and 40 questions.","Section 1 is everyday texts, Section 2 is work and training, Section 3 is one long text.","Read the instructions above each group carefully — the word limit changes.","Spelling counts. Capital letters and punctuation do not.","Answer all 40 questions. There is no penalty for a wrong answer."],"catalogue":{"set":"Pioneer General Training","label":"General Training Reading 16","order":16,"id":"pgr16","skill":"AR","skillLabel":"Academic Reading"},"sections":[{"label":"Section 1 · Text 1","qs":[1,2,3,4,5,6,7,8],"passage":{"title":"The Guardian newspaper's travel photography competition","paras":[{"t":"The photo competition is back, giving you another chance to win an incredible trip to Swedish Lapland."},{"t":"Do you have a camera and love travelling? If so, our annual photography competition run by the Travel section of The Guardian is for you. It's an opportunity for you to capture the essence of the journeys you make, whether far afield or close to home, and for us to showcase your work online. The winner of each month's competition will also see their shot mounted and displayed in the end-of-year exhibition for the public at The Guardian's offices in London. Once the exhibition is finished, each monthly winner will receive a framed copy of their shot to place with pride on their own wall."},{"t":"There will be a different theme for each month. Members of The Guardian travel writing team, and photographer Michael Ryan of Fotovue.com will judge the monthly entries and the overall winner."},{"t":"To enter you must be living in the UK from the time you submit your entry into the competition to the time you are selected as a winner. The competition is open to all photographers (both amateur and professional)."},{"t":"The overall winner (chosen from the 12 monthly winners) will go on an amazing four night trip to Swedish Lapland. The host for this specialist holiday is Fredrik Broman, who has been a nature photographer for 21 years. Fredrik will assist the winner and other participants in photographing a wide variety of winter subjects."},{"t":"Each day has a specific focus. The trip includes winter light photography workshops, an image editing workshop, a night photography course, and an action photography workshop."},{"t":"Included in the prize: return flights from the UK, four nights' accommodation with full board, cold weather clothing for the duration of the trip – thermal overalls, winter boots, gloves, hats and woollen socks – fully qualified wilderness guides, and instructors."},{"t":"The overall winner will be required to write a report of the trip, and take accompanying photographs, which will be printed in the Travel section of The Guardian at a later date. The Guardian reserves the right, however, to modify your report and photos as necessary. Your name will of course appear with the article and photos."}]},"groups":[{"title":"Questions 1–8","instr":"Do the following statements agree with the information given in the text? Write <b>TRUE</b> if the statement agrees with the information, <b>FALSE</b> if the statement contradicts the information, or <b>NOT GIVEN</b> if there is no information on this.","opts":[{"l":"TRUE","t":"TRUE"},{"l":"FALSE","t":"FALSE"},{"l":"NOT GIVEN","t":"NOT GIVEN"}],"questions":[{"n":1,"stem":"This is the first year that The Guardian has run a travel photography competition."},{"n":2,"stem":"Any photograph for the competition must have been taken on an overseas trip."},{"n":3,"stem":"The end-of-year exhibition in London is free for the public to attend."},{"n":4,"stem":"The judging panel is made up of a group of journalists and a professional photographer."},{"n":5,"stem":"The trip to Swedish Lapland will only be offered to one winner."},{"n":6,"stem":"Every activity on the trip is focused on improving photography techniques."},{"n":7,"stem":"Anyone going on the trip may take some of the cold weather clothing home at the end of the trip."},{"n":8,"stem":"Articles written about the trip may be changed before being published."}]}]},{"label":"Section 1 · Text 2","qs":[9,10,11,12,13,14],"passage":{"title":"Running headphones","paras":[{"t":"Listening to music on headphones makes running and even working out at the gym much more enjoyable. Here are some alternatives to choose from."},{"l":"A","t":"Plantronics Backbeat Fit.  These headphones are really tough so you don't need to worry about just throwing them into your bag before or after a workout. As well as providing reasonably clear sound they will also last a remarkable eight hours on a single charge."},{"l":"B","t":"Sennheiser CX685 Sports.  These headphones are impressively practical. Designed to fit firmly in your ear, however energetic you are, they're tight without being uncomfortable, and have a handy remote and a mic for phone calls. They will also resist some water being spilt on them."},{"l":"C","t":"Nokia WH-510 Coloud Pop.  These stylish headphones have fantastic bass, giving you a bit of extra oomph when you run. They also have a tangle-free cable which avoids any time-consuming messing about before you set off on your run."},{"l":"D","t":"Sony NWZ-W273S.  It's hard to imagine using any other headphones once you've tried these. As well as being wireless and waterproof at a depth of 2m, they even have a built-in MP3 player that can hold up to 1,000 songs. A charge provides up to an hour of playback."},{"l":"E","t":"Betron B7505.  If you're on a tight budget, it can always feel risky buying a bottom of the market pair of headphones, but with these you needn't worry. Not only do they provide fair sound quality, they also come with a pouch to keep them in."},{"l":"F","t":"Happy Plugs.  The sound quality on these is decent, although you're probably not going to be hugely impressed. They also come with a handy remote built into the cable to skip and pause songs with while you work out."},{"l":"G","t":"Powerbeats 2.  If money is not an issue, then these are definitely worth considering. They make everything sound so crisp and they're so light and comfortable that it's easy to forget that you're even wearing them."}]},"groups":[{"title":"Questions 9–14","instr":"Look at the seven reviews of headphones, <b>A–G</b>. For which headphones are the following statements true? Write the correct letter, <b>A–G</b>. <b>NB</b> You may use any letter more than once.","opts":[{"l":"A","t":"A"},{"l":"B","t":"B"},{"l":"C","t":"C"},{"l":"D","t":"D"},{"l":"E","t":"E"},{"l":"F","t":"F"},{"l":"G","t":"G"}],"questions":[{"n":9,"stem":"These headphones would suit someone who doesn't mind spending a lot to get good quality."},{"n":10,"stem":"The battery on these headphones has a surprisingly long life."},{"n":11,"stem":"It is possible to keep in contact with other people while using these headphones."},{"n":12,"stem":"Although these headphones are cheaper than most, music sounds quite good through them."},{"n":13,"stem":"These headphones are very strong and do not require gentle handling."},{"n":14,"stem":"These headphones allow users to move around their playlist of music easily while they are exercising."}]}]},{"label":"Section 2 · Text 1","qs":[15,16,17,18,19,20,21],"passage":{"title":"A case study of a risk assessment for general office cleaning","paras":[{"t":"A commercial cleaning service took on a new contract to clean an office complex. Before sending cleaning staff to the offices, the manager of the cleaning service carried out a risk assessment using guidance provided by the Health and Safety Executive (HSE)."},{"t":"To identify the hazards, the cleaning service manager visited the office complex and walked through the areas where cleaning staff would be working, noting things that might pose potential risks. Following this, he consulted the health and safety representatives of the cleaning service about these risks, taking into account the needs of any particular staff members, such as whether they were pregnant or aged under 18."},{"t":"In order to gather further information, he then had a meeting with the client company during which a number of issues were discussed. These included the client company's own standard of housekeeping, such as the immediate clearing up of spills and keeping walkways clear, as well as the action to be taken if a fire broke out."},{"t":"He also established what facilities and equipment would be available to the cleaners, including the amount of storage space available, as well as the availability of sinks and taps, etc. and agreed on a method of reporting near-miss accidents and risks discovered by cleaners (e.g. damaged floor tiles)."},{"t":"Following the meeting, the manager created a risk assessment document. He wrote down who could be harmed by each risk or hazard identified and in what way, and he then described what controls, if any, were in existence to manage these hazards. The manager then compared these to the good practice guidance set out on the HSE's website and identified any areas where improvement was needed."},{"t":"The manager discussed the findings with the cleaning staff, making sure they understood the risks of the job and how these risks would be monitored. One cleaner, whose first language was not English, had difficulty understanding this, so the manager arranged for translation to be done by a bilingual cleaner from another team."},{"t":"Finally, to ensure that all the cleaning staff had access to a copy of the risk assessment, the manager pinned a copy in the cupboard where cleaning equipment was kept."}]},"groups":[{"title":"Questions 15–21","instr":"Complete the flow-chart below. Choose <b>ONE WORD ONLY</b> from the text for each answer.<br><b>Stages followed by manager in carrying out risk assessment</b>","table":[["He visited the offices to be cleaned and noted potential risks."],["↓"],["He talked to health and safety {{15}} about the risks."],["↓"],["At a meeting, he talked to the client company about the policy of the company regarding {{16}} (e.g. clear walkways); procedures to be followed in case of a {{17}}; facilities available to cleaners (e.g. space available for {{18}}); a way of {{19}} risks and hazards."],["↓"],["He created a risk assessment document identifying existing controls of risks and hazards."],["↓"],["He compared these to information that the HSE provided on its {{20}}."],["↓"],["He displayed a copy of the risk assessment inside a {{21}} available to all cleaning staff."]]}]},{"label":"Section 2 · Text 2","qs":[22,23,24,25,26,27],"passage":{"title":"Preparing for a virtual job interview","paras":[{"t":"Businesses are always looking for new ways to increase efficiency and profits. For example, organisations often reduce costs by conducting virtual job interviews. The video or Skype interview benefits both interviewer and interviewee, especially when an applicant would otherwise need to travel far. Despite the convenience though, it poses unique challenges."},{"t":"How a virtual interview is the same.  The typical interview process usually entails multiple steps. First, there is screening, lasting about thirty minutes. Its purpose is to ensure candidates have the basic requirements. In the second interview, they're assessed for their technical skills and on whether they would fit the organisation."},{"t":"Virtual interviews follow the same steps so you'll need to focus on the same core topics. Identify what the critical topics are based on the job description and prepare to talk about them. If you can, gather inside information so you can impress interviewers with your knowledge."},{"t":"How a virtual interview is different.  Normally you travel somewhere for an interview. One advantage of that is that you aren't responsible for the place, whereas in a virtual interview you must ensure you have an appropriate location and appropriate equipment."},{"t":"Modern technology is great when it works, but a pain when it doesn't. So, it's wise to check you can operate your webcam, especially if you don't use it often. Test the headset too and find out how intelligible your voice sounds."},{"t":"It's also wise to establish what software the interviewer is going to work with and give it a trial run."},{"t":"Probably the biggest problem in a virtual interview is what the camera can see. You want the interviewer to see you as a professional. Having a messy or cluttered room behind you won't help you achieve this image – a clear white background is usually a safe bet."},{"t":"The most important part of your preparation is to run through everything first as best you can. Have a friend conduct a rehearsal with you before the big day. This will help you know how to behave in front of the camera."},{"t":"All things considered, though, virtual interviews should be treated like any other type of interview. Being at home requires as much preparation as a traditional interview. If you follow the steps mentioned above, you have every chance of getting the job you want. Good luck!"}]},"groups":[{"title":"Questions 22–27","instr":"Complete the sentences below. Choose <b>ONE WORD ONLY</b> from the text for each answer.","lines":["Some companies prefer to interview job applicants digitally because of lower {{22}}.","As with the standard recruitment process, virtual recruitment opens with {{23}}.","Applicants should read any details about the advertised post carefully and pick out important {{24}} which they can discuss if necessary.","It is a good idea for applicants to check if they can be clearly understood when they use a {{25}}.","Applicants may not be familiar with the {{26}} that the person conducting the interview will use, so they should try it out.","It is very useful to go through a {{27}} of the interview, with someone playing the part of the interviewer."]}]},{"label":"Section 3","qs":[28,29,30,31,32,33,34,35,36,37,38,39,40],"passage":{"title":"Tuning up your leadership skills","paras":[{"t":"Does jazz music offer lessons for today's leaders?"},{"l":"A","t":"Ever since management expert Peter Drucker compared the job of Chief Executive Officer to that of an orchestra conductor, the business world has been exploring comparisons and inspirations from the world of music. Now Warwick Business School Professors Deniz Ucbasaran and Andy Lockett are hitting all the right notes with their study of famous jazz musicians, Leading Entrepreneurial Teams: Insights From Jazz, providing some essential insights for entrepreneurial team leaders.  Ucbasaran and Lockett (together with Durham Business School Professor Michael Humphries) chose jazz for a number of reasons. For a start, jazz bands are synonymous with creativity, improvisation and innovation, all essential ingredients for entrepreneurship. Jazz groups and their members often operate in uncertain and dynamic environments, characterised by rapid change. Yet through collective endeavour many jazz bands find their own structure and harmony and become profitable enterprises – both creatively and commercially."},{"l":"B","t":"The authors decided to focus on three of the best known names in jazz – Duke Ellington, Miles Davis and Art Blakey. American composer Duke Ellington was a pioneering jazz orchestra leader from the 1920s through to the 1970s. Trumpet player Miles Davis was instrumental in the development of a number of new jazz styles, including bebop and jazz fusion. Jazz drummer Arthur 'Art' Blakey became famous as the leader of his band the Jazz Messengers.  The research focused on the way that these jazz greats created and ran their musical enterprises. In particular, Ucbasaran and Lockett focused on three specific areas of leadership activity: team formation, team coordination and team turnover.  There were strong similarities in the processes the band leaders used to assemble their diverse teams of talent. In particular, they looked for musicians with a different sound or way of playing, one that was unique to that band member and would improve the overall sound of the band. That feature was as much bound up with the personality of the individual musician as it was to do with their technical proficiency."},{"l":"C","t":"But disparate teams, many different personalities, and high levels of creativity are a recipe for group conflict. And, sure enough, there was plenty of dysfunctional conflict and disruptive clashes of egos and personalities evident in the jazz ensembles.  Traditional team leadership theory suggests that to get the best team performance the leader should foster conflict that is productive in its effects, while minimising destructive conflict. But this is difficult when the sources of productive and destructive conflict are the same; that is, differences in personality and thinking. So how do leaders deal with destructive conflict? It didn't seem to bother the likes of Ellington, Davis and Blakey.  Their attitude was 'the music comes first'. The moments of musical genius when everything came together excused minor problems such as if individuals occasionally turned up late for practice, or stepped out of a performance for a quick snack."},{"l":"D","t":"Teams must coordinate their behaviour and action to achieve an outcome. The team leader can assume a number of different roles when helping the team achieve its objectives. Some leaders are very directive, detailing what tasks they want team members to perform, and how they want them to go about those tasks.  But that was not the approach Ellington, Davis and Blakey adopted. Instead, these leaders acted more as facilitators, empowering the musicians to collectively coordinate their behaviour and action to produce the desired outcome. As Ucbasaran and Lockett note, Miles Davis discouraged band members from rehearsing in case it led to musical cliches from over-practice. Similarly, he often asked his musicians to play a piece in an unusual key, so they did not rely on learned fingering patterns. The performers were not left entirely to their own devices though. All three leaders created a general framework within which team members could work, providing guidance but also the freedom to explore, express and make mistakes."},{"l":"E","t":"The third aspect of leadership behaviour that Ucbasaran and her colleagues looked at was managing team turnover – people joining and leaving the team. In the jazz ensembles studied, musicians joined and left on a regular basis. Yet the high turnover of team members, despite the resulting loss of knowledge and skills, was seen in a positive light. That was partly because of the advantages of getting a fresh shot of knowledge, ideas and creativity when new members joined.  A common reason for the jazz musicians leaving was that they felt sufficiently qualified to go and run another band. The three band leaders were understanding about this, particularly as it was a process they had also been through. In some cases, in particular with Art Blakey, they actively encouraged and coached team members to become leaders. As the jazz icons Ellington, Davis and Blakey would no doubt agree, there is no magic score that if followed note by note will make you a great leader of creative talent. However, take an entrepreneur, a few cues from the aforementioned jazz trio, mix in a little improvisation, and you are more likely to hear the sweet sound of success. As Louis Armstrong once sang: 'Now that's jazz'."}]},"groups":[{"title":"Questions 28–33","instr":"The text has five sections, <b>A–E</b>. Which section contains the following information? Write the correct letter, <b>A–E</b>. <b>NB</b> You may choose any letter more than once.","opts":[{"l":"A","t":"A"},{"l":"B","t":"B"},{"l":"C","t":"C"},{"l":"D","t":"D"},{"l":"E","t":"E"}],"questions":[{"n":28,"stem":"a summary of the different aspects of leadership that are covered in the study"},{"n":29,"stem":"a description of how band leaders sometimes passed on their leadership skills to others"},{"n":30,"stem":"a summary of the backgrounds of the band leaders chosen for the study"},{"n":31,"stem":"examples of ways in which one band leader encouraged his musicians to be more creative"},{"n":32,"stem":"an overview of the main similarities between the work of business people and jazz musicians"},{"n":33,"stem":"a description of two contrasting ways of leading a team"}]},{"title":"Questions 34–36","instr":"Do the following statements agree with the information given in the text? Write <b>TRUE</b> if the statement agrees with the information, <b>FALSE</b> if the statement contradicts the information, or <b>NOT GIVEN</b> if there is no information on this.","opts":[{"l":"TRUE","t":"TRUE"},{"l":"FALSE","t":"FALSE"},{"l":"NOT GIVEN","t":"NOT GIVEN"}],"questions":[{"n":34,"stem":"The study by Ucbasaran and Lockett was the first to compare the worlds of music and business."},{"n":35,"stem":"One reason why jazz musicians were chosen for the research is because the setting in which they work is unpredictable."},{"n":36,"stem":"The researchers decided to cover only certain aspects of leadership."}]},{"title":"Questions 37–40","instr":"Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.","questions":[{"n":37,"stem":"When assembling their teams, the band leaders all prioritised players","opts":[{"l":"A","t":"who had special technical skill."},{"l":"B","t":"who were used to working independently."},{"l":"C","t":"who had an individual style of their own."},{"l":"D","t":"who would get on well with other band members."}]},{"n":38,"stem":"What obstacle might jazz leaders face in reducing destructive conflict among team members?","opts":[{"l":"A","t":"They may also reduce productive conflict in the process."},{"l":"B","t":"Their team members tend to have especially strong personalities."},{"l":"C","t":"They are unaware of the theory concerning different types of conflict."},{"l":"D","t":"Their team members may be unwilling to cooperate in reducing this."}]},{"n":39,"stem":"What approach to group coordination was shared by Ellington, Davis and Blakey?","opts":[{"l":"A","t":"They allowed musicians to be creative within certain agreed limits."},{"l":"B","t":"They increased opportunities for success and reduced chances of failure."},{"l":"C","t":"They provided a structure within which musicians could express themselves."},{"l":"D","t":"They coordinated the work of their teams so each member contributed equally."}]},{"n":40,"stem":"Ucbasaran and her colleagues found that the high turnover of members in jazz bands","opts":[{"l":"A","t":"was eventually reduced by the policies of the band leaders."},{"l":"B","t":"was welcomed by band leaders for the benefits it brought."},{"l":"C","t":"was due to a shortage of effective band leaders."},{"l":"D","t":"was a feature of the growing popularity of jazz."}]}]}]}],"mediaUrls":{}}
+{
+ "id": "pgr16",
+ "name": "General Training Reading 16",
+ "mode": "reading",
+ "blurb": "5 texts · 40 questions · 60 minutes",
+ "minutes": 60,
+ "total": 40,
+ "bandsReading": [
+  [
+   40,
+   9
+  ],
+  [
+   39,
+   8.5
+  ],
+  [
+   37,
+   8
+  ],
+  [
+   36,
+   7.5
+  ],
+  [
+   34,
+   7
+  ],
+  [
+   32,
+   6.5
+  ],
+  [
+   30,
+   6
+  ],
+  [
+   27,
+   5.5
+  ],
+  [
+   23,
+   5
+  ],
+  [
+   19,
+   4.5
+  ],
+  [
+   15,
+   4
+  ],
+  [
+   12,
+   3.5
+  ],
+  [
+   9,
+   3
+  ],
+  [
+   6,
+   2.5
+  ],
+  [
+   0,
+   2
+  ]
+ ],
+ "rules": [
+  "You have 60 minutes for all three sections and 40 questions.",
+  "Section 1 is everyday texts, Section 2 is work and training, Section 3 is one long text.",
+  "Read the instructions above each group carefully — the word limit changes.",
+  "Spelling counts. Capital letters and punctuation do not.",
+  "Answer all 40 questions. There is no penalty for a wrong answer."
+ ],
+ "catalogue": {
+  "set": "Pioneer General Training",
+  "label": "General Training Reading 16",
+  "order": 16,
+  "id": "pgr16",
+  "skill": "GR",
+  "skillLabel": "General Training Reading"
+ },
+ "sections": [
+  {
+   "label": "Section 1 · Text 1",
+   "qs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "passage": {
+    "title": "The Guardian newspaper's travel photography competition",
+    "paras": [
+     {
+      "t": "The photo competition is back, giving you another chance to win an incredible trip to Swedish Lapland."
+     },
+     {
+      "t": "Do you have a camera and love travelling? If so, our annual photography competition run by the Travel section of The Guardian is for you. It's an opportunity for you to capture the essence of the journeys you make, whether far afield or close to home, and for us to showcase your work online. The winner of each month's competition will also see their shot mounted and displayed in the end-of-year exhibition for the public at The Guardian's offices in London. Once the exhibition is finished, each monthly winner will receive a framed copy of their shot to place with pride on their own wall."
+     },
+     {
+      "t": "There will be a different theme for each month. Members of The Guardian travel writing team, and photographer Michael Ryan of Fotovue.com will judge the monthly entries and the overall winner."
+     },
+     {
+      "t": "To enter you must be living in the UK from the time you submit your entry into the competition to the time you are selected as a winner. The competition is open to all photographers (both amateur and professional)."
+     },
+     {
+      "t": "The overall winner (chosen from the 12 monthly winners) will go on an amazing four night trip to Swedish Lapland. The host for this specialist holiday is Fredrik Broman, who has been a nature photographer for 21 years. Fredrik will assist the winner and other participants in photographing a wide variety of winter subjects."
+     },
+     {
+      "t": "Each day has a specific focus. The trip includes winter light photography workshops, an image editing workshop, a night photography course, and an action photography workshop."
+     },
+     {
+      "t": "Included in the prize: return flights from the UK, four nights' accommodation with full board, cold weather clothing for the duration of the trip – thermal overalls, winter boots, gloves, hats and woollen socks – fully qualified wilderness guides, and instructors."
+     },
+     {
+      "t": "The overall winner will be required to write a report of the trip, and take accompanying photographs, which will be printed in the Travel section of The Guardian at a later date. The Guardian reserves the right, however, to modify your report and photos as necessary. Your name will of course appear with the article and photos."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 1–8",
+     "instr": "Do the following statements agree with the information given in the text? Write <b>TRUE</b> if the statement agrees with the information, <b>FALSE</b> if the statement contradicts the information, or <b>NOT GIVEN</b> if there is no information on this.",
+     "opts": [
+      {
+       "l": "TRUE",
+       "t": "TRUE"
+      },
+      {
+       "l": "FALSE",
+       "t": "FALSE"
+      },
+      {
+       "l": "NOT GIVEN",
+       "t": "NOT GIVEN"
+      }
+     ],
+     "questions": [
+      {
+       "n": 1,
+       "stem": "This is the first year that The Guardian has run a travel photography competition."
+      },
+      {
+       "n": 2,
+       "stem": "Any photograph for the competition must have been taken on an overseas trip."
+      },
+      {
+       "n": 3,
+       "stem": "The end-of-year exhibition in London is free for the public to attend."
+      },
+      {
+       "n": 4,
+       "stem": "The judging panel is made up of a group of journalists and a professional photographer."
+      },
+      {
+       "n": 5,
+       "stem": "The trip to Swedish Lapland will only be offered to one winner."
+      },
+      {
+       "n": 6,
+       "stem": "Every activity on the trip is focused on improving photography techniques."
+      },
+      {
+       "n": 7,
+       "stem": "Anyone going on the trip may take some of the cold weather clothing home at the end of the trip."
+      },
+      {
+       "n": 8,
+       "stem": "Articles written about the trip may be changed before being published."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 1 · Text 2",
+   "qs": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "passage": {
+    "title": "Running headphones",
+    "paras": [
+     {
+      "t": "Listening to music on headphones makes running and even working out at the gym much more enjoyable. Here are some alternatives to choose from."
+     },
+     {
+      "l": "A",
+      "t": "Plantronics Backbeat Fit.  These headphones are really tough so you don't need to worry about just throwing them into your bag before or after a workout. As well as providing reasonably clear sound they will also last a remarkable eight hours on a single charge."
+     },
+     {
+      "l": "B",
+      "t": "Sennheiser CX685 Sports.  These headphones are impressively practical. Designed to fit firmly in your ear, however energetic you are, they're tight without being uncomfortable, and have a handy remote and a mic for phone calls. They will also resist some water being spilt on them."
+     },
+     {
+      "l": "C",
+      "t": "Nokia WH-510 Coloud Pop.  These stylish headphones have fantastic bass, giving you a bit of extra oomph when you run. They also have a tangle-free cable which avoids any time-consuming messing about before you set off on your run."
+     },
+     {
+      "l": "D",
+      "t": "Sony NWZ-W273S.  It's hard to imagine using any other headphones once you've tried these. As well as being wireless and waterproof at a depth of 2m, they even have a built-in MP3 player that can hold up to 1,000 songs. A charge provides up to an hour of playback."
+     },
+     {
+      "l": "E",
+      "t": "Betron B7505.  If you're on a tight budget, it can always feel risky buying a bottom of the market pair of headphones, but with these you needn't worry. Not only do they provide fair sound quality, they also come with a pouch to keep them in."
+     },
+     {
+      "l": "F",
+      "t": "Happy Plugs.  The sound quality on these is decent, although you're probably not going to be hugely impressed. They also come with a handy remote built into the cable to skip and pause songs with while you work out."
+     },
+     {
+      "l": "G",
+      "t": "Powerbeats 2.  If money is not an issue, then these are definitely worth considering. They make everything sound so crisp and they're so light and comfortable that it's easy to forget that you're even wearing them."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 9–14",
+     "instr": "Look at the seven reviews of headphones, <b>A–G</b>. For which headphones are the following statements true? Write the correct letter, <b>A–G</b>. <b>NB</b> You may use any letter more than once.",
+     "opts": [
+      {
+       "l": "A",
+       "t": "A"
+      },
+      {
+       "l": "B",
+       "t": "B"
+      },
+      {
+       "l": "C",
+       "t": "C"
+      },
+      {
+       "l": "D",
+       "t": "D"
+      },
+      {
+       "l": "E",
+       "t": "E"
+      },
+      {
+       "l": "F",
+       "t": "F"
+      },
+      {
+       "l": "G",
+       "t": "G"
+      }
+     ],
+     "questions": [
+      {
+       "n": 9,
+       "stem": "These headphones would suit someone who doesn't mind spending a lot to get good quality."
+      },
+      {
+       "n": 10,
+       "stem": "The battery on these headphones has a surprisingly long life."
+      },
+      {
+       "n": 11,
+       "stem": "It is possible to keep in contact with other people while using these headphones."
+      },
+      {
+       "n": 12,
+       "stem": "Although these headphones are cheaper than most, music sounds quite good through them."
+      },
+      {
+       "n": 13,
+       "stem": "These headphones are very strong and do not require gentle handling."
+      },
+      {
+       "n": 14,
+       "stem": "These headphones allow users to move around their playlist of music easily while they are exercising."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 2 · Text 1",
+   "qs": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "passage": {
+    "title": "A case study of a risk assessment for general office cleaning",
+    "paras": [
+     {
+      "t": "A commercial cleaning service took on a new contract to clean an office complex. Before sending cleaning staff to the offices, the manager of the cleaning service carried out a risk assessment using guidance provided by the Health and Safety Executive (HSE)."
+     },
+     {
+      "t": "To identify the hazards, the cleaning service manager visited the office complex and walked through the areas where cleaning staff would be working, noting things that might pose potential risks. Following this, he consulted the health and safety representatives of the cleaning service about these risks, taking into account the needs of any particular staff members, such as whether they were pregnant or aged under 18."
+     },
+     {
+      "t": "In order to gather further information, he then had a meeting with the client company during which a number of issues were discussed. These included the client company's own standard of housekeeping, such as the immediate clearing up of spills and keeping walkways clear, as well as the action to be taken if a fire broke out."
+     },
+     {
+      "t": "He also established what facilities and equipment would be available to the cleaners, including the amount of storage space available, as well as the availability of sinks and taps, etc. and agreed on a method of reporting near-miss accidents and risks discovered by cleaners (e.g. damaged floor tiles)."
+     },
+     {
+      "t": "Following the meeting, the manager created a risk assessment document. He wrote down who could be harmed by each risk or hazard identified and in what way, and he then described what controls, if any, were in existence to manage these hazards. The manager then compared these to the good practice guidance set out on the HSE's website and identified any areas where improvement was needed."
+     },
+     {
+      "t": "The manager discussed the findings with the cleaning staff, making sure they understood the risks of the job and how these risks would be monitored. One cleaner, whose first language was not English, had difficulty understanding this, so the manager arranged for translation to be done by a bilingual cleaner from another team."
+     },
+     {
+      "t": "Finally, to ensure that all the cleaning staff had access to a copy of the risk assessment, the manager pinned a copy in the cupboard where cleaning equipment was kept."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 15–21",
+     "instr": "Complete the flow-chart below. Choose <b>ONE WORD ONLY</b> from the text for each answer.<br><b>Stages followed by manager in carrying out risk assessment</b>",
+     "table": [
+      [
+       "He visited the offices to be cleaned and noted potential risks."
+      ],
+      [
+       "↓"
+      ],
+      [
+       "He talked to health and safety {{15}} about the risks."
+      ],
+      [
+       "↓"
+      ],
+      [
+       "At a meeting, he talked to the client company about the policy of the company regarding {{16}} (e.g. clear walkways); procedures to be followed in case of a {{17}}; facilities available to cleaners (e.g. space available for {{18}}); a way of {{19}} risks and hazards."
+      ],
+      [
+       "↓"
+      ],
+      [
+       "He created a risk assessment document identifying existing controls of risks and hazards."
+      ],
+      [
+       "↓"
+      ],
+      [
+       "He compared these to information that the HSE provided on its {{20}}."
+      ],
+      [
+       "↓"
+      ],
+      [
+       "He displayed a copy of the risk assessment inside a {{21}} available to all cleaning staff."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 2 · Text 2",
+   "qs": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "passage": {
+    "title": "Preparing for a virtual job interview",
+    "paras": [
+     {
+      "t": "Businesses are always looking for new ways to increase efficiency and profits. For example, organisations often reduce costs by conducting virtual job interviews. The video or Skype interview benefits both interviewer and interviewee, especially when an applicant would otherwise need to travel far. Despite the convenience though, it poses unique challenges."
+     },
+     {
+      "t": "How a virtual interview is the same.  The typical interview process usually entails multiple steps. First, there is screening, lasting about thirty minutes. Its purpose is to ensure candidates have the basic requirements. In the second interview, they're assessed for their technical skills and on whether they would fit the organisation."
+     },
+     {
+      "t": "Virtual interviews follow the same steps so you'll need to focus on the same core topics. Identify what the critical topics are based on the job description and prepare to talk about them. If you can, gather inside information so you can impress interviewers with your knowledge."
+     },
+     {
+      "t": "How a virtual interview is different.  Normally you travel somewhere for an interview. One advantage of that is that you aren't responsible for the place, whereas in a virtual interview you must ensure you have an appropriate location and appropriate equipment."
+     },
+     {
+      "t": "Modern technology is great when it works, but a pain when it doesn't. So, it's wise to check you can operate your webcam, especially if you don't use it often. Test the headset too and find out how intelligible your voice sounds."
+     },
+     {
+      "t": "It's also wise to establish what software the interviewer is going to work with and give it a trial run."
+     },
+     {
+      "t": "Probably the biggest problem in a virtual interview is what the camera can see. You want the interviewer to see you as a professional. Having a messy or cluttered room behind you won't help you achieve this image – a clear white background is usually a safe bet."
+     },
+     {
+      "t": "The most important part of your preparation is to run through everything first as best you can. Have a friend conduct a rehearsal with you before the big day. This will help you know how to behave in front of the camera."
+     },
+     {
+      "t": "All things considered, though, virtual interviews should be treated like any other type of interview. Being at home requires as much preparation as a traditional interview. If you follow the steps mentioned above, you have every chance of getting the job you want. Good luck!"
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 22–27",
+     "instr": "Complete the sentences below. Choose <b>ONE WORD ONLY</b> from the text for each answer.",
+     "lines": [
+      "Some companies prefer to interview job applicants digitally because of lower {{22}}.",
+      "As with the standard recruitment process, virtual recruitment opens with {{23}}.",
+      "Applicants should read any details about the advertised post carefully and pick out important {{24}} which they can discuss if necessary.",
+      "It is a good idea for applicants to check if they can be clearly understood when they use a {{25}}.",
+      "Applicants may not be familiar with the {{26}} that the person conducting the interview will use, so they should try it out.",
+      "It is very useful to go through a {{27}} of the interview, with someone playing the part of the interviewer."
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Section 3",
+   "qs": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "passage": {
+    "title": "Tuning up your leadership skills",
+    "paras": [
+     {
+      "t": "Does jazz music offer lessons for today's leaders?"
+     },
+     {
+      "l": "A",
+      "t": "Ever since management expert Peter Drucker compared the job of Chief Executive Officer to that of an orchestra conductor, the business world has been exploring comparisons and inspirations from the world of music. Now Warwick Business School Professors Deniz Ucbasaran and Andy Lockett are hitting all the right notes with their study of famous jazz musicians, Leading Entrepreneurial Teams: Insights From Jazz, providing some essential insights for entrepreneurial team leaders.  Ucbasaran and Lockett (together with Durham Business School Professor Michael Humphries) chose jazz for a number of reasons. For a start, jazz bands are synonymous with creativity, improvisation and innovation, all essential ingredients for entrepreneurship. Jazz groups and their members often operate in uncertain and dynamic environments, characterised by rapid change. Yet through collective endeavour many jazz bands find their own structure and harmony and become profitable enterprises – both creatively and commercially."
+     },
+     {
+      "l": "B",
+      "t": "The authors decided to focus on three of the best known names in jazz – Duke Ellington, Miles Davis and Art Blakey. American composer Duke Ellington was a pioneering jazz orchestra leader from the 1920s through to the 1970s. Trumpet player Miles Davis was instrumental in the development of a number of new jazz styles, including bebop and jazz fusion. Jazz drummer Arthur 'Art' Blakey became famous as the leader of his band the Jazz Messengers.  The research focused on the way that these jazz greats created and ran their musical enterprises. In particular, Ucbasaran and Lockett focused on three specific areas of leadership activity: team formation, team coordination and team turnover.  There were strong similarities in the processes the band leaders used to assemble their diverse teams of talent. In particular, they looked for musicians with a different sound or way of playing, one that was unique to that band member and would improve the overall sound of the band. That feature was as much bound up with the personality of the individual musician as it was to do with their technical proficiency."
+     },
+     {
+      "l": "C",
+      "t": "But disparate teams, many different personalities, and high levels of creativity are a recipe for group conflict. And, sure enough, there was plenty of dysfunctional conflict and disruptive clashes of egos and personalities evident in the jazz ensembles.  Traditional team leadership theory suggests that to get the best team performance the leader should foster conflict that is productive in its effects, while minimising destructive conflict. But this is difficult when the sources of productive and destructive conflict are the same; that is, differences in personality and thinking. So how do leaders deal with destructive conflict? It didn't seem to bother the likes of Ellington, Davis and Blakey.  Their attitude was 'the music comes first'. The moments of musical genius when everything came together excused minor problems such as if individuals occasionally turned up late for practice, or stepped out of a performance for a quick snack."
+     },
+     {
+      "l": "D",
+      "t": "Teams must coordinate their behaviour and action to achieve an outcome. The team leader can assume a number of different roles when helping the team achieve its objectives. Some leaders are very directive, detailing what tasks they want team members to perform, and how they want them to go about those tasks.  But that was not the approach Ellington, Davis and Blakey adopted. Instead, these leaders acted more as facilitators, empowering the musicians to collectively coordinate their behaviour and action to produce the desired outcome. As Ucbasaran and Lockett note, Miles Davis discouraged band members from rehearsing in case it led to musical cliches from over-practice. Similarly, he often asked his musicians to play a piece in an unusual key, so they did not rely on learned fingering patterns. The performers were not left entirely to their own devices though. All three leaders created a general framework within which team members could work, providing guidance but also the freedom to explore, express and make mistakes."
+     },
+     {
+      "l": "E",
+      "t": "The third aspect of leadership behaviour that Ucbasaran and her colleagues looked at was managing team turnover – people joining and leaving the team. In the jazz ensembles studied, musicians joined and left on a regular basis. Yet the high turnover of team members, despite the resulting loss of knowledge and skills, was seen in a positive light. That was partly because of the advantages of getting a fresh shot of knowledge, ideas and creativity when new members joined.  A common reason for the jazz musicians leaving was that they felt sufficiently qualified to go and run another band. The three band leaders were understanding about this, particularly as it was a process they had also been through. In some cases, in particular with Art Blakey, they actively encouraged and coached team members to become leaders. As the jazz icons Ellington, Davis and Blakey would no doubt agree, there is no magic score that if followed note by note will make you a great leader of creative talent. However, take an entrepreneur, a few cues from the aforementioned jazz trio, mix in a little improvisation, and you are more likely to hear the sweet sound of success. As Louis Armstrong once sang: 'Now that's jazz'."
+     }
+    ]
+   },
+   "groups": [
+    {
+     "title": "Questions 28–33",
+     "instr": "The text has five sections, <b>A–E</b>. Which section contains the following information? Write the correct letter, <b>A–E</b>. <b>NB</b> You may choose any letter more than once.",
+     "opts": [
+      {
+       "l": "A",
+       "t": "A"
+      },
+      {
+       "l": "B",
+       "t": "B"
+      },
+      {
+       "l": "C",
+       "t": "C"
+      },
+      {
+       "l": "D",
+       "t": "D"
+      },
+      {
+       "l": "E",
+       "t": "E"
+      }
+     ],
+     "questions": [
+      {
+       "n": 28,
+       "stem": "a summary of the different aspects of leadership that are covered in the study"
+      },
+      {
+       "n": 29,
+       "stem": "a description of how band leaders sometimes passed on their leadership skills to others"
+      },
+      {
+       "n": 30,
+       "stem": "a summary of the backgrounds of the band leaders chosen for the study"
+      },
+      {
+       "n": 31,
+       "stem": "examples of ways in which one band leader encouraged his musicians to be more creative"
+      },
+      {
+       "n": 32,
+       "stem": "an overview of the main similarities between the work of business people and jazz musicians"
+      },
+      {
+       "n": 33,
+       "stem": "a description of two contrasting ways of leading a team"
+      }
+     ]
+    },
+    {
+     "title": "Questions 34–36",
+     "instr": "Do the following statements agree with the information given in the text? Write <b>TRUE</b> if the statement agrees with the information, <b>FALSE</b> if the statement contradicts the information, or <b>NOT GIVEN</b> if there is no information on this.",
+     "opts": [
+      {
+       "l": "TRUE",
+       "t": "TRUE"
+      },
+      {
+       "l": "FALSE",
+       "t": "FALSE"
+      },
+      {
+       "l": "NOT GIVEN",
+       "t": "NOT GIVEN"
+      }
+     ],
+     "questions": [
+      {
+       "n": 34,
+       "stem": "The study by Ucbasaran and Lockett was the first to compare the worlds of music and business."
+      },
+      {
+       "n": 35,
+       "stem": "One reason why jazz musicians were chosen for the research is because the setting in which they work is unpredictable."
+      },
+      {
+       "n": 36,
+       "stem": "The researchers decided to cover only certain aspects of leadership."
+      }
+     ]
+    },
+    {
+     "title": "Questions 37–40",
+     "instr": "Choose the correct letter, <b>A</b>, <b>B</b>, <b>C</b> or <b>D</b>.",
+     "questions": [
+      {
+       "n": 37,
+       "stem": "When assembling their teams, the band leaders all prioritised players",
+       "opts": [
+        {
+         "l": "A",
+         "t": "who had special technical skill."
+        },
+        {
+         "l": "B",
+         "t": "who were used to working independently."
+        },
+        {
+         "l": "C",
+         "t": "who had an individual style of their own."
+        },
+        {
+         "l": "D",
+         "t": "who would get on well with other band members."
+        }
+       ]
+      },
+      {
+       "n": 38,
+       "stem": "What obstacle might jazz leaders face in reducing destructive conflict among team members?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "They may also reduce productive conflict in the process."
+        },
+        {
+         "l": "B",
+         "t": "Their team members tend to have especially strong personalities."
+        },
+        {
+         "l": "C",
+         "t": "They are unaware of the theory concerning different types of conflict."
+        },
+        {
+         "l": "D",
+         "t": "Their team members may be unwilling to cooperate in reducing this."
+        }
+       ]
+      },
+      {
+       "n": 39,
+       "stem": "What approach to group coordination was shared by Ellington, Davis and Blakey?",
+       "opts": [
+        {
+         "l": "A",
+         "t": "They allowed musicians to be creative within certain agreed limits."
+        },
+        {
+         "l": "B",
+         "t": "They increased opportunities for success and reduced chances of failure."
+        },
+        {
+         "l": "C",
+         "t": "They provided a structure within which musicians could express themselves."
+        },
+        {
+         "l": "D",
+         "t": "They coordinated the work of their teams so each member contributed equally."
+        }
+       ]
+      },
+      {
+       "n": 40,
+       "stem": "Ucbasaran and her colleagues found that the high turnover of members in jazz bands",
+       "opts": [
+        {
+         "l": "A",
+         "t": "was eventually reduced by the policies of the band leaders."
+        },
+        {
+         "l": "B",
+         "t": "was welcomed by band leaders for the benefits it brought."
+        },
+        {
+         "l": "C",
+         "t": "was due to a shortage of effective band leaders."
+        },
+        {
+         "l": "D",
+         "t": "was a feature of the growing popularity of jazz."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "mediaUrls": {}
+}
