@@ -1,0 +1,245 @@
+{
+ "1": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "2": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "3": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "4": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "5": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "6": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "7": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "8": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "9": {
+  "accept": [
+   "security"
+  ],
+  "display": "security"
+ },
+ "10": {
+  "accept": [
+   "safety"
+  ],
+  "display": "safety"
+ },
+ "11": {
+  "accept": [
+   "machinery"
+  ],
+  "display": "machinery"
+ },
+ "12": {
+  "accept": [
+   "photography"
+  ],
+  "display": "photography"
+ },
+ "13": {
+  "accept": [
+   "nursery"
+  ],
+  "display": "nursery"
+ },
+ "14": {
+  "accept": [
+   "accident"
+  ],
+  "display": "accident"
+ },
+ "15": {
+  "accept": [
+   "asset"
+  ],
+  "display": "asset"
+ },
+ "16": {
+  "accept": [
+   "culture"
+  ],
+  "display": "culture"
+ },
+ "17": {
+  "accept": [
+   "internet"
+  ],
+  "display": "internet"
+ },
+ "18": {
+  "accept": [
+   "union"
+  ],
+  "display": "union"
+ },
+ "19": {
+  "accept": [
+   "review"
+  ],
+  "display": "review"
+ },
+ "20": {
+  "accept": [
+   "compromise"
+  ],
+  "display": "compromise"
+ },
+ "21": {
+  "accept": [
+   "budget"
+  ],
+  "display": "budget"
+ },
+ "22": {
+  "accept": [
+   "scope creep"
+  ],
+  "display": "scope creep"
+ },
+ "23": {
+  "accept": [
+   "skills"
+  ],
+  "display": "skills"
+ },
+ "24": {
+  "accept": [
+   "clear communication",
+   "communication"
+  ],
+  "display": "clear communication"
+ },
+ "25": {
+  "accept": [
+   "interim milestones",
+   "milestones"
+  ],
+  "display": "interim milestones"
+ },
+ "26": {
+  "accept": [
+   "contingency plans",
+   "plans"
+  ],
+  "display": "contingency plans"
+ },
+ "27": {
+  "accept": [
+   "report"
+  ],
+  "display": "report"
+ },
+ "28": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "29": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "32": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "33": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "34": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "35": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "36": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "37": {
+  "accept": [
+   "plankton"
+  ],
+  "display": "plankton"
+ },
+ "38": {
+  "accept": [
+   "parasites"
+  ],
+  "display": "parasites"
+ },
+ "39": {
+  "accept": [
+   "wings"
+  ],
+  "display": "wings"
+ },
+ "40": {
+  "accept": [
+   "brain"
+  ],
+  "display": "brain"
+ }
+}

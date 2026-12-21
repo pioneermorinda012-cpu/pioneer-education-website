@@ -1,0 +1,243 @@
+{
+ "1": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "2": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "3": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "4": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "5": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "6": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "7": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "8": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "11": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "12": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "13": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "photo"
+  ],
+  "display": "photo"
+ },
+ "16": {
+  "accept": [
+   "screens"
+  ],
+  "display": "screens"
+ },
+ "17": {
+  "accept": [
+   "productivity"
+  ],
+  "display": "productivity"
+ },
+ "18": {
+  "accept": [
+   "mobile"
+  ],
+  "display": "mobile"
+ },
+ "19": {
+  "accept": [
+   "gossip"
+  ],
+  "display": "gossip"
+ },
+ "20": {
+  "accept": [
+   "snacks"
+  ],
+  "display": "snacks"
+ },
+ "21": {
+  "accept": [
+   "skills"
+  ],
+  "display": "skills"
+ },
+ "22": {
+  "accept": [
+   "commitment"
+  ],
+  "display": "commitment"
+ },
+ "23": {
+  "accept": [
+   "value"
+  ],
+  "display": "value"
+ },
+ "24": {
+  "accept": [
+   "panel"
+  ],
+  "display": "panel"
+ },
+ "25": {
+  "accept": [
+   "potential"
+  ],
+  "display": "potential"
+ },
+ "26": {
+  "accept": [
+   "organisation",
+   "organization"
+  ],
+  "display": "organisation"
+ },
+ "27": {
+  "accept": [
+   "courses"
+  ],
+  "display": "courses"
+ },
+ "28": {
+  "accept": [
+   "rules"
+  ],
+  "display": "rules"
+ },
+ "29": {
+  "accept": [
+   "fairness"
+  ],
+  "display": "fairness"
+ },
+ "30": {
+  "accept": [
+   "submissive"
+  ],
+  "display": "submissive"
+ },
+ "31": {
+  "accept": [
+   "biting"
+  ],
+  "display": "biting"
+ },
+ "32": {
+  "accept": [
+   "forgiveness"
+  ],
+  "display": "forgiveness"
+ },
+ "33": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "34": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "35": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "36": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "37": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "38": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "39": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "40": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ }
+}

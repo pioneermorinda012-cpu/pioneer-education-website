@@ -1,0 +1,242 @@
+{
+ "1": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "2": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "3": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "6": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "7": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "8": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "9": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "10": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "11": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "12": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "13": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "14": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "15": {
+  "accept": [
+   "festivals"
+  ],
+  "display": "festivals"
+ },
+ "16": {
+  "accept": [
+   "budget"
+  ],
+  "display": "budget"
+ },
+ "17": {
+  "accept": [
+   "partnerships"
+  ],
+  "display": "partnerships"
+ },
+ "18": {
+  "accept": [
+   "diversity"
+  ],
+  "display": "diversity"
+ },
+ "19": {
+  "accept": [
+   "database"
+  ],
+  "display": "database"
+ },
+ "20": {
+  "accept": [
+   "accounting"
+  ],
+  "display": "accounting"
+ },
+ "21": {
+  "accept": [
+   "knowledge"
+  ],
+  "display": "knowledge"
+ },
+ "22": {
+  "accept": [
+   "regulations"
+  ],
+  "display": "regulations"
+ },
+ "23": {
+  "accept": [
+   "responsibilities"
+  ],
+  "display": "responsibilities"
+ },
+ "24": {
+  "accept": [
+   "leaflets"
+  ],
+  "display": "leaflets"
+ },
+ "25": {
+  "accept": [
+   "statement"
+  ],
+  "display": "statement"
+ },
+ "26": {
+  "accept": [
+   "contractors"
+  ],
+  "display": "contractors"
+ },
+ "27": {
+  "accept": [
+   "stress"
+  ],
+  "display": "stress"
+ },
+ "28": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "29": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "32": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "33": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "34": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "35": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "36": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "37": {
+  "accept": [
+   "community service"
+  ],
+  "display": "community service"
+ },
+ "38": {
+  "accept": [
+   "shifting sand"
+  ],
+  "display": "shifting sand"
+ },
+ "39": {
+  "accept": [
+   "copper"
+  ],
+  "display": "copper"
+ },
+ "40": {
+  "accept": [
+   "farmers"
+  ],
+  "display": "farmers"
+ }
+}

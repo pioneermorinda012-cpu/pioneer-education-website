@@ -1,0 +1,244 @@
+{
+ "1": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "2": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "3": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "4": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "5": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "6": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "7": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "8": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "11": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "12": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "13": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "emails"
+  ],
+  "display": "emails"
+ },
+ "16": {
+  "accept": [
+   "impact assessment"
+  ],
+  "display": "impact assessment"
+ },
+ "17": {
+  "accept": [
+   "equipment"
+  ],
+  "display": "equipment"
+ },
+ "18": {
+  "accept": [
+   "quality"
+  ],
+  "display": "quality"
+ },
+ "19": {
+  "accept": [
+   "crime"
+  ],
+  "display": "crime"
+ },
+ "20": {
+  "accept": [
+   "computer viruses",
+   "viruses"
+  ],
+  "display": "computer viruses"
+ },
+ "21": {
+  "accept": [
+   "confidential helplines",
+   "helplines"
+  ],
+  "display": "confidential helplines"
+ },
+ "22": {
+  "accept": [
+   "questionnaire"
+  ],
+  "display": "questionnaire"
+ },
+ "23": {
+  "accept": [
+   "account"
+  ],
+  "display": "account"
+ },
+ "24": {
+  "accept": [
+   "10 days"
+  ],
+  "display": "10 days"
+ },
+ "25": {
+  "accept": [
+   "complete"
+  ],
+  "display": "complete"
+ },
+ "26": {
+  "accept": [
+   "employer"
+  ],
+  "display": "employer"
+ },
+ "27": {
+  "accept": [
+   "refund"
+  ],
+  "display": "refund"
+ },
+ "28": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "29": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "32": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "33": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "34": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "37": {
+  "accept": [
+   "tsetse fly"
+  ],
+  "display": "tsetse fly"
+ },
+ "38": {
+  "accept": [
+   "immune system"
+  ],
+  "display": "immune system"
+ },
+ "39": {
+  "accept": [
+   "proteins"
+  ],
+  "display": "proteins"
+ },
+ "40": {
+  "accept": [
+   "cattle"
+  ],
+  "display": "cattle"
+ }
+}

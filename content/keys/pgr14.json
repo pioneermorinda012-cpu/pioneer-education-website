@@ -1,0 +1,242 @@
+{
+ "1": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "2": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "3": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "6": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "7": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "8": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "9": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "10": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "11": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "12": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "15": {
+  "accept": [
+   "expectations"
+  ],
+  "display": "expectations"
+ },
+ "16": {
+  "accept": [
+   "concerns"
+  ],
+  "display": "concerns"
+ },
+ "17": {
+  "accept": [
+   "report"
+  ],
+  "display": "report"
+ },
+ "18": {
+  "accept": [
+   "dull"
+  ],
+  "display": "dull"
+ },
+ "19": {
+  "accept": [
+   "targets"
+  ],
+  "display": "targets"
+ },
+ "20": {
+  "accept": [
+   "micromanage"
+  ],
+  "display": "micromanage"
+ },
+ "21": {
+  "accept": [
+   "flexibility"
+  ],
+  "display": "flexibility"
+ },
+ "22": {
+  "accept": [
+   "unemployment"
+  ],
+  "display": "unemployment"
+ },
+ "23": {
+  "accept": [
+   "direction"
+  ],
+  "display": "direction"
+ },
+ "24": {
+  "accept": [
+   "suspicion"
+  ],
+  "display": "suspicion"
+ },
+ "25": {
+  "accept": [
+   "experience"
+  ],
+  "display": "experience"
+ },
+ "26": {
+  "accept": [
+   "graphics"
+  ],
+  "display": "graphics"
+ },
+ "27": {
+  "accept": [
+   "media"
+  ],
+  "display": "media"
+ },
+ "28": {
+  "accept": [
+   "sheep"
+  ],
+  "display": "sheep"
+ },
+ "29": {
+  "accept": [
+   "shellfish"
+  ],
+  "display": "shellfish"
+ },
+ "30": {
+  "accept": [
+   "beak"
+  ],
+  "display": "beak"
+ },
+ "31": {
+  "accept": [
+   "rock"
+  ],
+  "display": "rock"
+ },
+ "32": {
+  "accept": [
+   "school"
+  ],
+  "display": "school"
+ },
+ "33": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "34": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "35": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "36": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "37": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "38": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "39": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "40": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ }
+}

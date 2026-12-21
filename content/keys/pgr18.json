@@ -1,0 +1,259 @@
+{
+ "1": {
+  "accept": [
+   "booklet"
+  ],
+  "display": "booklet"
+ },
+ "2": {
+  "accept": [
+   "checklist"
+  ],
+  "display": "checklist"
+ },
+ "3": {
+  "accept": [
+   "website"
+  ],
+  "display": "website"
+ },
+ "4": {
+  "accept": [
+   "value"
+  ],
+  "display": "value"
+ },
+ "5": {
+  "accept": [
+   "photographs",
+   "photograph",
+   "photos",
+   "provide photographs"
+  ],
+  "display": "photographs"
+ },
+ "6": {
+  "accept": [
+   "original packaging",
+   "packaging"
+  ],
+  "display": "original packaging"
+ },
+ "7": {
+  "accept": [
+   "sender"
+  ],
+  "display": "sender"
+ },
+ "8": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "9": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "10": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "12": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "13": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "14": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "15": {
+  "accept": [
+   "indoor",
+   "indoor staff",
+   "indoor employees"
+  ],
+  "display": "indoor"
+ },
+ "16": {
+  "accept": [
+   "3 weeks",
+   "three weeks"
+  ],
+  "display": "3 weeks"
+ },
+ "17": {
+  "accept": [
+   "maternity",
+   "maternity leave"
+  ],
+  "display": "maternity"
+ },
+ "18": {
+  "accept": [
+   "5 years",
+   "five years"
+  ],
+  "display": "5 years"
+ },
+ "19": {
+  "accept": [
+   "pensions",
+   "pension"
+  ],
+  "display": "pensions"
+ },
+ "20": {
+  "accept": [
+   "registered psychologists",
+   "psychologists"
+  ],
+  "display": "registered psychologists"
+ },
+ "21": {
+  "accept": [
+   "written contract",
+   "contract"
+  ],
+  "display": "written contract"
+ },
+ "22": {
+  "accept": [
+   "qualifications",
+   "courses"
+  ],
+  "display": "qualifications"
+ },
+ "23": {
+  "accept": [
+   "outline",
+   "term"
+  ],
+  "display": "outline"
+ },
+ "24": {
+  "accept": [
+   "prior coursework",
+   "coursework"
+  ],
+  "display": "prior coursework"
+ },
+ "25": {
+  "accept": [
+   "employer's workforce",
+   "workforce"
+  ],
+  "display": "employer's workforce"
+ },
+ "26": {
+  "accept": [
+   "journey workers"
+  ],
+  "display": "journey workers"
+ },
+ "27": {
+  "accept": [
+   "location"
+  ],
+  "display": "location"
+ },
+ "28": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "29": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix"
+ },
+ "30": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "31": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "32": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "33": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "34": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "35": {
+  "accept": [
+   "integrated"
+  ],
+  "display": "integrated"
+ },
+ "36": {
+  "accept": [
+   "competition"
+  ],
+  "display": "competition"
+ },
+ "37": {
+  "accept": [
+   "hovercrafts",
+   "hovercraft"
+  ],
+  "display": "hovercrafts"
+ },
+ "38": {
+  "accept": [
+   "piers"
+  ],
+  "display": "piers"
+ },
+ "39": {
+  "accept": [
+   "tunnel"
+  ],
+  "display": "tunnel"
+ },
+ "40": {
+  "accept": [
+   "concrete"
+  ],
+  "display": "concrete"
+ }
+}

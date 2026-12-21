@@ -1,0 +1,242 @@
+{
+ "1": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "2": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "3": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "4": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "5": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "6": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "7": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "8": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "11": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "12": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "13": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "14": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "15": {
+  "accept": [
+   "stadium"
+  ],
+  "display": "stadium"
+ },
+ "16": {
+  "accept": [
+   "team"
+  ],
+  "display": "team"
+ },
+ "17": {
+  "accept": [
+   "hygiene"
+  ],
+  "display": "hygiene"
+ },
+ "18": {
+  "accept": [
+   "storage"
+  ],
+  "display": "storage"
+ },
+ "19": {
+  "accept": [
+   "guaranteed"
+  ],
+  "display": "guaranteed"
+ },
+ "20": {
+  "accept": [
+   "status"
+  ],
+  "display": "status"
+ },
+ "21": {
+  "accept": [
+   "debts"
+  ],
+  "display": "debts"
+ },
+ "22": {
+  "accept": [
+   "profits"
+  ],
+  "display": "profits"
+ },
+ "23": {
+  "accept": [
+   "trading"
+  ],
+  "display": "trading"
+ },
+ "24": {
+  "accept": [
+   "internet"
+  ],
+  "display": "internet"
+ },
+ "25": {
+  "accept": [
+   "invoices"
+  ],
+  "display": "invoices"
+ },
+ "26": {
+  "accept": [
+   "agent"
+  ],
+  "display": "agent"
+ },
+ "27": {
+  "accept": [
+   "penalty"
+  ],
+  "display": "penalty"
+ },
+ "28": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "29": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "30": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "31": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "32": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "33": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "34": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "35": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "36": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "37": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "38": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "39": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "40": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ }
+}

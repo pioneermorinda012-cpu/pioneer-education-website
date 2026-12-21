@@ -1,0 +1,244 @@
+{
+ "1": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "2": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "3": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "4": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "5": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "6": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "7": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "8": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "9": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "10": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "11": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "12": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "13": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "14": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "15": {
+  "accept": [
+   "Hospitality Department"
+  ],
+  "display": "Hospitality Department"
+ },
+ "16": {
+  "accept": [
+   "academic calendar"
+  ],
+  "display": "academic calendar"
+ },
+ "17": {
+  "accept": [
+   "1 October",
+   "1st October"
+  ],
+  "display": "1 October"
+ },
+ "18": {
+  "accept": [
+   "nominated contractor"
+  ],
+  "display": "nominated contractor"
+ },
+ "19": {
+  "accept": [
+   "permits"
+  ],
+  "display": "permits"
+ },
+ "20": {
+  "accept": [
+   "Concorde Building"
+  ],
+  "display": "Concorde Building"
+ },
+ "21": {
+  "accept": [
+   "26 weeks"
+  ],
+  "display": "26 weeks"
+ },
+ "22": {
+  "accept": [
+   "six weeks",
+   "6 weeks"
+  ],
+  "display": "six weeks"
+ },
+ "23": {
+  "accept": [
+   "£112.75"
+  ],
+  "display": "£112.75"
+ },
+ "24": {
+  "accept": [
+   "39 weeks"
+  ],
+  "display": "39 weeks"
+ },
+ "25": {
+  "accept": [
+   "antenatal clinics"
+  ],
+  "display": "antenatal clinics"
+ },
+ "26": {
+  "accept": [
+   "personal circumstances"
+  ],
+  "display": "personal circumstances"
+ },
+ "27": {
+  "accept": [
+   "grants"
+  ],
+  "display": "grants"
+ },
+ "28": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "29": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "30": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "31": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "32": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "33": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "34": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "35": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "36": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "37": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "38": {
+  "accept": [
+   "insects"
+  ],
+  "display": "insects"
+ },
+ "39": {
+  "accept": [
+   "tomb"
+  ],
+  "display": "tomb"
+ },
+ "40": {
+  "accept": [
+   "eruption"
+  ],
+  "display": "eruption"
+ }
+}

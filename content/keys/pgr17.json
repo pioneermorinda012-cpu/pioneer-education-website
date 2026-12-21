@@ -1,0 +1,243 @@
+{
+ "1": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "2": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "3": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "4": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "5": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "6": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "7": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "8": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "9": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "10": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "11": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "12": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "13": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "research"
+  ],
+  "display": "research"
+ },
+ "16": {
+  "accept": [
+   "survey"
+  ],
+  "display": "survey"
+ },
+ "17": {
+  "accept": [
+   "mix"
+  ],
+  "display": "mix"
+ },
+ "18": {
+  "accept": [
+   "updates"
+  ],
+  "display": "updates"
+ },
+ "19": {
+  "accept": [
+   "information"
+  ],
+  "display": "information"
+ },
+ "20": {
+  "accept": [
+   "reputation"
+  ],
+  "display": "reputation"
+ },
+ "21": {
+  "accept": [
+   "self-employed",
+   "self employed"
+  ],
+  "display": "self-employed"
+ },
+ "22": {
+  "accept": [
+   "average"
+  ],
+  "display": "average"
+ },
+ "23": {
+  "accept": [
+   "agreement"
+  ],
+  "display": "agreement"
+ },
+ "24": {
+  "accept": [
+   "checks"
+  ],
+  "display": "checks"
+ },
+ "25": {
+  "accept": [
+   "train"
+  ],
+  "display": "train"
+ },
+ "26": {
+  "accept": [
+   "freedom"
+  ],
+  "display": "freedom"
+ },
+ "27": {
+  "accept": [
+   "congestion"
+  ],
+  "display": "congestion"
+ },
+ "28": {
+  "accept": [
+   "myths"
+  ],
+  "display": "myths"
+ },
+ "29": {
+  "accept": [
+   "levers"
+  ],
+  "display": "levers"
+ },
+ "30": {
+  "accept": [
+   "tools"
+  ],
+  "display": "tools"
+ },
+ "31": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "32": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "33": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "34": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "palace"
+  ],
+  "display": "palace"
+ },
+ "37": {
+  "accept": [
+   "trades"
+  ],
+  "display": "trades"
+ },
+ "38": {
+  "accept": [
+   "water"
+  ],
+  "display": "water"
+ },
+ "39": {
+  "accept": [
+   "techniques"
+  ],
+  "display": "techniques"
+ },
+ "40": {
+  "accept": [
+   "children"
+  ],
+  "display": "children"
+ }
+}

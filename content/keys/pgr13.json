@@ -1,0 +1,243 @@
+{
+ "1": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "2": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "3": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "4": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "5": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "6": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "7": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "8": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "11": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "12": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "13": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "shipment"
+  ],
+  "display": "shipment"
+ },
+ "16": {
+  "accept": [
+   "photo ID"
+  ],
+  "display": "photo ID"
+ },
+ "17": {
+  "accept": [
+   "cab lights",
+   "lights"
+  ],
+  "display": "cab lights"
+ },
+ "18": {
+  "accept": [
+   "sleeper areas"
+  ],
+  "display": "sleeper areas"
+ },
+ "19": {
+  "accept": [
+   "immigration"
+  ],
+  "display": "immigration"
+ },
+ "20": {
+  "accept": [
+   "charge"
+  ],
+  "display": "charge"
+ },
+ "21": {
+  "accept": [
+   "chair"
+  ],
+  "display": "chair"
+ },
+ "22": {
+  "accept": [
+   "allergy"
+  ],
+  "display": "allergy"
+ },
+ "23": {
+  "accept": [
+   "dependants"
+  ],
+  "display": "dependants"
+ },
+ "24": {
+  "accept": [
+   "flexible"
+  ],
+  "display": "flexible"
+ },
+ "25": {
+  "accept": [
+   "dismissal"
+  ],
+  "display": "dismissal"
+ },
+ "26": {
+  "accept": [
+   "doctor"
+  ],
+  "display": "doctor"
+ },
+ "27": {
+  "accept": [
+   "stress"
+  ],
+  "display": "stress"
+ },
+ "28": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix"
+ },
+ "29": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "30": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "31": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "32": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "33": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "34": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "35": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "36": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "37": {
+  "accept": [
+   "ocean"
+  ],
+  "display": "ocean"
+ },
+ "38": {
+  "accept": [
+   "valley"
+  ],
+  "display": "valley"
+ },
+ "39": {
+  "accept": [
+   "mountains"
+  ],
+  "display": "mountains"
+ },
+ "40": {
+  "accept": [
+   "wind"
+  ],
+  "display": "wind"
+ }
+}

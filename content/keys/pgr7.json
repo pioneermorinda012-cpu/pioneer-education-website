@@ -1,0 +1,242 @@
+{
+ "1": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "2": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "3": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "6": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "7": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "8": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "9": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "10": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "11": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "12": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "13": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "14": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "15": {
+  "accept": [
+   "familiar"
+  ],
+  "display": "familiar"
+ },
+ "16": {
+  "accept": [
+   "abilities"
+  ],
+  "display": "abilities"
+ },
+ "17": {
+  "accept": [
+   "stimulating"
+  ],
+  "display": "stimulating"
+ },
+ "18": {
+  "accept": [
+   "potential"
+  ],
+  "display": "potential"
+ },
+ "19": {
+  "accept": [
+   "promotion"
+  ],
+  "display": "promotion"
+ },
+ "20": {
+  "accept": [
+   "flexible"
+  ],
+  "display": "flexible"
+ },
+ "21": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "22": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "23": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "24": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "25": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "26": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "27": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "28": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "29": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "30": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "31": {
+  "accept": [
+   "efficient"
+  ],
+  "display": "efficient"
+ },
+ "32": {
+  "accept": [
+   "food"
+  ],
+  "display": "food"
+ },
+ "33": {
+  "accept": [
+   "hibernation"
+  ],
+  "display": "hibernation"
+ },
+ "34": {
+  "accept": [
+   "blood"
+  ],
+  "display": "blood"
+ },
+ "35": {
+  "accept": [
+   "temperature"
+  ],
+  "display": "temperature"
+ },
+ "36": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "37": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "38": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "39": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "40": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ }
+}

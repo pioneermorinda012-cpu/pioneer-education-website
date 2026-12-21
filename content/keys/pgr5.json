@@ -1,0 +1,249 @@
+{
+ "1": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "2": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "3": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "6": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "7": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "8": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "9": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "10": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "11": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "12": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "13": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "14": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "15": {
+  "accept": [
+   "3 metres",
+   "three metres",
+   "3 meters",
+   "three meters"
+  ],
+  "display": "3 metres"
+ },
+ "16": {
+  "accept": [
+   "residential building sites"
+  ],
+  "display": "residential building sites"
+ },
+ "17": {
+  "accept": [
+   "eliminate"
+  ],
+  "display": "eliminate"
+ },
+ "18": {
+  "accept": [
+   "temporary work platforms",
+   "work platforms",
+   "platforms",
+   "temporary platforms"
+  ],
+  "display": "temporary work platforms"
+ },
+ "19": {
+  "accept": [
+   "safety nets"
+  ],
+  "display": "safety nets"
+ },
+ "20": {
+  "accept": [
+   "maintenance work",
+   "work"
+  ],
+  "display": "maintenance work"
+ },
+ "21": {
+  "accept": [
+   "selection"
+  ],
+  "display": "selection"
+ },
+ "22": {
+  "accept": [
+   "inspection"
+  ],
+  "display": "inspection"
+ },
+ "23": {
+  "accept": [
+   "140.98"
+  ],
+  "display": "140.98"
+ },
+ "24": {
+  "accept": [
+   "unemployed"
+  ],
+  "display": "unemployed"
+ },
+ "25": {
+  "accept": [
+   "payslip"
+  ],
+  "display": "payslip"
+ },
+ "26": {
+  "accept": [
+   "doctor's letter"
+  ],
+  "display": "doctor's letter"
+ },
+ "27": {
+  "accept": [
+   "circumstances"
+  ],
+  "display": "circumstances"
+ },
+ "28": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "29": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "32": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "33": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "34": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "37": {
+  "accept": [
+   "gravel"
+  ],
+  "display": "gravel"
+ },
+ "38": {
+  "accept": [
+   "nuggets"
+  ],
+  "display": "nuggets"
+ },
+ "39": {
+  "accept": [
+   "sieve"
+  ],
+  "display": "sieve"
+ },
+ "40": {
+  "accept": [
+   "mercury"
+  ],
+  "display": "mercury"
+ }
+}

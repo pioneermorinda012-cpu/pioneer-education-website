@@ -1,0 +1,246 @@
+{
+ "1": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "2": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "3": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "4": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "5": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "6": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "7": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "8": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "9": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "10": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "12": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "15": {
+  "accept": [
+   "marketing environment"
+  ],
+  "display": "marketing environment"
+ },
+ "16": {
+  "accept": [
+   "Corporate Travel Consultant"
+  ],
+  "display": "Corporate Travel Consultant"
+ },
+ "17": {
+  "accept": [
+   "rewards"
+  ],
+  "display": "rewards"
+ },
+ "18": {
+  "accept": [
+   "outstanding efforts"
+  ],
+  "display": "outstanding efforts"
+ },
+ "19": {
+  "accept": [
+   "ambitions"
+  ],
+  "display": "ambitions"
+ },
+ "20": {
+  "accept": [
+   "psychometric test"
+  ],
+  "display": "psychometric test"
+ },
+ "21": {
+  "accept": [
+   "team"
+  ],
+  "display": "team"
+ },
+ "22": {
+  "accept": [
+   "authorisation"
+  ],
+  "display": "authorisation"
+ },
+ "23": {
+  "accept": [
+   "obstructions"
+  ],
+  "display": "obstructions"
+ },
+ "24": {
+  "accept": [
+   "wrapped",
+   "wrapped carefully",
+   "carefully wrapped"
+  ],
+  "display": "wrapped"
+ },
+ "25": {
+  "accept": [
+   "waste",
+   "rubbish"
+  ],
+  "display": "waste"
+ },
+ "26": {
+  "accept": [
+   "Trolleys"
+  ],
+  "display": "Trolleys"
+ },
+ "27": {
+  "accept": [
+   "regular breaks",
+   "breaks"
+  ],
+  "display": "regular breaks"
+ },
+ "28": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "29": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "30": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "31": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "32": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix"
+ },
+ "33": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "34": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "35": {
+  "accept": [
+   "harems"
+  ],
+  "display": "harems"
+ },
+ "36": {
+  "accept": [
+   "mares"
+  ],
+  "display": "mares"
+ },
+ "37": {
+  "accept": [
+   "herds"
+  ],
+  "display": "herds"
+ },
+ "38": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "39": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "40": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ }
+}
