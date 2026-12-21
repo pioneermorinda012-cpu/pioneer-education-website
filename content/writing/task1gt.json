@@ -1288,5 +1288,932 @@
    "I will let you know in advance and make sure that…"
   ],
   "sampleText": "Dear Mr and Mrs Sharma,\n\nThank you for your letter about the noise from our flat over the past two weeks. I completely understand why you were upset, and I am writing to explain what has been happening.\n\nFirstly, my daughter got married last Sunday, and for several days before the wedding we had many relatives staying with us. On most evenings they were singing and practising dances for the ceremony, sometimes until late at night. In addition, we have been having our kitchen renovated, so there was also a lot of drilling during the day.\n\nI would like to apologise sincerely for the disturbance this has caused you. We were so busy with the preparations that we did not realise how far the sound was travelling, and I am very sorry that your children's sleep was affected.\n\nHowever, I can assure you that things will now be much quieter. All our guests left yesterday, and the builders have promised to finish the kitchen by Friday. They will not start work before 10 a.m. If we ever plan another celebration, I will let you know in advance and make sure that the music stops by 10 p.m.\n\nThank you for your patience and understanding.\n\nYours sincerely,\nRajinder Kaur\n\n(About 230 words. You know your neighbours, so it uses their name and a polite, warm tone. It gives two clear reasons, a sincere apology, and specific promises with times.)"
+ },
+ {
+  "id": "wg-30",
+  "title": "Delaying the start of a new job",
+  "register": "Semi-formal",
+  "prompts": [
+   "You are due to start a new job next week but you will not be able to because you have some problems. Write a letter to your new employer. In your letter: \n• explain your situation \n• describe your problems \n• tell him/her when you think you can start.\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Ms Barnes,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Explain your situation",
+     "kw": [
+      "due to start",
+      "start(ing)? (work|the job|on)",
+      "unable to",
+      "cannot start",
+      "can't start",
+      "postpone",
+      "delay",
+      "regret to",
+      "write to (inform|tell|let you know)",
+      "next week"
+     ]
+    },
+    {
+     "label": "Describe your problems",
+     "kw": [
+      "illness",
+      "ill",
+      "hospital",
+      "operation",
+      "accident",
+      "family",
+      "visa",
+      "flat|apartment|house",
+      "move|moving",
+      "problem",
+      "difficult",
+      "unexpected",
+      "injur"
+     ]
+    },
+    {
+     "label": "Say when you can start",
+     "kw": [
+      "able to start",
+      "start on",
+      "begin work",
+      "by the",
+      "within (a|two|three|\\d+)",
+      "week",
+      "month",
+      "date",
+      "as soon as",
+      "hope to start"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+(ms|mrs|miss|mr)\\s+\\w+",
+   "greetShow": "Dear Ms Barnes,",
+   "closeRe": "yours\\s+sincerely",
+   "closeShow": "Yours sincerely,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing concerning…",
+   "I hope you are keeping well. I am writing about…",
+   "As you know,…",
+   "You will remember that…",
+   "I wonder whether it might be possible to…",
+   "I very much hope that, given the circumstances, you would be prepared to…",
+   "Thank you very much for your help with this.",
+   "I look forward to hearing from you."
+  ],
+  "sampleText": "Dear Ms Barnes,\n\nI am writing concerning the position of Assistant Office Manager that I am due to begin next Monday. However, a problem has arisen.\nAs you know, I currently work for my uncle's food-packing business, and you will remember from my interview that I have gained valuable experience there. Unfortunately, he has had to go into hospital for an operation, leaving my aunt in charge of both the home and the business. She has asked me, as this is a particularly busy time of year, to stay on and help her with the running of the office.\nI realise this will be inconvenient to you, but very much hope that, given the circumstances, you would be prepared to allow me to take up my position with you two weeks later than planned.\nI would like to emphasise that I remain very keen to work with you, and that I will be gaining further useful experience during this time.\nI look forward to hearing from you.\n\nYours sincerely,\nJohn Forbes"
+ },
+ {
+  "id": "wg-31",
+  "title": "Airport expansion",
+  "register": "Formal",
+  "prompts": [
+   "You are unhappy about a plan to make your local airport bigger and increase the number of flights. You live near the airport. Write a letter to your local newspaper. In your letter: \n• explain where you live \n• describe the problem \n• give reasons why you do not want this development.\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir/Madam,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Explain where you live",
+     "kw": [
+      "i (have )?liv(e|ed)",
+      "my (home|house)",
+      "close to",
+      "near(by)? the airport",
+      "under the flight path",
+      "a few (miles|kilometres|minutes)",
+      "resident",
+      "village|street|estate"
+     ]
+    },
+    {
+     "label": "Describe the problem",
+     "kw": [
+      "noise|noisy",
+      "pollution",
+      "traffic",
+      "air quality",
+      "sleep",
+      "vibration",
+      "flight(s)? (over|above)",
+      "expansion|expand",
+      "more flights",
+      "disturb"
+     ]
+    },
+    {
+     "label": "Give your reasons against it",
+     "kw": [
+      "because",
+      "would (mean|lead|result)",
+      "children|school|elderly|health",
+      "property (value|prices)",
+      "wildlife|countryside|green",
+      "quality of life",
+      "object",
+      "oppose",
+      "urge"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir\\s*/?\\s*(or\\s+)?(and\\s+)?madam",
+   "greetShow": "Dear Sir/Madam,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir/Madam,\n\nI am writing with regard to the article in your newspaper dated 7th September. My house is situated within 20 minutes' walk of the airport. Please allow me to point out the problems which have caused serious damage to the residential area. I am quite sure that these problems will be aggravated if the plan to expand the airport and increase the number of flights is carried out.\nFirst of all, the low-flying aeroplanes are extremely disruptive. They make so much noise that I cannot concentrate on housework at all. What is worse, I am woken by late flights at midnight; I was diagnosed with insomnia the other day. I would call this situation noise pollution.\nSecondly, I am afraid that the expansion of the airport may reduce the plot of land set aside for the playground which is under construction nearby.\nTo sum up, I strongly disagree with the plan. I would appreciate it if you could write an article about the problems and the opposition to the plan, as described above.\n\nYours faithfully,"
+ },
+ {
+  "id": "wg-32",
+  "title": "Faulty kitchen equipment",
+  "register": "Formal",
+  "prompts": [
+   "You recently bought a piece of equipment for your kitchen but it did not work. You phoned the shop but no action was taken. Write a letter to the shop manager. In your letter \n• describe the problem with the equipment \n• explain what happened when you phoned the shop \n• say what you would like the manager to do.\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir or Madam,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Describe the problem with the equipment",
+     "kw": [
+      "bought|purchased",
+      "did not work",
+      "didn't work",
+      "stopped working",
+      "faulty",
+      "broken",
+      "fail(ed|s)?",
+      "kettle|toaster|blender|oven|microwave|mixer|equipment|appliance",
+      "within (a|\\d+) (day|week)"
+     ]
+    },
+    {
+     "label": "Explain what happened when you phoned",
+     "kw": [
+      "phoned|telephoned|called|rang",
+      "no action",
+      "nothing was done",
+      "promised",
+      "call(ed)? (me )?back",
+      "never",
+      "no (reply|response)",
+      "on hold",
+      "assistant|staff|manager was"
+     ]
+    },
+    {
+     "label": "Say what you want done",
+     "kw": [
+      "would like",
+      "request",
+      "refund",
+      "replace",
+      "repair",
+      "grateful",
+      "expect",
+      "within (a|two|seven|\\d+)",
+      "look into"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir\\s+or\\s+madam",
+   "greetShow": "Dear Sir or Madam,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir or Madam,\n\nI am writing to express my dissatisfaction with a food processor purchased from your Sector 17 branch on 3 November, and with the response I have received since.\nThe appliance failed on its second use. The motor ran for roughly ten seconds, emitted a burning smell and then stopped altogether, and it has not started since. The machine was used only for the purpose described in the instruction booklet, so I am satisfied that it was not misused. I enclose a copy of the receipt and of the twelve-month guarantee issued with it.\nI telephoned your branch on 5 November and was told that a technician would contact me within two working days. When no one did, I called again on 9 November and on 13 November. On each occasion I was promised a call back, and on each occasion none was made.\nI would be grateful if you could arrange for the appliance to be replaced, or the full purchase price of ₹6,400 refunded, within fourteen days.\n\nYours faithfully,\nH Kaur"
+ },
+ {
+  "id": "wg-33",
+  "title": "Insurance claim for a lost item",
+  "register": "Formal",
+  "prompts": [
+   "On a recent holiday you lost a valuable item. Fortunately you have travel insurance to cover the cost of anything lost. Write a letter to the manager of your insurance company. In your letter \n• describe the item you lost \n• explain how you lost it \n• tell the insurance company what you would like them to do\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir or Madam,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Describe the item you lost",
+     "kw": [
+      "watch|camera|laptop|ring|necklace|phone|jewell",
+      "worth|value|cost",
+      "bought|purchased",
+      "gold|silver|leather|black|gift|present",
+      "receipt"
+     ]
+    },
+    {
+     "label": "Explain how you lost it",
+     "kw": [
+      "lost|left|disappear|stolen|slipped",
+      "beach|hotel|taxi|train|bus|airport|restaurant",
+      "while (i|we)",
+      "on (the|our)",
+      "realised",
+      "searched|looked for",
+      "report(ed)? (it )?to"
+     ]
+    },
+    {
+     "label": "Say what you want the company to do",
+     "kw": [
+      "claim",
+      "policy",
+      "cover",
+      "compensat",
+      "reimburse",
+      "would like",
+      "grateful",
+      "enclose",
+      "form",
+      "process"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir\\s+or\\s+madam",
+   "greetShow": "Dear Sir or Madam,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir or Madam,\n\nI am writing to submit a claim under travel insurance policy TR-884213, which was in force during my holiday in Thailand from 2 to 16 September.\nThe item lost is a gentleman's gold wristwatch, a Seiko Presage with a brown leather strap and the initials A.S. engraved on the reverse of the case. It was purchased in Singapore in March of last year for the equivalent of ₹62,000, and the original invoice and a photograph are enclosed with this letter.\nThe loss occurred on 11 September. I removed the watch before swimming at the hotel pool and placed it in a side pocket of my travel bag. When the bag was returned to me by the hotel porter that evening, the pocket was open and the watch was missing. The incident was reported to the hotel management the same night and to the local police the following morning; both reference numbers appear below.\nI would be grateful if you could confirm receipt of this claim and advise me what further documentation you require.\n\nYours faithfully,\nA Sandhu"
+ },
+ {
+  "id": "wg-34",
+  "title": "Praising a restaurant",
+  "register": "Formal",
+  "prompts": [
+   "You and some friends ate a meal at a restaurant to celebrate a special occasion, and you were very pleased with the food and service. Write a letter to the restaurant manager. In your letter \n• give details of your visit to the restaurant \n• explain the reason for the celebration \n• say what was good about the food and the service\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir or Madam,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Give details of your visit",
+     "kw": [
+      "ate|dined|meal|dinner|lunch",
+      "on (saturday|sunday|monday|tuesday|wednesday|thursday|friday|the)",
+      "party of|table for|\\d+ of us|friends",
+      "evening",
+      "book(ed|ing)",
+      "restaurant"
+     ]
+    },
+    {
+     "label": "Explain the reason for the celebration",
+     "kw": [
+      "birthday|anniversary|wedding|graduation|promotion|retirement|engagement",
+      "celebrat",
+      "special occasion",
+      "to mark"
+     ]
+    },
+    {
+     "label": "Say what was good about the food and service",
+     "kw": [
+      "food was",
+      "delicious|excellent|outstanding|superb|beautifully",
+      "service",
+      "staff|waiter|waitress",
+      "attentive|friendly|polite|efficient|welcoming",
+      "atmosphere",
+      "recommend"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir\\s+or\\s+madam",
+   "greetShow": "Dear Sir or Madam,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir or Madam,\n\nI am writing to express my appreciation for the excellent evening my guests and I spent at your restaurant on Saturday 14 June.\nWe were a party of twelve and had reserved the garden terrace for eight o'clock. The occasion was my parents' fortieth wedding anniversary, and as several of our guests had travelled a considerable distance to attend, I was anxious that the evening should go well. It did, entirely because of the care your staff took over it.\nThe food was the equal of anything I have eaten in the city. The tandoori platter was brought to the table at exactly the right moment, and the kitchen accommodated two vegetarian guests without the slightest difficulty. What impressed me most, however, was the service. Your waiters were attentive without ever interrupting, and when my mother was presented with a cake at the end of the meal, which we had not requested, the whole terrace applauded.\nI would be grateful if you could pass on my thanks to the staff who were on duty that evening.\n\nYours faithfully,\nR Chahal"
+ },
+ {
+  "id": "wg-35",
+  "title": "Applying for voluntary work at a museum",
+  "register": "Formal",
+  "prompts": [
+   "A museum near your home is looking for people to do part-time voluntary / unpaid work. You would like to do some voluntary / unpaid work at the museum. Write a letter to the museum director to apply for the voluntary / unpaid work. In your letter \n• explain why you want to do voluntary / unpaid work at the museum \n• describe some skills and qualities you have that would be useful \n• give details of when you would be available for work\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir or Madam,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Explain why you want to volunteer",
+     "kw": [
+      "voluntary|volunteer|unpaid",
+      "interest(ed)? in",
+      "history|art|heritage|museum",
+      "give something back",
+      "experience",
+      "community",
+      "enjoy",
+      "always"
+     ]
+    },
+    {
+     "label": "Describe your skills and qualities",
+     "kw": [
+      "patient|friendly|reliable|punctual|organised|enthusiastic|confident",
+      "speak|language",
+      "work(ing)? with (people|children|the public)",
+      "experience of",
+      "degree|studied|course",
+      "good at"
+     ]
+    },
+    {
+     "label": "Give details of when you are available",
+     "kw": [
+      "available",
+      "weekend|saturday|sunday|evening|morning|afternoon",
+      "hours a week",
+      "\\d+ (hours|days)",
+      "from",
+      "any (day|time)",
+      "flexible"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir\\s+or\\s+madam",
+   "greetShow": "Dear Sir or Madam,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir or Madam,\n\nI am writing in response to your notice seeking volunteers for part-time unpaid work, and should like to offer my services.\nI have lived within walking distance of the museum for eleven years and have visited the Punjab heritage gallery more times than I can count. I am shortly to begin a degree in history, and I am keen to spend the intervening months doing something useful with a collection I already care about rather than simply waiting for term to start.\nAs to what I could offer, I have worked for two summers at the reception desk of a busy guest house, where I dealt with visitors from a wide range of countries, so I am comfortable with people and accustomed to being patient with them. I speak Punjabi, Hindi and English fluently, which may be of use when school parties or foreign visitors arrive. I am also careful and methodical, and would be glad to help with cataloguing if that is where assistance is needed.\nI am available on Mondays, Fridays and Saturdays, from two o'clock until closing, and could begin immediately.\n\nYours faithfully,\nM Grewal"
+ },
+ {
+  "id": "wg-36",
+  "title": "Applying to teach a family your language",
+  "register": "Formal",
+  "prompts": [
+   "You have seen an advertisement from a couple, who live in Australia, for someone to teach their two children your language for a year. Write a letter to the couple. In your letter \n• explain why you think you would be suitable for the job \n• say what else you could do for the family \n• give your reasons for wanting the job\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir and Madam,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Explain why you are suitable",
+     "kw": [
+      "native speaker",
+      "my (first )?language",
+      "teach(ing)?",
+      "qualifi",
+      "experience",
+      "children",
+      "patient",
+      "degree|trained|course",
+      "years"
+     ]
+    },
+    {
+     "label": "Say what else you could do for the family",
+     "kw": [
+      "cook",
+      "drive|driving",
+      "housework|cleaning|childcare|babysit",
+      "help with",
+      "homework",
+      "take them",
+      "look after",
+      "also"
+     ]
+    },
+    {
+     "label": "Give your reasons for wanting the job",
+     "kw": [
+      "australia",
+      "improve my english",
+      "travel",
+      "live abroad|new country",
+      "experience (a )?different",
+      "culture",
+      "opportunity",
+      "always wanted"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir\\s+and\\s+madam",
+   "greetShow": "Dear Sir and Madam,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir and Madam,\n\nI am writing to apply for the position advertised in the Melbourne Weekly of 2 March, teaching Hindi to your two children for a period of one year.\nI believe I would suit the post well. I hold a doctorate in Hindi literature from Gujarat University and have taught the language for five years, the last three of them to children between the ages of seven and fourteen. Teaching a language to children at home is quite different from teaching a class, and I have done a good deal of it: I understand that progress comes from short, frequent, enjoyable sessions rather than long formal lessons.\nBeyond the teaching itself, I would be glad to introduce the whole family to Indian cooking and to the festivals through the year, since a language learnt without its culture is quickly forgotten. I am also a competent cook and a safe driver, should either be useful.\nMy reason for wanting the post is simple. I have taught in one country all my life and should like, before I am much older, to live and work in another.\n\nYours faithfully,\nV Patel"
+ },
+ {
+  "id": "wg-37",
+  "title": "Booking a weekend at a seaside hotel",
+  "register": "Formal",
+  "prompts": [
+   "You and your family are planning to spend a weekend at a seaside hotel. Write a letter to the hotel making the arrangements. Let them know when you will be arriving and leaving, what type of rooms you would like and ask them how much the weekend will cost. Also enquire about activities and places of interest near the hotel.\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sir,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Say when you will arrive and leave",
+     "kw": [
+      "arriv",
+      "leav|depart|check out",
+      "friday|saturday|sunday|weekend",
+      "\\d+ (th|st|nd|rd)?",
+      "night(s)?",
+      "from .* to"
+     ]
+    },
+    {
+     "label": "Say what rooms you would like",
+     "kw": [
+      "room(s)?",
+      "double|twin|single|family",
+      "en.?suite|sea view|balcony",
+      "two rooms|one room|\\d+ rooms",
+      "children|family of"
+     ]
+    },
+    {
+     "label": "Ask the cost and about things to do nearby",
+     "kw": [
+      "how much|cost|price|rate|charge",
+      "activit|attraction|places of interest",
+      "nearby|in the area|locally",
+      "could you (tell|let)",
+      "i would be grateful",
+      "enquire|information"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+sir",
+   "greetShow": "Dear Sir,",
+   "closeRe": "yours\\s+faithfully",
+   "closeShow": "Yours faithfully,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing with regard to…",
+   "I am writing to express my dissatisfaction with…",
+   "I would like to point out that…",
+   "As you may be aware,…",
+   "I would be grateful if you could…",
+   "I would appreciate it if the matter could be resolved within…",
+   "I look forward to hearing from you.",
+   "I look forward to receiving your response."
+  ],
+  "sampleText": "Dear Sir,\n\nI am writing to make a reservation for my family at your hotel for the weekend of 18 and 19 July, and to ask for some further information.\nWe intend to arrive on the Friday evening, at approximately seven o'clock, and to leave after breakfast on the Sunday, which would be two nights in all. There will be four of us: my wife and myself, and our two sons, aged nine and thirteen. I should like to reserve one double room and one twin room, adjoining if that is possible, and I would be grateful if both could face the sea.\nCould you also confirm the total cost of the stay, stating clearly whether breakfast and all taxes are included, and let me know what deposit you require in order to hold the booking?\nFinally, as this is our first visit to the coast, I should be glad of some guidance on what there is to do nearby. Does the hotel itself arrange boat trips or fishing, and are there any places of historical interest within an hour's drive that you would recommend for children?\n\nYours faithfully,\nJ Singh"
+ },
+ {
+  "id": "wg-38",
+  "title": "Asking your manager for time off",
+  "register": "Semi-formal",
+  "prompts": [
+   "You are working for a company. You need to take some time off work and want to ask your manager about this. Write a letter to your manager. In your letter \n• explain why you want to take time off work \n• give details of the amount of time you need \n• suggest how your work could be covered while you are away\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Mr Bedi,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Explain why you want time off",
+     "kw": [
+      "family|wedding|illness|ill|operation|hospital|funeral|personal|studies|exam",
+      "need to",
+      "reason",
+      "because",
+      "asking for|requesting|request"
+     ]
+    },
+    {
+     "label": "Give details of how much time",
+     "kw": [
+      "\\d+ (days|weeks)",
+      "two weeks|three weeks|a week|a fortnight|a month",
+      "from .* (to|until)",
+      "leave",
+      "between"
+     ]
+    },
+    {
+     "label": "Suggest how your work could be covered",
+     "kw": [
+      "cover",
+      "colleague|team|deputy|assistant",
+      "hand over|handover",
+      "complete .* before",
+      "available (by|on) (phone|email)",
+      "brief",
+      "notes",
+      "delegat"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+(mr|ms|mrs|miss|dr)\\s+\\w+",
+   "greetShow": "Dear Mr Bedi,",
+   "closeRe": "yours\\s+sincerely",
+   "closeShow": "Yours sincerely,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing concerning…",
+   "I hope you are keeping well. I am writing about…",
+   "As you know,…",
+   "You will remember that…",
+   "I wonder whether it might be possible to…",
+   "I very much hope that, given the circumstances, you would be prepared to…",
+   "Thank you very much for your help with this.",
+   "I look forward to hearing from you."
+  ],
+  "sampleText": "Dear Mr Bedi,\n\nI am writing to request a period of leave, and to set out how my work might be covered while I am away.\nMy father is to undergo a hip replacement at the PGI in Chandigarh on 4 August. He lives alone and will be unable to manage the stairs for some weeks afterwards, and as my brother is posted overseas, I am the only member of the family able to look after him.\nI should therefore like to take three weeks' leave, from Monday 3 August to Friday 21 August inclusive. Eleven days of this are annual leave I have not yet used; for the remaining four I would be glad to take unpaid leave, or to make the time up on Saturdays in September, whichever you prefer.\nAs for cover, the quarterly report will be finished and submitted before I go. Rajiv has worked alongside me on the Ludhiana account since April and knows it well, and he has told me he is willing to take it on in my absence. I will leave full written handover notes and can be reached by telephone throughout.\n\nYours sincerely,\nSimran Kaur"
+ },
+ {
+  "id": "wg-39",
+  "title": "Asking a landlord for repairs",
+  "register": "Semi-formal",
+  "prompts": [
+   "You are renting a house. Some things in the house need repairing and you have already mentioned them to your landlord once. Write a letter to your landlord. In your letter \n• remind him or her of the problems \n• explain how they are affecting you \n• say what you would like to be done and by when\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Mr Chadha,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Remind the landlord of the problems",
+     "kw": [
+      "as i mentioned|i mentioned|spoke to you|last month|some weeks ago",
+      "still",
+      "not been (repaired|fixed)",
+      "remind",
+      "heating|boiler|tap|leak|window|door|damp|shower|roof"
+     ]
+    },
+    {
+     "label": "Explain how they affect you",
+     "kw": [
+      "cold",
+      "cannot|can't",
+      "difficult",
+      "sleep",
+      "children",
+      "bill(s)?",
+      "damp|mould|health",
+      "affect",
+      "every (day|night|morning)"
+     ]
+    },
+    {
+     "label": "Say what you want done and by when",
+     "kw": [
+      "would like|would be grateful|ask(ing)? you to",
+      "repair|fix|replace|send someone",
+      "by the end of",
+      "within (a|two|\\d+)",
+      "before",
+      "as soon as possible",
+      "arrange"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+(mr|ms|mrs|miss|dr)\\s+\\w+",
+   "greetShow": "Dear Mr Chadha,",
+   "closeRe": "yours\\s+sincerely",
+   "closeShow": "Yours sincerely,",
+   "tone": "formal"
+  },
+  "phrases": [
+   "I am writing concerning…",
+   "I hope you are keeping well. I am writing about…",
+   "As you know,…",
+   "You will remember that…",
+   "I wonder whether it might be possible to…",
+   "I very much hope that, given the circumstances, you would be prepared to…",
+   "Thank you very much for your help with this.",
+   "I look forward to hearing from you."
+  ],
+  "sampleText": "Dear Mr Chadha,\n\nI am writing to follow up our conversation of 2 October about the repairs needed at 14 Model Town, which I am afraid have not yet been carried out.\nThere are two outstanding problems. The first is the geyser in the upstairs bathroom, which has produced only cold water since the end of September. The second is the window in the back bedroom; the frame has warped and it can no longer be closed properly, so rain comes in whenever the wind is from the east.\nBoth are now causing real difficulty. With winter coming, the children are having to bathe downstairs in the kitchen, and the damp patch beneath the bedroom window has spread across most of that wall. I am concerned that if it is left much longer the plaster will have to be replaced, which will cost you a good deal more than the repair itself.\nI would be grateful if you could arrange for a plumber and a carpenter to call before the end of the month. I am at home on Saturdays and can be there at any time that suits them.\n\nYours sincerely,\nNavdeep Sharma"
+ },
+ {
+  "id": "wg-40",
+  "title": "Thanking friends for a holiday and photos",
+  "register": "Informal",
+  "prompts": [
+   "Last month you had a holiday overseas where you stayed with some friends. They have just sent you some photos of your holiday. Write a letter to your friends. In your letter \n• thank them for the photos and for the holiday \n• explain why you didn't write earlier \n• invite them to come and stay with you\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Taufik and Lina,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Thank them for the photos and the holiday",
+     "kw": [
+      "thank you|thanks",
+      "photo(s|graph)",
+      "lovely|wonderful|brilliant|great",
+      "holiday|stay(ed|ing)?",
+      "looking at them",
+      "brought it all back"
+     ]
+    },
+    {
+     "label": "Explain why you didn't write earlier",
+     "kw": [
+      "sorry|apolog",
+      "busy",
+      "work|exams|moving|ill",
+      "meant to",
+      "haven't written|hadn't written|didn't write",
+      "weeks|time has"
+     ]
+    },
+    {
+     "label": "Invite them to stay with you",
+     "kw": [
+      "come|visit|stay",
+      "you must|why don't you|how about|would love",
+      "any time|whenever",
+      "room|spare room",
+      "next (summer|year|month)",
+      "let me know"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+\\w+",
+   "greetShow": "Dear Taufik and Lina,",
+   "closeRe": "(lots of love|love|best wishes|take care)",
+   "closeShow": "Lots of love,",
+   "tone": "informal"
+  },
+  "phrases": [
+   "How are you? It feels like ages since we last caught up.",
+   "Hope you're doing well — sorry it's taken me so long to write!",
+   "Anyway, I'm writing because…",
+   "I wanted to tell you about…",
+   "Any chance you could come over for…?",
+   "Do you fancy…?",
+   "Anyway, I'd better get going. Write back soon!",
+   "Give my love to everyone at home."
+  ],
+  "sampleText": "Dear Taufik and Lina,\n\nThe photos arrived this morning and they're wonderful — thank you both so much. The one of us all on the beach at sunset is going straight on the wall. I'd completely forgotten about the boat trip until I saw it.\nAnd thank you for the fortnight itself. I know how much trouble you went to, giving up your own bedroom and driving us halfway across the island, and I don't think I said so properly at the time.\nI'm sorry I've taken a month to write. Two days after I got back, my boss sent me to Wellington for a fortnight's training, and I've been catching up ever since. No excuse really — I should have sent you a line from the airport.\nAnyway, now it's your turn. Why don't you come and stay with us in the spring? March and April are the best months here, before it gets too hot, and we've got the spare room ready. We could take you up to the hills for a few days and show you the Golden Temple. Have a look at your dates and let me know — it would be lovely to have you.\n\nLots of love,\nVikram"
+ },
+ {
+  "id": "wg-41",
+  "title": "Asking a friend abroad for help finding work",
+  "register": "Informal",
+  "prompts": [
+   "You are going to another country to study. You would like to do a part-time job while you are studying, so you want to ask a friend who lives there for some help. Write a letter to this friend. In your letter \n• give details of your study plans \n• explain why you want to get a part-time job \n• suggest how your friend could help you find a job\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Sally,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Give details of your study plans",
+     "kw": [
+      "study(ing)?",
+      "course|degree|university|college",
+      "start(ing)?",
+      "september|year|term|semester",
+      "move|coming (to|over)",
+      "subject"
+     ]
+    },
+    {
+     "label": "Explain why you want a part-time job",
+     "kw": [
+      "part.?time",
+      "money|rent|expensive|cost of living|fees|save",
+      "experience",
+      "practise my english",
+      "meet people",
+      "need to"
+     ]
+    },
+    {
+     "label": "Suggest how your friend could help",
+     "kw": [
+      "could you|would you mind|do you know|any chance",
+      "keep an eye|look out|ask around",
+      "contacts|friends|anyone",
+      "cv|r[ée]sum[ée]",
+      "caf[ée]|shop|restaurant|campus"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+\\w+",
+   "greetShow": "Dear Sally,",
+   "closeRe": "(best wishes|all the best|love|take care|see you)",
+   "closeShow": "Best wishes,",
+   "tone": "informal"
+  },
+  "phrases": [
+   "How are you? It feels like ages since we last caught up.",
+   "Hope you're doing well — sorry it's taken me so long to write!",
+   "Anyway, I'm writing because…",
+   "I wanted to tell you about…",
+   "Any chance you could come over for…?",
+   "Do you fancy…?",
+   "Anyway, I'd better get going. Write back soon!",
+   "Give my love to everyone at home."
+  ],
+  "sampleText": "Dear Sally,\n\nIt's finally happening — I fly out on the 14th of next month! I'm half excited and half terrified, and I'm writing partly to tell you and partly to ask you a favour.\nI've got a place on a six-month advanced English course at ABC English in Wellington, full-time, mornings and early afternoons. It starts on the 2nd and runs through to June, so my afternoons and weekends will be completely free.\nThat's really why I'm writing. The fees turned out higher than I'd budgeted for, and once I'd looked at what rent costs in the city centre I realised I'll be living on very little indeed. Nothing dramatic — I'd just rather find some part-time work before I arrive than panic about it in week three.\nWould you mind asking around? You know absolutely everyone in Wellington, and I'd be happy with almost anything — cleaning, gardening, babysitting, a few shifts in a café. If you hear of anything, even vaguely, could you pass on my email? I'd be so grateful.\nAnyway, enough about me. How's the new job going? I want to hear all about it when I get there.\n\nBest wishes,\nManpreet"
+ },
+ {
+  "id": "wg-42",
+  "title": "Advising a friend about a camping holiday",
+  "register": "Informal",
+  "prompts": [
+   "A friend of yours is thinking of going on a camping holiday for the first time this summer. He / She has asked for your advice. Write a letter to your friend. In your letter \n• explain why you think your friend would enjoy a camping holiday \n• describe some possible disadvantages \n• say whether you would like to go camping with your friend this summer\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear Emily,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Say why your friend would enjoy it",
+     "kw": [
+      "you(')?d love|you would (love|enjoy)",
+      "fresh air|outdoors|countryside|stars|fire",
+      "cheap|inexpensive|free",
+      "relax|peaceful|get away",
+      "friends|together",
+      "walk|swim|explore"
+     ]
+    },
+    {
+     "label": "Describe some disadvantages",
+     "kw": [
+      "but",
+      "rain|wet|cold|weather",
+      "insect|mosquito|midge",
+      "no (shower|toilet|electricity|wifi)",
+      "uncomfortable|hard ground|sleeping bag",
+      "carry|pack",
+      "downside|drawback"
+     ]
+    },
+    {
+     "label": "Say whether you would go with her",
+     "kw": [
+      "i(')?d love to|i would love to|count me in|i'?m in",
+      "this summer|in (july|august|june)",
+      "we could|let(')?s",
+      "unfortunately|i can(')?t|afraid"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+\\w+",
+   "greetShow": "Dear Emily,",
+   "closeRe": "(love|lots of love|best wishes|all the best|take care)",
+   "closeShow": "Love,",
+   "tone": "informal"
+  },
+  "phrases": [
+   "How are you? It feels like ages since we last caught up.",
+   "Hope you're doing well — sorry it's taken me so long to write!",
+   "Anyway, I'm writing because…",
+   "I wanted to tell you about…",
+   "Any chance you could come over for…?",
+   "Do you fancy…?",
+   "Anyway, I'd better get going. Write back soon!",
+   "Give my love to everyone at home."
+  ],
+  "sampleText": "Dear Emily,\n\nLovely to hear from you — and yes, you absolutely should go camping. I've been every summer since I was nineteen, so you've asked the right person.\nYou'd love it. You're outdoors from the moment you wake up, the whole thing costs about a fifth of what a hotel does, and there's something about sitting round a fire at the end of the day that no holiday resort can give you. You'll also meet people. Campsites are friendly in a way hotels simply aren't — by the second evening you'll know everyone on your row.\nI won't pretend it's all perfect, though. If it rains for three days you will be miserable, so take proper waterproofs and a book. The ground is harder than you think, so spend the money on a decent mat rather than a fancy tent. And the insects in July are no joke — bring repellent.\nAs for me: yes please! I've got two weeks free at the end of August and I'd love to come. Shall I look at a few sites in the hills and send you some options?\n\nLove,\nJaspreet"
+ },
+ {
+  "id": "wg-43",
+  "title": "Advising a friend about your university course",
+  "register": "Informal",
+  "prompts": [
+   "A friend of yours is thinking about applying for the same course that you did at university. He / She has asked for your advice about studying this subject. Write a letter to your friend. In your letter \n• give details of the course you took at the university \n• explain why you recommend the university \n• give some advice about how to apply\n\nWrite at least 150 words. You do NOT need to write any addresses.\n\nBegin your letter as follows:\nDear William,"
+  ],
+  "minutes": 20,
+  "minWords": 150,
+  "check": {
+   "bullets": [
+    {
+     "label": "Give details of the course you took",
+     "kw": [
+      "studied|took|did",
+      "course|degree",
+      "three years|four years|\\d+ years",
+      "module|subject|lecture|seminar|placement|dissertation",
+      "year"
+     ]
+    },
+    {
+     "label": "Explain why you recommend the university",
+     "kw": [
+      "recommend",
+      "lecturer|tutor|staff|teaching",
+      "library|campus|facilit",
+      "friendly|supportive|small groups",
+      "job|career|graduate",
+      "city|town|accommodation"
+     ]
+    },
+    {
+     "label": "Give advice about applying",
+     "kw": [
+      "apply|application",
+      "deadline|by (january|the)",
+      "personal statement|form|reference",
+      "grades|requirement",
+      "my advice|make sure|don(')?t forget|i(')?d suggest",
+      "open day|visit"
+     ]
+    }
+   ],
+   "greetRe": "dear\\s+\\w+",
+   "greetShow": "Dear William,",
+   "closeRe": "(all the best|best wishes|love|take care|good luck)",
+   "closeShow": "All the best,",
+   "tone": "informal"
+  },
+  "phrases": [
+   "How are you? It feels like ages since we last caught up.",
+   "Hope you're doing well — sorry it's taken me so long to write!",
+   "Anyway, I'm writing because…",
+   "I wanted to tell you about…",
+   "Any chance you could come over for…?",
+   "Do you fancy…?",
+   "Anyway, I'd better get going. Write back soon!",
+   "Give my love to everyone at home."
+  ],
+  "sampleText": "Dear William,\n\nGreat to hear you're thinking about it! I loved that course, so this may not be the most impartial advice you'll ever get, but here's everything I know.\nI did the three-year BA in Environmental Science. The first year is broad — chemistry, ecology and a statistics module everyone grumbles about — and you specialise from the second year on. There's a field trip to the Western Ghats in year two that was easily the best fortnight of my degree.\nI'd recommend the place without hesitation, mainly because of the staff. The department is small, so your tutors actually know your name, and Dr Mehra will read a draft of anything you write if you ask her nicely. The library is open until midnight too, which matters more than you'd think in third year.\nOn applying: do it early, because they fill the places on a rolling basis and the last round is brutal. Put real work into the personal statement — they care far more about why you want it than about your grades. And mention the field trip. They like knowing you've read the course description properly.\nGive me a ring if you want to talk it through.\n\nAll the best,\nJeanine"
  }
 ]

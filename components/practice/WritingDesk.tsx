@@ -85,7 +85,7 @@ export default function WritingDesk({ task, start }: { task: WritingTask; start?
     setDone(result);
     window.scrollTo({ top: 0, behavior: "smooth" });
 
-    if (task.kind === "task1") {
+    if (task.kind === "task1" || task.kind === "gt1") {
       setSample({ state: "loading" });
       fetch("/api/practice/writing/sample", {
         method: "POST",
@@ -334,7 +334,7 @@ function Report({ done, elapsed, restart, phrases, letter, report, saved, why, s
 
           {sample?.state === "short" && (
             <p className="wr-savednote">
-              The model answer opens once you have written a full report — at least {sample.need} words.
+              The model answer opens once you have written a full {report ? "report" : "letter"} — at least {sample.need} words.
               Write more and press “Check again”.
             </p>
           )}
@@ -342,9 +342,9 @@ function Report({ done, elapsed, restart, phrases, letter, report, saved, why, s
             <details className="wr-model wr-model-st">
               <summary>Model answer — compare it with yours</summary>
               <p className="pr-note" style={{ marginTop: 8 }}>
-                Look at how it is organised: an introduction in its own words, an overview of the main
-                trends, then the details with figures. Do not copy it — next time, write your own
-                report the same way.
+                {report
+                  ? "Look at how it is organised: an introduction in its own words, an overview of the main trends, then the details with figures. Do not copy it — next time, write your own report the same way."
+                  : "Look at how it is organised: why you are writing, then one paragraph for each bullet, then the right closing line. Check the greeting and the sign-off match. Do not copy it — next time, write your own letter the same way."}
               </p>
               {sample.images.map((src) => (
                 // eslint-disable-next-line @next/next/no-img-element

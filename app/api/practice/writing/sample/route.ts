@@ -9,11 +9,12 @@ export const runtime = "nodejs";
 /** Below this, "I have finished" was pressed on a few lines to peek. */
 const SAMPLE_MIN_WORDS = 80;
 
-/* The model answer for an Academic Task 1 chart, handed over only once the
- * student has written their own report. It is never in the page itself: the
- * browser asks for it after "I have finished", sending what was written, and
- * gets it back only if that is a real attempt. GT letters and Task 2 essays
- * keep their samples teacher-only. */
+/* The model answer for an Academic Task 1 chart or a GT Task 1 letter, handed
+ * over only once the student has written their own. It is never in the page
+ * itself: the browser asks for it after "I have finished", sending what was
+ * written, and gets it back only if that is a real attempt. Task 2 essays keep
+ * their samples teacher-only — an essay copied before any thinking is done is
+ * worth nothing, and there is no fixed shape to compare against. */
 export async function POST(req: NextRequest) {
   const secret = process.env.PRACTICE_SESSION_SECRET ?? "";
   if (!secret) return NextResponse.json({ ok: false, reason: "not signed in" }, { status: 401 });
@@ -25,10 +26,10 @@ export async function POST(req: NextRequest) {
   let b: Record<string, unknown>;
   try { b = await req.json(); } catch { return NextResponse.json({ ok: false, reason: "bad request" }, { status: 400 }); }
   const task = await getWritingTask(String(b.task_id ?? ""));
-  if (!task || task.kind !== "task1" || !task.sampleText) {
+  if (!task || (task.kind !== "task1" && task.kind !== "gt1") || !task.sampleText) {
     return NextResponse.json({ ok: false, reason: "no sample" });
   }
-  if (!allows(s, WRITING_AREAS.task1)) {
+  if (!allows(s, WRITING_AREAS[task.kind === "gt1" ? "gt1" : "task1"])) {
     return NextResponse.json({ ok: false, reason: "not in your course" }, { status: 403 });
   }
   const words = countWords(String(b.body ?? "").slice(0, 20000));
