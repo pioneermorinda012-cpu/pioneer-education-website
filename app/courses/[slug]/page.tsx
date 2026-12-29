@@ -4,6 +4,7 @@ import SiteNav from "../../../components/SiteNav";
 import CourseVideos from "../../../components/CourseVideos";
 import PricingReveal from "../../../components/PricingReveal";
 import PlanPicker from "../../../components/PlanPicker";
+import CourseJsonLd from "@/components/CourseJsonLd";
 import { paymentsReady } from "@/lib/razorpay";
 import type { Metadata } from "next";
 
@@ -48,6 +49,7 @@ export default async function CoursePage({ params }: { params: ParamsPromise }) 
 
   return (
     <>
+      <CourseJsonLd slug={slug} />
       <SiteNav ctaHref={wa} />
 
       <section style={{ paddingBottom: 0 }}>
