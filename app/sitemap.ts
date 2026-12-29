@@ -7,6 +7,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: new Date(), changeFrequency: "weekly", priority: 1 },
     { url: `${BASE_URL}/about`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.8 },
+    // The two pages written for what people search for — "online IELTS
+    // classes", "English for job interviews" — rather than for us by name.
+    { url: `${BASE_URL}/online-ielts`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
+    { url: `${BASE_URL}/english-for-interviews`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
     // Free video lessons. Weekly, because the page reads the YouTube
     // feed and changes whenever a new video is posted — telling Google
     // "monthly" would have it crawling long after the page had moved on.

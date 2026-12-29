@@ -70,7 +70,7 @@ const SEO: Record<string, Seo> = {
  *  can actually buy, as a monthly figure. Same arithmetic the homepage fee
  *  cards and PlanPicker use — a three-month plan divided by three — so the
  *  markup can never quote a price the page does not show. */
-function priceFrom(slug: string): number | null {
+export function priceFrom(slug: string): number | null {
   const course = getCourse(slug);
   if (!course) return null;
   const monthly = course.plans
