@@ -1,0 +1,263 @@
+{
+ "1": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "2": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "3": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "4": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "5": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "6": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "7": {
+  "accept": [
+   "a young age"
+  ],
+  "display": "a young age"
+ },
+ "8": {
+  "accept": [
+   "the ruling monarch"
+  ],
+  "display": "the ruling monarch"
+ },
+ "9": {
+  "accept": [
+   "a nominations system"
+  ],
+  "display": "a nominations system"
+ },
+ "10": {
+  "accept": [
+   "an advisory panel"
+  ],
+  "display": "an advisory panel"
+ },
+ "11": {
+  "any": [
+   "B",
+   "C",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 11,
+  "idx": 0,
+  "display": "B, C and F  (Q11–13, any order)"
+ },
+ "12": {
+  "any": [
+   "B",
+   "C",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 11,
+  "idx": 1,
+  "display": "B, C and F  (Q11–13, any order)"
+ },
+ "13": {
+  "any": [
+   "B",
+   "C",
+   "F"
+  ],
+  "pick": 3,
+  "lead": 11,
+  "idx": 2,
+  "display": "B, C and F  (Q11–13, any order)"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "16": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "17": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "18": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "19": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "20": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "21": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "22": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "23": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "24": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "25": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "26": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "27": {
+  "accept": [
+   "G",
+   "instincts"
+  ],
+  "display": "G — instincts"
+ },
+ "28": {
+  "accept": [
+   "H",
+   "threats"
+  ],
+  "display": "H — threats"
+ },
+ "29": {
+  "accept": [
+   "K",
+   "anxiety"
+  ],
+  "display": "K — anxiety"
+ },
+ "30": {
+  "accept": [
+   "C",
+   "substances"
+  ],
+  "display": "C — substances"
+ },
+ "31": {
+  "accept": [
+   "M",
+   "drop"
+  ],
+  "display": "M — drop"
+ },
+ "32": {
+  "accept": [
+   "J",
+   "systems"
+  ],
+  "display": "J — systems"
+ },
+ "33": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "34": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "35": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "36": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "37": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "38": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "39": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "40": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ }
+}
