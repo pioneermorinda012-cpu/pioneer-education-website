@@ -1,0 +1,251 @@
+{
+ "1": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "2": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "3": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "4": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "5": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "6": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix"
+ },
+ "7": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "8": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "11": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "12": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "13": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "14": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "15": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "16": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "17": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "18": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "19": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "20": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "21": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "22": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "23": {
+  "accept": [
+   "books and activities",
+   "activities and books"
+  ],
+  "display": "books and activities"
+ },
+ "24": {
+  "accept": [
+   "internal regulation",
+   "self-regulation",
+   "self regulation"
+  ],
+  "display": "internal regulation / self-regulation"
+ },
+ "25": {
+  "accept": [
+   "emotional awareness"
+  ],
+  "display": "emotional awareness"
+ },
+ "26": {
+  "accept": [
+   "spoon-feeding",
+   "spoon feeding"
+  ],
+  "display": "spoon-feeding"
+ },
+ "27": {
+  "accept": [
+   "B",
+   "mass production"
+  ],
+  "display": "B — mass production"
+ },
+ "28": {
+  "accept": [
+   "H",
+   "underlying ideas"
+  ],
+  "display": "H — underlying ideas"
+ },
+ "29": {
+  "accept": [
+   "L",
+   "assistants"
+  ],
+  "display": "L — assistants"
+ },
+ "30": {
+  "accept": [
+   "G",
+   "size"
+  ],
+  "display": "G — size"
+ },
+ "31": {
+  "accept": [
+   "D",
+   "public"
+  ],
+  "display": "D — public"
+ },
+ "32": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "33": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "34": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "35": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "36": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "37": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "38": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "39": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "40": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ }
+}

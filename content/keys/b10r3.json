@@ -1,0 +1,249 @@
+{
+ "1": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "2": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "3": {
+  "accept": [
+   "v"
+  ],
+  "display": "v"
+ },
+ "4": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "5": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "6": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "7": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "8": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "9": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "10": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "11": {
+  "accept": [
+   "source of income",
+   "industry"
+  ],
+  "display": "source of income / industry"
+ },
+ "12": {
+  "accept": [
+   "employer"
+  ],
+  "display": "employer"
+ },
+ "13": {
+  "accept": [
+   "domestic tourism"
+  ],
+  "display": "domestic tourism"
+ },
+ "14": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "15": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "16": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "17": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "18": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "19": {
+  "accept": [
+   "sun",
+   "sunlight"
+  ],
+  "display": "sun(light)"
+ },
+ "20": {
+  "accept": [
+   "upper"
+  ],
+  "display": "upper"
+ },
+ "21": {
+  "accept": [
+   "dry"
+  ],
+  "display": "dry"
+ },
+ "22": {
+  "accept": [
+   "north"
+  ],
+  "display": "north"
+ },
+ "23": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "24": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "25": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "26": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "27": {
+  "accept": [
+   "B",
+   "plantation"
+  ],
+  "display": "B — plantation"
+ },
+ "28": {
+  "accept": [
+   "F",
+   "archaeological discovery"
+  ],
+  "display": "F — archaeological discovery"
+ },
+ "29": {
+  "accept": [
+   "I",
+   "animals"
+  ],
+  "display": "I — animals"
+ },
+ "30": {
+  "accept": [
+   "G",
+   "burial urn"
+  ],
+  "display": "G — burial urn"
+ },
+ "31": {
+  "accept": [
+   "D",
+   "bones"
+  ],
+  "display": "D — bones"
+ },
+ "32": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "33": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "34": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "35": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "36": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "37": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "38": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "39": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "40": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ }
+}

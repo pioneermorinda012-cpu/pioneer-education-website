@@ -1,0 +1,251 @@
+{
+ "1": {
+  "accept": [
+   "spread"
+  ],
+  "display": "spread"
+ },
+ "2": {
+  "accept": [
+   "10 times",
+   "ten times",
+   "10",
+   "ten"
+  ],
+  "display": "10 / ten times"
+ },
+ "3": {
+  "accept": [
+   "below"
+  ],
+  "display": "below"
+ },
+ "4": {
+  "accept": [
+   "fuel"
+  ],
+  "display": "fuel"
+ },
+ "5": {
+  "accept": [
+   "seasons",
+   "season"
+  ],
+  "display": "seasons"
+ },
+ "6": {
+  "accept": [
+   "homes",
+   "housing"
+  ],
+  "display": "homes / housing"
+ },
+ "7": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "8": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "9": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "10": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "11": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "12": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "13": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "14": {
+  "accept": [
+   "transformation",
+   "change"
+  ],
+  "display": "transformation / change"
+ },
+ "15": {
+  "accept": [
+   "young age",
+   "very young age"
+  ],
+  "display": "young age"
+ },
+ "16": {
+  "accept": [
+   "optimism"
+  ],
+  "display": "optimism"
+ },
+ "17": {
+  "accept": [
+   "skills",
+   "techniques"
+  ],
+  "display": "skills / techniques"
+ },
+ "18": {
+  "accept": [
+   "negative emotions",
+   "negative feelings"
+  ],
+  "display": "negative emotions / feelings"
+ },
+ "19": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "20": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "21": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "22": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "23": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "24": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "25": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "26": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "27": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "28": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "29": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "30": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "31": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "32": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "33": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "34": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "35": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "36": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "37": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "38": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "39": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "40": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ }
+}
