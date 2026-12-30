@@ -75,7 +75,7 @@ export function allows(s: Pick<Session, "role" | "access"> | null | undefined, n
  * these papers. A paper held back has to stay held back, including for a login
  * made before any of this existed.
  */
-export const LOCKED_SETS: readonly string[] = ["Pioneer BC"];
+export const LOCKED_SETS: readonly string[] = ["Pioneer BC", "Mock Tests"];
 
 export const isLockedSet = (set: string): boolean => LOCKED_SETS.includes(set);
 
