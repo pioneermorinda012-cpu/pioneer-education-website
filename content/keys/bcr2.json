@@ -1,0 +1,243 @@
+{
+ "1": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "2": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "3": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "4": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "5": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "6": {
+  "accept": [
+   "Emmanuel Chabrier"
+  ],
+  "display": "Emmanuel Chabrier"
+ },
+ "7": {
+  "accept": [
+   "a black bodice"
+  ],
+  "display": "a black bodice"
+ },
+ "8": {
+  "accept": [
+   "an auditorium"
+  ],
+  "display": "an auditorium"
+ },
+ "9": {
+  "accept": [
+   "a trapeze artist"
+  ],
+  "display": "a trapeze artist"
+ },
+ "10": {
+  "accept": [
+   "a private studio",
+   "Manet's private studio"
+  ],
+  "display": "a private studio"
+ },
+ "11": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "12": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "14": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "15": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "16": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "17": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix"
+ },
+ "18": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "19": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "20": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "21": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "22": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "23": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "24": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "25": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "26": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "27": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "28": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "29": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "30": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "31": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "32": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "33": {
+  "accept": [
+   "a safety net"
+  ],
+  "display": "a safety net"
+ },
+ "34": {
+  "accept": [
+   "Albert Mummery"
+  ],
+  "display": "Albert Mummery"
+ },
+ "35": {
+  "accept": [
+   "unclimbed"
+  ],
+  "display": "unclimbed"
+ },
+ "36": {
+  "accept": [
+   "clean climbing"
+  ],
+  "display": "clean climbing"
+ },
+ "37": {
+  "accept": [
+   "nuts"
+  ],
+  "display": "nuts"
+ },
+ "38": {
+  "accept": [
+   "rappel bolting"
+  ],
+  "display": "rappel bolting"
+ },
+ "39": {
+  "accept": [
+   "technical mastery"
+  ],
+  "display": "technical mastery"
+ },
+ "40": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ }
+}
