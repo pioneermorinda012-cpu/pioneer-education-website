@@ -1,0 +1,265 @@
+{
+ "1": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "2": {
+  "accept": [
+   "ix"
+  ],
+  "display": "ix"
+ },
+ "3": {
+  "accept": [
+   "iii"
+  ],
+  "display": "iii"
+ },
+ "4": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "5": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "6": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "7": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "8": {
+  "accept": [
+   "viii"
+  ],
+  "display": "viii"
+ },
+ "9": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "10": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "11": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "12": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "16": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "17": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "18": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "19": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "20": {
+  "accept": [
+   "his sponsors",
+   "sponsors"
+  ],
+  "display": "his sponsors"
+ },
+ "21": {
+  "accept": [
+   "a set of appendices",
+   "set of appendices",
+   "appendices"
+  ],
+  "display": "set of appendices"
+ },
+ "22": {
+  "accept": [
+   "computer generated music",
+   "computer-generated music"
+  ],
+  "display": "computer generated music"
+ },
+ "23": {
+  "accept": [
+   "correspondence",
+   "her correspondence",
+   "correspondence with Babbage"
+  ],
+  "display": "correspondence"
+ },
+ "24": {
+  "accept": [
+   "conceptual vision",
+   "a conceptual vision"
+  ],
+  "display": "conceptual vision"
+ },
+ "25": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "26": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "27": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "28": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "29": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "30": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "31": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "32": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "33": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "34": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "35": {
+  "any": [
+   "C",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 35,
+  "idx": 0,
+  "display": "C and E  (Q35–36, either order)"
+ },
+ "36": {
+  "any": [
+   "C",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 35,
+  "idx": 1,
+  "display": "C and E  (Q35–36, either order)"
+ },
+ "37": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "38": {
+  "any": [
+   "A",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 38,
+  "idx": 0,
+  "display": "A and C  (Q38–39, either order)"
+ },
+ "39": {
+  "any": [
+   "A",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 38,
+  "idx": 1,
+  "display": "A and C  (Q38–39, either order)"
+ },
+ "40": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ }
+}

@@ -2602,5 +2602,19 @@
   "mode": "reading",
   "sections": 3,
   "keyed": true
+ },
+ {
+  "id": "bcr4",
+  "skill": "AR",
+  "skillLabel": "Academic Reading",
+  "set": "Pioneer BC",
+  "label": "Reading Test 4",
+  "order": 4,
+  "name": "BCR4 — Pioneer BC Reading Test 4",
+  "minutes": 60,
+  "total": 40,
+  "mode": "reading",
+  "sections": 3,
+  "keyed": true
  }
 ]
