@@ -1,0 +1,249 @@
+{
+ "1": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "2": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "3": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "6": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "7": {
+  "accept": [
+   "C",
+   "cellulose"
+  ],
+  "display": "C — cellulose"
+ },
+ "8": {
+  "accept": [
+   "M",
+   "secretions"
+  ],
+  "display": "M — secretions"
+ },
+ "9": {
+  "accept": [
+   "F",
+   "fertilisers"
+  ],
+  "display": "F — fertilisers"
+ },
+ "10": {
+  "accept": [
+   "D",
+   "exchanging"
+  ],
+  "display": "D — exchanging"
+ },
+ "11": {
+  "accept": [
+   "N",
+   "sustainable"
+  ],
+  "display": "N — sustainable"
+ },
+ "12": {
+  "accept": [
+   "O",
+   "environment"
+  ],
+  "display": "O — environment"
+ },
+ "13": {
+  "accept": [
+   "E",
+   "energy"
+  ],
+  "display": "E — energy"
+ },
+ "14": {
+  "accept": [
+   "iv"
+  ],
+  "display": "iv"
+ },
+ "15": {
+  "accept": [
+   "vii"
+  ],
+  "display": "vii"
+ },
+ "16": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "17": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "18": {
+  "accept": [
+   "vi"
+  ],
+  "display": "vi"
+ },
+ "19": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "20": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "21": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "22": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "23": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "24": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "25": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "26": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "27": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "28": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "29": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "30": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "31": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "32": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "33": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "34": {
+  "accept": [
+   "J"
+  ],
+  "display": "J"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "37": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "38": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "39": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "40": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ }
+}
