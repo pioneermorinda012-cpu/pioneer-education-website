@@ -1,0 +1,248 @@
+{
+ "1": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "2": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "3": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "4": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "5": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "6": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "7": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "8": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "9": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "10": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "11": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "12": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "15": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "16": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "17": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "18": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "19": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "20": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "21": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "22": {
+  "accept": [
+   "food bills",
+   "food costs",
+   "bills",
+   "costs"
+  ],
+  "display": "food bills / costs"
+ },
+ "23": {
+  "accept": [
+   "modern intensive farming",
+   "intensive farming"
+  ],
+  "display": "(modern) intensive farming"
+ },
+ "24": {
+  "accept": [
+   "organic farming"
+  ],
+  "display": "organic farming"
+ },
+ "25": {
+  "accept": [
+   "Greener Food Standard",
+   "a Greener Food Standard"
+  ],
+  "display": "Greener Food Standard"
+ },
+ "26": {
+  "accept": [
+   "farmers and consumers",
+   "consumers and farmers"
+  ],
+  "display": "farmers and consumers"
+ },
+ "27": {
+  "accept": [
+   "ii"
+  ],
+  "display": "ii"
+ },
+ "28": {
+  "accept": [
+   "v"
+  ],
+  "display": "v"
+ },
+ "29": {
+  "accept": [
+   "x"
+  ],
+  "display": "x"
+ },
+ "30": {
+  "accept": [
+   "i"
+  ],
+  "display": "i"
+ },
+ "31": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "32": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "33": {
+  "accept": [
+   "NO"
+  ],
+  "display": "NO"
+ },
+ "34": {
+  "accept": [
+   "YES"
+  ],
+  "display": "YES"
+ },
+ "35": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "36": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "37": {
+  "accept": [
+   "I"
+  ],
+  "display": "I"
+ },
+ "38": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "39": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "40": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ }
+}
