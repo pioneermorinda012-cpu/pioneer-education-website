@@ -1,0 +1,250 @@
+{
+ "1": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "2": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "3": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "4": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "5": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "6": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "7": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "8": {
+  "accept": [
+   "wooden pulleys",
+   "pulleys"
+  ],
+  "display": "(wooden) pulleys"
+ },
+ "9": {
+  "accept": [
+   "stone"
+  ],
+  "display": "stone"
+ },
+ "10": {
+  "accept": [
+   "accomplished sailors",
+   "sailors"
+  ],
+  "display": "(accomplished) sailors"
+ },
+ "11": {
+  "accept": [
+   "modern glider",
+   "glider"
+  ],
+  "display": "(modern) glider"
+ },
+ "12": {
+  "accept": [
+   "flight"
+  ],
+  "display": "flight"
+ },
+ "13": {
+  "accept": [
+   "messages"
+  ],
+  "display": "messages"
+ },
+ "14": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "15": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "16": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "17": {
+  "accept": [
+   "NOT GIVEN"
+  ],
+  "display": "NOT GIVEN"
+ },
+ "18": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "19": {
+  "accept": [
+   "TRUE"
+  ],
+  "display": "TRUE"
+ },
+ "20": {
+  "accept": [
+   "FALSE"
+  ],
+  "display": "FALSE"
+ },
+ "21": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "22": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "23": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "24": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "25": {
+  "accept": [
+   "K"
+  ],
+  "display": "K"
+ },
+ "26": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "27": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "28": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "29": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "30": {
+  "accept": [
+   "B",
+   "unexpected"
+  ],
+  "display": "B — unexpected"
+ },
+ "31": {
+  "accept": [
+   "D",
+   "the same amount of"
+  ],
+  "display": "D — the same amount of"
+ },
+ "32": {
+  "accept": [
+   "F",
+   "performed at about the same level as"
+  ],
+  "display": "F — performed at about the same level as"
+ },
+ "33": {
+  "accept": [
+   "I",
+   "made more mistakes than"
+  ],
+  "display": "I — made more mistakes than"
+ },
+ "34": {
+  "accept": [
+   "B",
+   "unexpected"
+  ],
+  "display": "B — unexpected"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "37": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "38": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "39": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "40": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ }
+}

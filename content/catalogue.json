@@ -2616,5 +2616,19 @@
   "mode": "reading",
   "sections": 3,
   "keyed": true
+ },
+ {
+  "id": "b7r4",
+  "skill": "AR",
+  "skillLabel": "Academic Reading",
+  "set": "B7",
+  "label": "Reading Test 4",
+  "order": 4,
+  "name": "B7R4 — Reading Test 4",
+  "minutes": 60,
+  "total": 40,
+  "mode": "reading",
+  "sections": 3,
+  "keyed": true
  }
 ]
