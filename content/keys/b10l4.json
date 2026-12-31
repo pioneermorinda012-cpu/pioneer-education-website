@@ -1,0 +1,266 @@
+{
+ "1": {
+  "accept": [
+   "Pargetter"
+  ],
+  "display": "Pargetter"
+ },
+ "2": {
+  "accept": [
+   "East"
+  ],
+  "display": "East"
+ },
+ "3": {
+  "accept": [
+   "library"
+  ],
+  "display": "library"
+ },
+ "4": {
+  "accept": [
+   "morning",
+   "mornings"
+  ],
+  "display": "morning / mornings"
+ },
+ "5": {
+  "accept": [
+   "postbox",
+   "post box"
+  ],
+  "display": "postbox"
+ },
+ "6": {
+  "accept": [
+   "prices",
+   "price"
+  ],
+  "display": "prices"
+ },
+ "7": {
+  "accept": [
+   "glass"
+  ],
+  "display": "glass"
+ },
+ "8": {
+  "accept": [
+   "cooker"
+  ],
+  "display": "cooker"
+ },
+ "9": {
+  "accept": [
+   "week"
+  ],
+  "display": "week"
+ },
+ "10": {
+  "accept": [
+   "fence"
+  ],
+  "display": "fence"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "12": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "14": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "15": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "16": {
+  "accept": [
+   "trains",
+   "train"
+  ],
+  "display": "trains"
+ },
+ "17": {
+  "accept": [
+   "dark"
+  ],
+  "display": "dark"
+ },
+ "18": {
+  "accept": [
+   "games",
+   "game"
+  ],
+  "display": "games"
+ },
+ "19": {
+  "accept": [
+   "guided tour"
+  ],
+  "display": "guided tour"
+ },
+ "20": {
+  "accept": [
+   "ladder",
+   "ladders"
+  ],
+  "display": "ladder / ladders"
+ },
+ "21": {
+  "any": [
+   "A",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 21,
+  "idx": 0,
+  "display": "A and E  (Q21–22, either order)"
+ },
+ "22": {
+  "any": [
+   "A",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 21,
+  "idx": 1,
+  "display": "A and E  (Q21–22, either order)"
+ },
+ "23": {
+  "any": [
+   "B",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 23,
+  "idx": 0,
+  "display": "B and C  (Q23–24, either order)"
+ },
+ "24": {
+  "any": [
+   "B",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 23,
+  "idx": 1,
+  "display": "B and C  (Q23–24, either order)"
+ },
+ "25": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "26": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "27": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "28": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "29": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "32": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "33": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "34": {
+  "accept": [
+   "metal",
+   "metals"
+  ],
+  "display": "metal / metals"
+ },
+ "35": {
+  "accept": [
+   "space"
+  ],
+  "display": "space"
+ },
+ "36": {
+  "accept": [
+   "memory"
+  ],
+  "display": "memory"
+ },
+ "37": {
+  "accept": [
+   "solar"
+  ],
+  "display": "solar"
+ },
+ "38": {
+  "accept": [
+   "oil"
+  ],
+  "display": "oil"
+ },
+ "39": {
+  "accept": [
+   "waste"
+  ],
+  "display": "waste"
+ },
+ "40": {
+  "accept": [
+   "tests",
+   "test"
+  ],
+  "display": "tests"
+ }
+}

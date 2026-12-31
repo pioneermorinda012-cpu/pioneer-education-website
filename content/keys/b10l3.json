@@ -1,0 +1,258 @@
+{
+ "1": {
+  "accept": [
+   "4",
+   "four"
+  ],
+  "display": "4"
+ },
+ "2": {
+  "accept": [
+   "46 Wombat"
+  ],
+  "display": "46 Wombat"
+ },
+ "3": {
+  "accept": [
+   "Thursday"
+  ],
+  "display": "Thursday"
+ },
+ "4": {
+  "accept": [
+   "8.30",
+   "8:30"
+  ],
+  "display": "8.30"
+ },
+ "5": {
+  "accept": [
+   "red"
+  ],
+  "display": "red"
+ },
+ "6": {
+  "accept": [
+   "lunch"
+  ],
+  "display": "lunch"
+ },
+ "7": {
+  "accept": [
+   "glasses"
+  ],
+  "display": "glasses"
+ },
+ "8": {
+  "accept": [
+   "BALL",
+   "Ball"
+  ],
+  "display": "BALL"
+ },
+ "9": {
+  "accept": [
+   "aunt"
+  ],
+  "display": "aunt"
+ },
+ "10": {
+  "accept": [
+   "month"
+  ],
+  "display": "month"
+ },
+ "11": {
+  "any": [
+   "C",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 11,
+  "idx": 0,
+  "display": "C and E  (Q11–12, either order)"
+ },
+ "12": {
+  "any": [
+   "C",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 11,
+  "idx": 1,
+  "display": "C and E  (Q11–12, either order)"
+ },
+ "13": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "14": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "15": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "16": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "17": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "18": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "19": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "20": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "21": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "22": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "23": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "24": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "25": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "26": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "27": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "28": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "29": {
+  "accept": [
+   "G"
+  ],
+  "display": "G"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "achievement",
+   "achievements"
+  ],
+  "display": "achievement / achievements"
+ },
+ "32": {
+  "accept": [
+   "personality",
+   "character"
+  ],
+  "display": "personality / character"
+ },
+ "33": {
+  "accept": [
+   "situational"
+  ],
+  "display": "Situational"
+ },
+ "34": {
+  "accept": [
+   "friend"
+  ],
+  "display": "friend"
+ },
+ "35": {
+  "accept": [
+   "aspirations",
+   "ambitions"
+  ],
+  "display": "aspirations / ambitions"
+ },
+ "36": {
+  "accept": [
+   "style"
+  ],
+  "display": "style"
+ },
+ "37": {
+  "accept": [
+   "development"
+  ],
+  "display": "development"
+ },
+ "38": {
+  "accept": [
+   "vision"
+  ],
+  "display": "vision"
+ },
+ "39": {
+  "accept": [
+   "structures",
+   "structure"
+  ],
+  "display": "structures"
+ },
+ "40": {
+  "accept": [
+   "innovation",
+   "innovations"
+  ],
+  "display": "innovation / innovations"
+ }
+}
