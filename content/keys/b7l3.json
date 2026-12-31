@@ -1,0 +1,259 @@
+{
+ "1": {
+  "accept": [
+   "business"
+  ],
+  "display": "business"
+ },
+ "2": {
+  "accept": [
+   "third",
+   "3rd"
+  ],
+  "display": "third"
+ },
+ "3": {
+  "accept": [
+   "Sports Centre",
+   "Sport Centre",
+   "Sports Center",
+   "Sport Center"
+  ],
+  "display": "Sport(s) Centre"
+ },
+ "4": {
+  "accept": [
+   "a cleaner",
+   "cleaner"
+  ],
+  "display": "(a) cleaner"
+ },
+ "5": {
+  "accept": [
+   "Library"
+  ],
+  "display": "Library"
+ },
+ "6": {
+  "accept": [
+   "International House"
+  ],
+  "display": "International House"
+ },
+ "7": {
+  "accept": [
+   "B659"
+  ],
+  "display": "B659"
+ },
+ "8": {
+  "accept": [
+   "an office assistant",
+   "office assistant"
+  ],
+  "display": "(an) office assistant"
+ },
+ "9": {
+  "accept": [
+   "answer the phone",
+   "answer phone",
+   "answering the phone"
+  ],
+  "display": "answer (the) phone"
+ },
+ "10": {
+  "accept": [
+   "11.30",
+   "11:30"
+  ],
+  "display": "11.30"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "12": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "14": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "15": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "16": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "17": {
+  "accept": [
+   "forest"
+  ],
+  "display": "forest"
+ },
+ "18": {
+  "accept": [
+   "temple"
+  ],
+  "display": "temple"
+ },
+ "19": {
+  "accept": [
+   "waterfall"
+  ],
+  "display": "waterfall"
+ },
+ "20": {
+  "accept": [
+   "village"
+  ],
+  "display": "village"
+ },
+ "21": {
+  "accept": [
+   "cigar"
+  ],
+  "display": "cigar"
+ },
+ "22": {
+  "accept": [
+   "13 different countries",
+   "13 countries",
+   "13",
+   "thirteen countries"
+  ],
+  "display": "13 (different) countries"
+ },
+ "23": {
+  "accept": [
+   "activated"
+  ],
+  "display": "activated"
+ },
+ "24": {
+  "accept": [
+   "50 km",
+   "50 kms",
+   "50 kilometres",
+   "50 kilometers",
+   "50"
+  ],
+  "display": "50 km(s)"
+ },
+ "25": {
+  "accept": [
+   "temperature"
+  ],
+  "display": "temperature"
+ },
+ "26": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "27": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "28": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "29": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "30": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "31": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "32": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "33": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "34": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "35": {
+  "accept": [
+   "business"
+  ],
+  "display": "business"
+ },
+ "36": {
+  "accept": [
+   "kitchen"
+  ],
+  "display": "kitchen"
+ },
+ "37": {
+  "accept": [
+   "world"
+  ],
+  "display": "world"
+ },
+ "38": {
+  "accept": [
+   "escape"
+  ],
+  "display": "escape"
+ },
+ "39": {
+  "accept": [
+   "baby"
+  ],
+  "display": "baby"
+ },
+ "40": {
+  "accept": [
+   "chocolate",
+   "chocolates"
+  ],
+  "display": "chocolate"
+ }
+}

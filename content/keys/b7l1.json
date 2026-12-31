@@ -1,0 +1,263 @@
+{
+ "1": {
+  "accept": [
+   "a taxi",
+   "taxi",
+   "cab",
+   "a cab"
+  ],
+  "display": "(a) taxi / cab"
+ },
+ "2": {
+  "accept": [
+   "city centre",
+   "city center",
+   "centre",
+   "center"
+  ],
+  "display": "city centre / center"
+ },
+ "3": {
+  "accept": [
+   "wait"
+  ],
+  "display": "wait"
+ },
+ "4": {
+  "accept": [
+   "door-to-door",
+   "door to door"
+  ],
+  "display": "door-to-door"
+ },
+ "5": {
+  "accept": [
+   "reserve a seat",
+   "reserve"
+  ],
+  "display": "reserve (a seat)"
+ },
+ "6": {
+  "accept": [
+   "the 17th of October",
+   "17th October",
+   "17 October",
+   "October 17",
+   "the 17th October"
+  ],
+  "display": "(the) 17th (of) October"
+ },
+ "7": {
+  "accept": [
+   "12.30",
+   "12:30"
+  ],
+  "display": "12.30"
+ },
+ "8": {
+  "accept": [
+   "Thomson"
+  ],
+  "display": "Thomson"
+ },
+ "9": {
+  "accept": [
+   "AC 936",
+   "AC936"
+  ],
+  "display": "AC 936"
+ },
+ "10": {
+  "accept": [
+   "3303 8450 2045 6837",
+   "3303845020456837"
+  ],
+  "display": "3303 8450 2045 6837"
+ },
+ "11": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "12": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "13": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "14": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "15": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "16": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "17": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "18": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "19": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "20": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "21": {
+  "accept": [
+   "attitudes",
+   "attitude"
+  ],
+  "display": "attitude(s)"
+ },
+ "22": {
+  "accept": [
+   "gender",
+   "sex"
+  ],
+  "display": "gender / sex"
+ },
+ "23": {
+  "accept": [
+   "creativity",
+   "creativeness"
+  ],
+  "display": "creativity / creativeness"
+ },
+ "24": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "25": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "26": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "27": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "28": {
+  "accept": [
+   "culture"
+  ],
+  "display": "culture"
+ },
+ "29": {
+  "accept": [
+   "profits",
+   "profit"
+  ],
+  "display": "profit(s)"
+ },
+ "30": {
+  "accept": [
+   "stress",
+   "strain"
+  ],
+  "display": "stress / strain"
+ },
+ "31": {
+  "accept": [
+   "April"
+  ],
+  "display": "April"
+ },
+ "32": {
+  "accept": [
+   "children"
+  ],
+  "display": "children"
+ },
+ "33": {
+  "accept": [
+   "repeated"
+  ],
+  "display": "repeated"
+ },
+ "34": {
+  "accept": [
+   "human"
+  ],
+  "display": "human"
+ },
+ "35": {
+  "accept": [
+   "magic"
+  ],
+  "display": "magic"
+ },
+ "36": {
+  "accept": [
+   "distance"
+  ],
+  "display": "distance"
+ },
+ "37": {
+  "accept": [
+   "culture"
+  ],
+  "display": "culture"
+ },
+ "38": {
+  "accept": [
+   "fires",
+   "fire"
+  ],
+  "display": "fire(s)"
+ },
+ "39": {
+  "accept": [
+   "touching"
+  ],
+  "display": "touching"
+ },
+ "40": {
+  "accept": [
+   "intact"
+  ],
+  "display": "intact"
+ }
+}

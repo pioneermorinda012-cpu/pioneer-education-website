@@ -1,0 +1,275 @@
+{
+ "1": {
+  "accept": [
+   "27 Bank Road"
+  ],
+  "display": "27 Bank Road"
+ },
+ "2": {
+  "accept": [
+   "a dentist",
+   "dentist"
+  ],
+  "display": "(a) dentist"
+ },
+ "3": {
+  "accept": [
+   "Sable"
+  ],
+  "display": "Sable"
+ },
+ "4": {
+  "accept": [
+   "Northern Star"
+  ],
+  "display": "Northern Star"
+ },
+ "5": {
+  "accept": [
+   "stolen"
+  ],
+  "display": "stolen"
+ },
+ "6": {
+  "accept": [
+   "Paynter"
+  ],
+  "display": "Paynter"
+ },
+ "7": {
+  "accept": [
+   "brother-in-law",
+   "brother in law"
+  ],
+  "display": "brother-in-law"
+ },
+ "8": {
+  "accept": [
+   "travelling to work",
+   "travel to work",
+   "travelling work",
+   "work",
+   "travelling",
+   "travel"
+  ],
+  "display": "(travelling) (to) work"
+ },
+ "9": {
+  "accept": [
+   "Red Flag"
+  ],
+  "display": "Red Flag"
+ },
+ "10": {
+  "accept": [
+   "450"
+  ],
+  "display": "450"
+ },
+ "11": {
+  "accept": [
+   "City Bridge"
+  ],
+  "display": "City Bridge"
+ },
+ "12": {
+  "accept": [
+   "Newtown"
+  ],
+  "display": "Newtown"
+ },
+ "13": {
+  "accept": [
+   "6.30",
+   "6:30"
+  ],
+  "display": "6.30"
+ },
+ "14": {
+  "accept": [
+   "formal garden",
+   "garden",
+   "formal gardens",
+   "gardens"
+  ],
+  "display": "(formal) garden"
+ },
+ "15": {
+  "accept": [
+   "Tower Restaurant",
+   "Restaurant"
+  ],
+  "display": "(Tower) Restaurant"
+ },
+ "16": {
+  "accept": [
+   "views",
+   "view"
+  ],
+  "display": "view(s)"
+ },
+ "17": {
+  "accept": [
+   "history"
+  ],
+  "display": "history"
+ },
+ "18": {
+  "accept": [
+   "7 screen",
+   "seven screen",
+   "7-screen"
+  ],
+  "display": "7 screen"
+ },
+ "19": {
+  "accept": [
+   "every 20 minutes",
+   "20 minutes",
+   "every twenty minutes"
+  ],
+  "display": "every 20 minutes"
+ },
+ "20": {
+  "accept": [
+   "Central Station",
+   "from Central Station",
+   "the Central Station"
+  ],
+  "display": "(from/the) Central Station"
+ },
+ "21": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "22": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "23": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "24": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "25": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "26": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "27": {
+  "accept": [
+   "1882 to 1883",
+   "1882-1883",
+   "1882 to 83",
+   "1882-83",
+   "1882 1883"
+  ],
+  "display": "1882 to (18)83"
+ },
+ "28": {
+  "accept": [
+   "signed"
+  ],
+  "display": "signed"
+ },
+ "29": {
+  "any": [
+   "A",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 29,
+  "idx": 0,
+  "display": "A and D  (Q29–30, either order)"
+ },
+ "30": {
+  "any": [
+   "A",
+   "D"
+  ],
+  "pick": 2,
+  "lead": 29,
+  "idx": 1,
+  "display": "A and D  (Q29–30, either order)"
+ },
+ "31": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "32": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "33": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "34": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "35": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "36": {
+  "accept": [
+   "2 directions",
+   "two directions"
+  ],
+  "display": "2 directions"
+ },
+ "37": {
+  "accept": [
+   "confident"
+  ],
+  "display": "confident"
+ },
+ "38": {
+  "accept": [
+   "vision"
+  ],
+  "display": "vision"
+ },
+ "39": {
+  "accept": [
+   "corrections",
+   "correction"
+  ],
+  "display": "corrections"
+ },
+ "40": {
+  "accept": [
+   "balance"
+  ],
+  "display": "balance"
+ }
+}

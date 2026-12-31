@@ -1,0 +1,270 @@
+{
+ "1": {
+  "accept": [
+   "Keiko"
+  ],
+  "display": "Keiko"
+ },
+ "2": {
+  "accept": [
+   "JO6337"
+  ],
+  "display": "JO6337"
+ },
+ "3": {
+  "accept": [
+   "4 months",
+   "four months"
+  ],
+  "display": "4 months"
+ },
+ "4": {
+  "accept": [
+   "Advanced English Studies",
+   "English Studies",
+   "Advanced English",
+   "English"
+  ],
+  "display": "(Advanced) English (Studies)"
+ },
+ "5": {
+  "accept": [
+   "young children",
+   "children"
+  ],
+  "display": "(young) children"
+ },
+ "6": {
+  "accept": [
+   "pets"
+  ],
+  "display": "pets"
+ },
+ "7": {
+  "accept": [
+   "seafood",
+   "sea food"
+  ],
+  "display": "seafood"
+ },
+ "8": {
+  "accept": [
+   "tennis"
+  ],
+  "display": "tennis"
+ },
+ "9": {
+  "accept": [
+   "trains",
+   "the train",
+   "train"
+  ],
+  "display": "trains / (the) train"
+ },
+ "10": {
+  "accept": [
+   "this afternoon",
+   "that afternoon"
+  ],
+  "display": "this / that afternoon"
+ },
+ "11": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "12": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "13": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "14": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "15": {
+  "accept": [
+   "car park",
+   "carpark"
+  ],
+  "display": "car park"
+ },
+ "16": {
+  "accept": [
+   "rose garden"
+  ],
+  "display": "rose garden"
+ },
+ "17": {
+  "accept": [
+   "cafe",
+   "café"
+  ],
+  "display": "café"
+ },
+ "18": {
+  "accept": [
+   "cycling"
+  ],
+  "display": "cycling"
+ },
+ "19": {
+  "accept": [
+   "biology lesson"
+  ],
+  "display": "biology lesson"
+ },
+ "20": {
+  "accept": [
+   "viewing shelter"
+  ],
+  "display": "viewing shelter"
+ },
+ "21": {
+  "accept": [
+   "5",
+   "five"
+  ],
+  "display": "5"
+ },
+ "22": {
+  "accept": [
+   "assessed"
+  ],
+  "display": "assessed"
+ },
+ "23": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "24": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "25": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "26": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "27": {
+  "accept": [
+   "media room"
+  ],
+  "display": "media room"
+ },
+ "28": {
+  "accept": [
+   "resources room",
+   "resource room"
+  ],
+  "display": "resources room"
+ },
+ "29": {
+  "accept": [
+   "embassy"
+  ],
+  "display": "embassy"
+ },
+ "30": {
+  "accept": [
+   "statistics",
+   "stats"
+  ],
+  "display": "statistics / stats"
+ },
+ "31": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "32": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "33": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "34": {
+  "accept": [
+   "water"
+  ],
+  "display": "water"
+ },
+ "35": {
+  "accept": [
+   "meat",
+   "cheese"
+  ],
+  "display": "meat and cheese  (Q35–36, either order)",
+  "pool": [
+   "35",
+   "36"
+  ]
+ },
+ "36": {
+  "accept": [
+   "meat",
+   "cheese"
+  ],
+  "display": "meat and cheese  (Q35–36, either order)",
+  "pool": [
+   "35",
+   "36"
+  ]
+ },
+ "37": {
+  "accept": [
+   "5th taste",
+   "fifth taste",
+   "new taste"
+  ],
+  "display": "5th / new taste"
+ },
+ "38": {
+  "accept": [
+   "common"
+  ],
+  "display": "common"
+ },
+ "39": {
+  "accept": [
+   "bitterness",
+   "bitter"
+  ],
+  "display": "bitterness"
+ },
+ "40": {
+  "accept": [
+   "minerals",
+   "mineral"
+  ],
+  "display": "minerals"
+ }
+}

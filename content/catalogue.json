@@ -2714,5 +2714,61 @@
   "mode": "reading",
   "sections": 3,
   "keyed": true
+ },
+ {
+  "id": "b7l1",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "B7",
+  "label": "Listening Test 1",
+  "order": 11,
+  "name": "B7L1 — Listening Test 1",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
+ },
+ {
+  "id": "b7l2",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "B7",
+  "label": "Listening Test 2",
+  "order": 12,
+  "name": "B7L2 — Listening Test 2",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
+ },
+ {
+  "id": "b7l3",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "B7",
+  "label": "Listening Test 3",
+  "order": 13,
+  "name": "B7L3 — Listening Test 3",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
+ },
+ {
+  "id": "b7l4",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "B7",
+  "label": "Listening Test 4",
+  "order": 14,
+  "name": "B7L4 — Listening Test 4",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
  }
 ]
