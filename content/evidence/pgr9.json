@@ -1,0 +1,154 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "You can only access transition care directly from the hospital."
+  ],
+  "k": "near"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "What is transition care?"
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "If your circumstances allow, it is expected you'll contribute to the cost of your care."
+  ],
+  "k": "near"
+ },
+ "4": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "You can only access transition care directly from the hospital."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "Where do I receive transition care?"
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "Hospitality Department"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "academic calendar"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "1st October"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "nominated contractor"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "permits"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "Concorde Building"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "26 weeks"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "6 weeks"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "£112.75"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "39 weeks"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "antenatal clinics"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "personal circumstances"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "grants"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "insects"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "tomb"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "eruption"
+  ],
+  "k": "exact"
+ }
+}

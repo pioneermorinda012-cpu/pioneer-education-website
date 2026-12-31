@@ -1,0 +1,82 @@
+{
+ "12": {
+  "s": 0,
+  "t": [
+   "competition model"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 0,
+  "t": [
+   "At the Atlanta Olympic Games in 1996, these sliced as much as two per cent off cyclists' and rowers’ times."
+  ],
+  "k": "near"
+ },
+ "20": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "22": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "33": {
+  "s": 2,
+  "t": [
+   "Farming"
+  ],
+  "k": "exact"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "fish"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "sea mammals"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "Thule"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "islands"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 2,
+  "t": [
+   "nomadic"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "nature"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 2,
+  "t": [
+   "imported"
+  ],
+  "k": "exact"
+ }
+}

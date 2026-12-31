@@ -1,0 +1,119 @@
+{
+ "2": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "sewage"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "poisoning"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "drowning"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "gloves"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "tags"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "disconnected"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "objectives"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "review"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "calendar"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "collaboration"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "distraction"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "creativity"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "retention"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "flexible"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "land"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "ball"
+  ],
+  "k": "exact"
+ }
+}

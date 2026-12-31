@@ -1,0 +1,159 @@
+{
+ "9": {
+  "s": 1,
+  "t": [
+   "Both men and women play walking football, but at the moment the netball teams consist only of women."
+  ],
+  "k": "near"
+ },
+ "10": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "11": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "12": {
+  "s": 1,
+  "t": [
+   "Since then, tens of thousands of people — mostly, though not only, over the age of 50 — have started playing, and there are more than 800 walking football clubs."
+  ],
+  "k": "near"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "The local council's Active Lifestyles Team runs sessions at all the council's leisure centres."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "clarification"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "discount"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "disciplinary"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "pain"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "storage"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "machinery"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "list"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "tool"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "energy"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "electronics"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "needs"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "permission"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "limitations"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 4,
+  "t": [
+   "permit"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "earthquake"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "storm"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "roadway"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "pedestrians"
+  ],
+  "k": "exact"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "9": {
+  "s": 1,
+  "t": [
+   "Security"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 1,
+  "t": [
+   "safety"
+  ],
+  "k": "exact"
+ },
+ "11": {
+  "s": 1,
+  "t": [
+   "machinery"
+  ],
+  "k": "exact"
+ },
+ "12": {
+  "s": 1,
+  "t": [
+   "photography"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 1,
+  "t": [
+   "nursery"
+  ],
+  "k": "exact"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "accident"
+  ],
+  "k": "exact"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "asset"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "culture"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "internet"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "union"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "review"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "compromise"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "budget"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "scope creep"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "skills"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "Clear communication"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "interim milestones"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "contingency plans"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "report"
+  ],
+  "k": "exact"
+ },
+ "31": {
+  "s": 4,
+  "t": [
+   "Close on its tail comes another manta ray, and another and another."
+  ],
+  "k": "near"
+ },
+ "35": {
+  "s": 4,
+  "t": [],
+  "k": "none"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "plankton"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "parasites"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "wings"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "brain"
+  ],
+  "k": "exact"
+ }
+}

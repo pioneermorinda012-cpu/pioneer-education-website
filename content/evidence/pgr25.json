@@ -1,0 +1,145 @@
+{
+ "10": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "11": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "13": {
+  "s": 1,
+  "t": [
+   "You might want to try a taster lesson first."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "volunteers"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "consultants"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "decisions"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "efficiency"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "confidence"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "involvement"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "range"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "selection"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "details"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "evaluation"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "implementation"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "lessons"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 4,
+  "t": [
+   "Treasury"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 4,
+  "t": [
+   "commemorative coin"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "ornamental stars"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "Britain"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "red ink"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "colour"
+  ],
+  "k": "exact"
+ }
+}

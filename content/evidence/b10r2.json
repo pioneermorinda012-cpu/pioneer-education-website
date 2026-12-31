@@ -1,0 +1,78 @@
+{
+ "8": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "11": {
+  "s": 0,
+  "t": [
+   "Between about 1650 and 1740, the population in Britain was static."
+  ],
+  "k": "near"
+ },
+ "12": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "books and activities"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "internal regulation"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 1,
+  "t": [
+   "Emotional awareness"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 1,
+  "t": [
+   "spoon-feeding"
+  ],
+  "k": "exact"
+ },
+ "31": {
+  "s": 2,
+  "t": [
+   "public"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "A fundamental difference between paintings and other art forms is that there is no prescribed time over which a painting is viewed."
+  ],
+  "k": "near"
+ },
+ "36": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "Consequently, the dominant critical approach becomes that of the art historian, a specialised academic approach devoted to 'discovering the meaning' of art within the cultural context of its time."
+  ],
+  "k": "near"
+ },
+ "39": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "Such chemical communication can be compared to the human use of visual and auditory channels (as in religious chants, advertising images and jingles, political slogans and martial music) to arouse and propagate moods and attitudes."
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "cellulose"
+  ],
+  "k": "exact"
+ },
+ "11": {
+  "s": 0,
+  "t": [
+   "sustainable"
+  ],
+  "k": "exact"
+ },
+ "12": {
+  "s": 0,
+  "t": [
+   "environment"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 0,
+  "t": [
+   "energy"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "29": {
+  "s": 2,
+  "t": [
+   "At the same time, forests provide raw materials for human activities through their constantly renewed production of wood."
+  ],
+  "k": "near"
+ },
+ "30": {
+  "s": 2,
+  "t": [
+   "As a whole, European countries see forests as performing a triple function: biological, economic and recreational."
+  ],
+  "k": "near"
+ }
+}

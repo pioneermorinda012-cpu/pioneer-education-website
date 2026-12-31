@@ -166,7 +166,9 @@ def stems(test: dict) -> dict:
                         labels[o["l"].lower()] = o["t"]
                 for bank in (g.get("bank") or []):
                     labels[str(bank[0]).lower()] = str(bank[1])
-                put(q["n"], q["stem"], json.dumps(labels))
+                # A "choose TWO/THREE letters" question carries no stem of its own:
+                # the wording lives in its options. Without this the whole run died.
+                put(q["n"], q.get("stem", ""), json.dumps(labels))
     return out
 
 

@@ -1,0 +1,59 @@
+{
+ "16": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "17": {
+  "s": 1,
+  "t": [
+   "In accomplishing this, Woolley suggests, Ada ‘rose above the technical minutiae of Babbage's extraordinary invention’ and revealed its ‘true grandeur’."
+  ],
+  "k": "near"
+ },
+ "18": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "19": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "20": {
+  "s": 1,
+  "t": [
+   "his sponsors"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 1,
+  "t": [
+   "a set of appendices"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 1,
+  "t": [
+   "computer generated music"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "correspondence with Babbage"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "conceptual vision"
+  ],
+  "k": "exact"
+ }
+}

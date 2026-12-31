@@ -1,0 +1,89 @@
+{
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "familiar"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "abilities"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "stimulating"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "potential"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "promotion"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "flexible"
+  ],
+  "k": "exact"
+ },
+ "31": {
+  "s": 4,
+  "t": [
+   "efficient"
+  ],
+  "k": "exact"
+ },
+ "32": {
+  "s": 4,
+  "t": [
+   "food"
+  ],
+  "k": "exact"
+ },
+ "33": {
+  "s": 4,
+  "t": [
+   "hibernation"
+  ],
+  "k": "exact"
+ },
+ "34": {
+  "s": 4,
+  "t": [
+   "blood"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 4,
+  "t": [
+   "temperature"
+  ],
+  "k": "exact"
+ }
+}

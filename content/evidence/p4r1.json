@@ -1,0 +1,187 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "role"
+  ],
+  "k": "exact"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "survival"
+  ],
+  "k": "exact"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "the wild"
+  ],
+  "k": "exact"
+ },
+ "4": {
+  "s": 0,
+  "t": [
+   "protection"
+  ],
+  "k": "exact"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "genes"
+  ],
+  "k": "exact"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "American football"
+  ],
+  "k": "exact"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "passing the ball"
+  ],
+  "k": "exact"
+ },
+ "8": {
+  "s": 0,
+  "t": [
+   "opinions"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "filmed"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "moved her foot"
+  ],
+  "k": "exact"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "headphones"
+  ],
+  "k": "exact"
+ },
+ "15": {
+  "s": 1,
+  "t": [
+   "digital music"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 1,
+  "t": [
+   "the volume"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 1,
+  "t": [
+   "120 decibels"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 1,
+  "t": [
+   "level"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "virtual"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 1,
+  "t": [
+   "moral implications"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 1,
+  "t": [
+   "linguistic creativity"
+  ],
+  "k": "exact"
+ },
+ "33": {
+  "s": 2,
+  "t": [
+   "characteristics"
+  ],
+  "k": "exact"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "identical twins"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "signature"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "In 1880 Henry Faulds suggested that fingerprints could be used to identify convicted criminals."
+  ],
+  "k": "near"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "It makes the ridges develop at different rates, buckling and bending into patterns."
+  ],
+  "k": "near"
+ },
+ "38": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "The Romans tattooed mercenary soldiers to stop them from becoming deserters."
+  ],
+  "k": "near"
+ },
+ "40": {
+  "s": 2,
+  "t": [
+   "The ability to identify a person from a mere fingerprint is a powerful tool in the fight against crime."
+  ],
+  "k": "near"
+ }
+}

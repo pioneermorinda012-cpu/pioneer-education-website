@@ -1,0 +1,178 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "existing phone networks"
+  ],
+  "k": "exact"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "press a button"
+  ],
+  "k": "exact"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "in cars"
+  ],
+  "k": "exact"
+ },
+ "4": {
+  "s": 0,
+  "t": [
+   "the second generation"
+  ],
+  "k": "exact"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "battery design"
+  ],
+  "k": "exact"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "a machine-generated"
+  ],
+  "k": "exact"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "simultaneously"
+  ],
+  "k": "exact"
+ },
+ "8": {
+  "s": 0,
+  "t": [
+   "a paired spectrum"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "the uplink"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "the downlink"
+  ],
+  "k": "exact"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "Its spread is also possible from contaminated airborne particles, such as those that occur when someone coughs or sneezes."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "18": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "19": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "Influenza A, however, has the power to change its genetic make-up."
+  ],
+  "k": "near"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "In 2005, another genetic shift in an influenza A virus was recorded, giving rise to the H5N1 strain, otherwise known as avian flu, or bird flu."
+  ],
+  "k": "near"
+ },
+ "25": {
+  "s": 1,
+  "t": [
+   "the respiratory tract"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 1,
+  "t": [
+   "from human to human"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 2,
+  "t": [
+   "These are the things a seller has to bear in mind when preparing a price list for goods in each country."
+  ],
+  "k": "near"
+ },
+ "28": {
+  "s": 2,
+  "t": [
+   "Where ethical policies are designed to keep the damage to a minimum, fair trade organisations actually work to improve conditions among producers and their communities."
+  ],
+  "k": "near"
+ },
+ "31": {
+  "s": 2,
+  "t": [
+   "Where ethical policies are designed to keep the damage to a minimum, fair trade organisations actually work to improve conditions among producers and their communities."
+  ],
+  "k": "near"
+ },
+ "32": {
+  "s": 2,
+  "t": [
+   "market research"
+  ],
+  "k": "exact"
+ },
+ "33": {
+  "s": 2,
+  "t": [
+   "local government controls"
+  ],
+  "k": "exact"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "price list"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "maximum number of units"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "a limited market"
+  ],
+  "k": "exact"
+ }
+}

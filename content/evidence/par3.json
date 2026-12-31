@@ -1,0 +1,55 @@
+{
+ "13": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "19": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "20": {
+  "s": 1,
+  "t": [
+   "Before the dams were built, the Nile flowed freely, carrying huge quantities of sediment north from Africa's interior to be deposited on the Nile delta."
+  ],
+  "k": "near"
+ },
+ "22": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "The sediment sinks to the bottom of the canals and then is added to fields by farmers or pumped with the water into the four large freshwater lagoons that are located near the outer edges of the delta."
+  ],
+  "k": "near"
+ },
+ "32": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "34": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "Marvin Minsky said in 1967 that within a generation the problem of creating'artificial intelligence' would be substantially solved."
+  ],
+  "k": "near"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "The 1969 film, 2001: A Space Odyssey, featured an intelligent computer called HAL 9000."
+  ],
+  "k": "near"
+ }
+}

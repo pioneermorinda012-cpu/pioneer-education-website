@@ -1,0 +1,80 @@
+{
+ "12": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "19": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "20": {
+  "s": 1,
+  "t": [
+   "In 1985, after the National Literacy Crusade had ended, the infant mortality figures for those who remained illiterate and for those educated in primary school remained more or less unchanged."
+  ],
+  "k": "near"
+ },
+ "21": {
+  "s": 1,
+  "t": [
+   "In the late 1970s, the infant mortality rate for the children of illiterate mothers was around 110 deaths per thousand live births."
+  ],
+  "k": "near"
+ },
+ "22": {
+  "s": 1,
+  "t": [
+   "For those women who learnt to read through the campaign, the infant mortality rate was 84 per thousand, an impressive 21 points lower than for those women who were still illiterate."
+  ],
+  "k": "near"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "For those women who learnt to read through the campaign, the infant mortality rate was 84 per thousand, an impressive 21 points lower than for those women who were still illiterate."
+  ],
+  "k": "near"
+ },
+ "24": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "policy"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "explicit guidelines"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "curriculum"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 2,
+  "t": [
+   "victims"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "playful fighting"
+  ],
+  "k": "exact"
+ }
+}

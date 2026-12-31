@@ -1,0 +1,155 @@
+{
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "8": {
+  "s": 0,
+  "t": [
+   "wooden pulleys"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "stone"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "accomplished sailors"
+  ],
+  "k": "exact"
+ },
+ "11": {
+  "s": 0,
+  "t": [
+   "modern glider"
+  ],
+  "k": "exact"
+ },
+ "12": {
+  "s": 0,
+  "t": [
+   "flight"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 0,
+  "t": [
+   "messages"
+  ],
+  "k": "exact"
+ },
+ "15": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "16": {
+  "s": 1,
+  "t": [
+   "The salmon season in Alaska is not pre-set."
+  ],
+  "k": "near"
+ },
+ "17": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "18": {
+  "s": 1,
+  "t": [
+   "During 2000, commercial catches of Pacific salmon in Alaska exceeded 320,000 tonnes, with an ex-vessel value of over $US260 million."
+  ],
+  "k": "near"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "The salmon season in Alaska is not pre-set."
+  ],
+  "k": "near"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "In 1999, the Marine Stewardship Council (MSC)*** commissioned a review of the Alaska salmon fishery."
+  ],
+  "k": "near"
+ },
+ "26": {
+  "s": 1,
+  "t": [
+   "Seven companies producing Alaska salmon were immediately granted permission to display the MSC logo on their products."
+  ],
+  "k": "near"
+ },
+ "27": {
+  "s": 2,
+  "t": [
+   "And yet most of us have had the experience of having to adjust to sleeping in the mountains or the countryside because it was initially too quiet."
+  ],
+  "k": "near"
+ },
+ "28": {
+  "s": 2,
+  "t": [
+   "This is true even if the individual never actually exercises his or her option to turn the noise off (Glass and Singer, 1972)."
+  ],
+  "k": "near"
+ },
+ "30": {
+  "s": 2,
+  "t": [
+   "unexpected"
+  ],
+  "k": "exact"
+ },
+ "31": {
+  "s": 2,
+  "t": [
+   "the same amount of"
+  ],
+  "k": "exact"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "unexpected"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "In the Glass and Singer study, in which subjects were exposed to bursts of noise as they worked on a task, some subjects heard loud bursts and others heard soft bursts."
+  ],
+  "k": "near"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "For example, high noise levels interfered with the performance of subjects who were required to monitor three dials at a time, a task not unlike that of an aeroplane pilot or an air-traffic controller (Broadbent, 1957)."
+  ],
+  "k": "near"
+ },
+ "40": {
+  "s": 2,
+  "t": [
+   "Similarly, noise did not affect a subject's ability to track a moving line with a steering wheel, but it did interfere with the subject's ability to repeat numbers while tracking (Finkelman and Glass, 1970)."
+  ],
+  "k": "near"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "5": {
+  "s": 0,
+  "t": [
+   "The three most significant types of fragile environment in these respects, and also in terms of the proportion of the Earth's surface they cover, are deserts, mountains and Arctic areas."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "The attraction of these areas is obvious: by definition, wilderness tourism requires little or no initial investment."
+  ],
+  "k": "near"
+ },
+ "9": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "cheese"
+  ],
+  "k": "exact"
+ },
+ "11": {
+  "s": 0,
+  "t": [
+   "tourism"
+  ],
+  "k": "exact"
+ },
+ "12": {
+  "s": 0,
+  "t": [
+   "pottery"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 0,
+  "t": [
+   "jewellery"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "28": {
+  "s": 2,
+  "t": [
+   "Breeding seasons in animals such as birds have evolved to occupy the part of the year in which offspring have the greatest chances of survival."
+  ],
+  "k": "near"
+ },
+ "29": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "30": {
+  "s": 2,
+  "t": [
+   "Long-day plants are adapted for situations that require fertilization by insects, or a long period of seed ripening."
+  ],
+  "k": "near"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "temperatures"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "day-neutral"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "adequate food resources"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "fertilization by insects"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 2,
+  "t": [
+   "suitable rainfall"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "sugarcane"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 2,
+  "t": [
+   "classification"
+  ],
+  "k": "exact"
+ }
+}

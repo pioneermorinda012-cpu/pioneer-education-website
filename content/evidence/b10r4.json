@@ -1,0 +1,117 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "spread"
+  ],
+  "k": "exact"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "10 times"
+  ],
+  "k": "exact"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "below"
+  ],
+  "k": "exact"
+ },
+ "4": {
+  "s": 0,
+  "t": [
+   "fuel"
+  ],
+  "k": "exact"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "seasons"
+  ],
+  "k": "exact"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "housing"
+  ],
+  "k": "exact"
+ },
+ "11": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "transformation"
+  ],
+  "k": "exact"
+ },
+ "15": {
+  "s": 1,
+  "t": [
+   "very young age"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 1,
+  "t": [
+   "optimism"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 1,
+  "t": [
+   "techniques"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 1,
+  "t": [
+   "negative feelings"
+  ],
+  "k": "exact"
+ },
+ "28": {
+  "s": 2,
+  "t": [
+   "In 1919, for example, a humpback whale with a pair of leglike appendages over a metre long, complete with a full set of limb bones, was caught off Vancouver Island in Canada."
+  ],
+  "k": "near"
+ },
+ "30": {
+  "s": 2,
+  "t": [
+   "In other words, metamorphosis in mole salamanders is an atavism."
+  ],
+  "k": "near"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "If these silent genes are somehow switched back on, they argued, long lost traits could reappear."
+  ],
+  "k": "near"
+ },
+ "37": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "If these silent genes are somehow switched back on, they argued, long lost traits could reappear."
+  ],
+  "k": "near"
+ }
+}

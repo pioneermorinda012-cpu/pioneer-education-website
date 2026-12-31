@@ -1,0 +1,138 @@
+{
+ "8": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "13": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "photo"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "screens"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "productivity"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "mobile"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "gossip"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "snacks"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "skills"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "commitment"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "value"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "panel"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "potential"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "organisation"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "courses"
+  ],
+  "k": "exact"
+ },
+ "28": {
+  "s": 4,
+  "t": [
+   "rules"
+  ],
+  "k": "exact"
+ },
+ "29": {
+  "s": 4,
+  "t": [
+   "fairness"
+  ],
+  "k": "exact"
+ },
+ "30": {
+  "s": 4,
+  "t": [
+   "submissive"
+  ],
+  "k": "exact"
+ },
+ "31": {
+  "s": 4,
+  "t": [
+   "biting"
+  ],
+  "k": "exact"
+ },
+ "32": {
+  "s": 4,
+  "t": [
+   "forgiveness"
+  ],
+  "k": "exact"
+ }
+}

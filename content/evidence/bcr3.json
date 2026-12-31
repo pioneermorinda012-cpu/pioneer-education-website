@@ -1,0 +1,71 @@
+{
+ "2": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "5": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "a young age"
+  ],
+  "k": "exact"
+ },
+ "8": {
+  "s": 0,
+  "t": [
+   "the ruling monarch"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "a nominations system"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "an advisory panel"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "28": {
+  "s": 2,
+  "t": [
+   "threats"
+  ],
+  "k": "exact"
+ },
+ "33": {
+  "s": 2,
+  "t": [
+   "Although instances of physical threats have decreased over the years, activation of the fight or flight response has actually increased, largely in response to mental frustrations."
+  ],
+  "k": "near"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "These twin forces, mind chatter and the fight or flight response, have combined to wreak havoc on the modern psyche and have led to a spike in what some studies have suggested is a cause of up to eighty per cent of all illness today:"
+  ],
+  "k": "near"
+ },
+ "38": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ }
+}

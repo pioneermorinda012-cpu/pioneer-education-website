@@ -1,0 +1,182 @@
+{
+ "9": {
+  "s": 1,
+  "t": [
+   "Big Rock Climbing Centre is a modern, friendly professionally run centre offering over 1,200 square metres of fantastic indoor climbing."
+  ],
+  "k": "near"
+ },
+ "10": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "13": {
+  "s": 1,
+  "t": [
+   "Mobile Climbing Wall."
+  ],
+  "k": "near"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "Mobile Climbing Wall."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "research"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "survey"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "What makes your customers tick?"
+  ],
+  "k": "near"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "updates"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "information"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "reputation"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "self-employed"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "average"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "agreement"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "checks"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "train"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "freedom"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "congestion"
+  ],
+  "k": "exact"
+ },
+ "28": {
+  "s": 4,
+  "t": [
+   "myths"
+  ],
+  "k": "exact"
+ },
+ "29": {
+  "s": 4,
+  "t": [
+   "levers"
+  ],
+  "k": "exact"
+ },
+ "30": {
+  "s": 4,
+  "t": [
+   "tools"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 4,
+  "t": [
+   "These were probably activated by levers and powered by human action, although there are descriptions of steam and water being used as sources of power."
+  ],
+  "k": "near"
+ },
+ "36": {
+  "s": 4,
+  "t": [
+   "Palace"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "trades"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "water"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "techniques"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "children"
+  ],
+  "k": "exact"
+ }
+}

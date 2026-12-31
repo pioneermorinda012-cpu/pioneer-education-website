@@ -1,0 +1,96 @@
+{
+ "6": {
+  "s": 0,
+  "t": [
+   "Emmanuel Chabrier"
+  ],
+  "k": "exact"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "a black bodice"
+  ],
+  "k": "exact"
+ },
+ "8": {
+  "s": 0,
+  "t": [
+   "an auditorium"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "a trapeze artist"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "a private studio"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "24": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "33": {
+  "s": 2,
+  "t": [
+   "a safety net"
+  ],
+  "k": "exact"
+ },
+ "34": {
+  "s": 2,
+  "t": [
+   "Albert Mummery"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [
+   "unclimbed"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "clean climbing"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 2,
+  "t": [
+   "nuts"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 2,
+  "t": [
+   "Rappel bolting"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 2,
+  "t": [
+   "technical mastery"
+  ],
+  "k": "exact"
+ }
+}

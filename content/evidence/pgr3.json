@@ -1,0 +1,115 @@
+{
+ "7": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "8": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "9": {
+  "s": 1,
+  "t": [
+   "The scarecrows were dressed in old clothes which the competitors brought with them."
+  ],
+  "k": "near"
+ },
+ "12": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "Alice Cameron, a local farmer, liked one of the scarecrows so much, she bought it to stand on her balcony: she said she didn't need it to scare birds away from her crops, as only bird-scarers that made a noise were effective."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "correct"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "conversation"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "filter"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "fresh"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "flavour"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "bitter"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 2,
+  "t": [
+   "issues"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "relevant information"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "agenda"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "conflicts"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "tension"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "social activity"
+  ],
+  "k": "exact"
+ }
+}

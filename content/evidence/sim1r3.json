@@ -1,0 +1,87 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "practically identical"
+  ],
+  "k": "exact"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "balls of paper"
+  ],
+  "k": "exact"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "female"
+  ],
+  "k": "exact"
+ },
+ "4": {
+  "s": 0,
+  "t": [
+   "fruit flies"
+  ],
+  "k": "exact"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "mosquitofish"
+  ],
+  "k": "exact"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "overall surface area"
+  ],
+  "k": "exact"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "sugar water"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "12": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "industrial"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 1,
+  "t": [
+   "indestructible"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 1,
+  "t": [
+   "seasons"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ }
+}

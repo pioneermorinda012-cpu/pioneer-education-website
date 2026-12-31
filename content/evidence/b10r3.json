@@ -1,0 +1,109 @@
+{
+ "5": {
+  "s": 0,
+  "t": [
+   "According to the World Travel and Tourism Council (1992), 'travel and tourism is the largest industry in the world on virtually any economic measure including value-added capital investment, employment and tax contributions."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "7": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "9": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "11": {
+  "s": 0,
+  "t": [
+   "source of income"
+  ],
+  "k": "exact"
+ },
+ "12": {
+  "s": 0,
+  "t": [
+   "employer"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 0,
+  "t": [
+   "domestic tourism"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 1,
+  "t": [
+   "sunlight"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 1,
+  "t": [
+   "upper"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 1,
+  "t": [
+   "It has also been recognised for decades that the best conditions for intense red colours are dry, sunny days and cool nights, conditions that nicely match those that make leaves susceptible to excess light."
+  ],
+  "k": "near"
+ },
+ "22": {
+  "s": 1,
+  "t": [
+   "North"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "27": {
+  "s": 2,
+  "t": [
+   "plantation"
+  ],
+  "k": "exact"
+ },
+ "28": {
+  "s": 2,
+  "t": [
+   "archaeological discovery"
+  ],
+  "k": "exact"
+ },
+ "30": {
+  "s": 2,
+  "t": [
+   "burial urn"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "40": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ }
+}

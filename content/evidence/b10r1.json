@@ -1,0 +1,102 @@
+{
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "4": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "pavilions"
+  ],
+  "k": "exact"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "drought"
+  ],
+  "k": "exact"
+ },
+ "8": {
+  "s": 0,
+  "t": [
+   "Tourists"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "earthquake"
+  ],
+  "k": "exact"
+ },
+ "10": {
+  "s": 0,
+  "t": [
+   "four sides"
+  ],
+  "k": "exact"
+ },
+ "11": {
+  "s": 0,
+  "t": [
+   "tank"
+  ],
+  "k": "exact"
+ },
+ "12": {
+  "s": 0,
+  "t": [
+   "verandas"
+  ],
+  "k": "exact"
+ },
+ "13": {
+  "s": 0,
+  "t": [
+   "underwater"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "25": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "27": {
+  "s": 2,
+  "t": [
+   "Sun's 'million-dollar quartet' could have been a quintet."
+  ],
+  "k": "near"
+ },
+ "29": {
+  "s": 2,
+  "t": [
+   "It is, he says, the reason why all those competitions on breakfast cereal packets encouraged us to write in saying, in no more than 10 words:"
+  ],
+  "k": "near"
+ },
+ "38": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "39": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "8": {
+  "s": 1,
+  "t": [
+   "The next round of Dosoco grant funding will shortly be open for applications."
+  ],
+  "k": "near"
+ },
+ "10": {
+  "s": 1,
+  "t": [
+   "Dosoco recently awarded a grant to Alexia Sloane, a young composer with sight loss, to enable her to attend the sound-and-music summer-school composition course at the Purcell School."
+  ],
+  "k": "near"
+ },
+ "11": {
+  "s": 1,
+  "t": [
+   "Alexia has since gained a place as a composer with the National Youth Orchestra of Great Britain – the first blind composer to be appointed – and has also been awarded the title of Young Composer of the Year."
+  ],
+  "k": "near"
+ },
+ "13": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "Dosoco can contribute up to 50% towards project costs."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "emails"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "impact assessment"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "equipment"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "quality"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "crime"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "computer viruses"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 2,
+  "t": [
+   "confidential helplines"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "questionnaire"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "account"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "10 days"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "complete"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "employer"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "refund"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "tsetse fly"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "immune system"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "proteins"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "cattle"
+  ],
+  "k": "exact"
+ }
+}

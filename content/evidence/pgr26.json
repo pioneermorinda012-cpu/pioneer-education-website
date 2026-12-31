@@ -1,0 +1,147 @@
+{
+ "9": {
+  "s": 1,
+  "t": [
+   "The AFF Level 1 course begins with an intensive day of ground training."
+  ],
+  "k": "near"
+ },
+ "14": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "duties"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "objective"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "negotiate"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "relevant"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "connection"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "modest"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "supervisors"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "15 days"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "demolition"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "five years"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "hazards"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "practical"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "tuition"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 4,
+  "t": [
+   "horses galloping"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 4,
+  "t": [
+   "swords"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "conductor"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "machinery"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "miners"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "poverty"
+  ],
+  "k": "exact"
+ }
+}

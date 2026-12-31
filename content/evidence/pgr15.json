@@ -1,0 +1,117 @@
+{
+ "4": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "7": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "equipment"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "concerns"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "breaks"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "risk"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "training"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 2,
+  "t": [
+   "injuries"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 2,
+  "t": [
+   "medication"
+  ],
+  "k": "exact"
+ },
+ "29": {
+  "s": 4,
+  "t": [
+   "Indonesia is the second largest producer of vanilla."
+  ],
+  "k": "near"
+ },
+ "34": {
+  "s": 4,
+  "t": [
+   "Vanilla is the most popular and widely used flavor in the world."
+  ],
+  "k": "near"
+ },
+ "35": {
+  "s": 4,
+  "t": [
+   "brown"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 4,
+  "t": [
+   "sunlight"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "transpiration"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "weight"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "fingers"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "moisture"
+  ],
+  "k": "exact"
+ }
+}

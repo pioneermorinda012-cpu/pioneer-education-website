@@ -1,0 +1,85 @@
+{
+ "1": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "It seems the caves they lived in were elsewhere and there was something special about the painted caves.’"
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "Dr Pike said:’We have found that most of these caves were not painted in one go, but the painting spanned up to 20,000 years."
+  ],
+  "k": "near"
+ },
+ "5": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 1,
+  "t": [
+   "pressure"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 1,
+  "t": [
+   "high stakes"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 1,
+  "t": [
+   "league tables"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 1,
+  "t": [
+   "teaching standards"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 1,
+  "t": [
+   "more child-friendly"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "29": {
+  "s": 2,
+  "t": [
+   "A mini flying carpet- So say physicists who believe the same exotic materials used to make cloaking devices could also be used to levitate tiny objects."
+  ],
+  "k": "near"
+ },
+ "31": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "36": {
+  "s": 2,
+  "t": [
+   "Leonhardt and Philbin believe that inserting a section of metamaterial between the plates will disrupt the quantum fluctuations of the electromagnetic field."
+  ],
+  "k": "near"
+ }
+}

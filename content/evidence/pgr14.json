@@ -1,0 +1,152 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "These past two years, my best friend has been living here but as she's now moving to Europe there is a room available as of October 1."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "7": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "expectations"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "concerns"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "report"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "dull"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "targets"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "micromanage"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "flexibility"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "unemployment"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "direction"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "suspicion"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "experience"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "graphics"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "media"
+  ],
+  "k": "exact"
+ },
+ "28": {
+  "s": 4,
+  "t": [
+   "sheep"
+  ],
+  "k": "exact"
+ },
+ "29": {
+  "s": 4,
+  "t": [
+   "shellfish"
+  ],
+  "k": "exact"
+ },
+ "30": {
+  "s": 4,
+  "t": [
+   "beak"
+  ],
+  "k": "exact"
+ },
+ "31": {
+  "s": 4,
+  "t": [
+   "rock"
+  ],
+  "k": "exact"
+ },
+ "32": {
+  "s": 4,
+  "t": [
+   "school"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "Living in what is now China, the species would have resembled a strange bird."
+  ],
+  "k": "near"
+ }
+}

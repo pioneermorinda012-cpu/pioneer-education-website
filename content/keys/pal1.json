@@ -173,24 +173,26 @@
   "display": "tutor"
  },
  "26": {
-  "any": [
+  "accept": [
    "laptops",
    "printers"
   ],
-  "pick": 2,
-  "lead": 26,
-  "idx": 0,
-  "display": "laptops / printers  (Q26–27, either order)"
+  "display": "laptops / printers  (Q26–27, either order)",
+  "pool": [
+   "26",
+   "27"
+  ]
  },
  "27": {
-  "any": [
+  "accept": [
    "laptops",
    "printers"
   ],
-  "pick": 2,
-  "lead": 26,
-  "idx": 1,
-  "display": "laptops / printers  (Q26–27, either order)"
+  "display": "laptops / printers  (Q26–27, either order)",
+  "pool": [
+   "26",
+   "27"
+  ]
  },
  "28": {
   "accept": [

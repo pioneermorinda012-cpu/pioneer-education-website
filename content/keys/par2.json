@@ -182,24 +182,26 @@
   "display": "doctors"
  },
  "30": {
-  "any": [
+  "accept": [
    "technical vocabulary",
    "grammatical resources"
   ],
-  "pick": 2,
-  "lead": 30,
-  "idx": 0,
-  "display": "technical vocabulary / grammatical resources  (Q30–31, either order)"
+  "display": "technical vocabulary / grammatical resources  (Q30–31, either order)",
+  "pool": [
+   "30",
+   "31"
+  ]
  },
  "31": {
-  "any": [
+  "accept": [
    "technical vocabulary",
    "grammatical resources"
   ],
-  "pick": 2,
-  "lead": 30,
-  "idx": 1,
-  "display": "technical vocabulary / grammatical resources  (Q30–31, either order)"
+  "display": "technical vocabulary / grammatical resources  (Q30–31, either order)",
+  "pool": [
+   "30",
+   "31"
+  ]
  },
  "32": {
   "accept": [

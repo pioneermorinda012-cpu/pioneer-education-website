@@ -1,0 +1,64 @@
+{
+ "4": {
+  "s": 0,
+  "t": [
+   "copying clerks"
+  ],
+  "k": "exact"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "library"
+  ],
+  "k": "exact"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "stability"
+  ],
+  "k": "exact"
+ },
+ "7": {
+  "s": 0,
+  "t": [
+   "pension"
+  ],
+  "k": "exact"
+ },
+ "9": {
+  "s": 0,
+  "t": [
+   "From then on, he was to become the Johnson of folklore."
+  ],
+  "k": "near"
+ },
+ "10": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "23": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "28": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "29": {
+  "s": 2,
+  "t": [
+   "Fewer people are starving."
+  ],
+  "k": "near"
+ },
+ "30": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ }
+}

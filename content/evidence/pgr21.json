@@ -1,0 +1,143 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "The law says that parents must ensure that their child regularly attends the school where he/she is registered."
+  ],
+  "k": "near"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "If your child arrives after the register has closed without a good reason, this will be recorded as an 'unauthorised' absence for that session."
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "4": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "5": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "marketing environment"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "Corporate Travel Consultant"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "rewards"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "outstanding efforts"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "ambitions"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "psychometric test"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 2,
+  "t": [
+   "team"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "authorisation"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "obstructions"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "wrapped"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "rubbish"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "trolleys"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "regular breaks"
+  ],
+  "k": "exact"
+ },
+ "35": {
+  "s": 4,
+  "t": [
+   "harems"
+  ],
+  "k": "exact"
+ },
+ "36": {
+  "s": 4,
+  "t": [
+   "mares"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "herds"
+  ],
+  "k": "exact"
+ }
+}

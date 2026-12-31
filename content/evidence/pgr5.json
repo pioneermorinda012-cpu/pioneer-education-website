@@ -1,0 +1,157 @@
+{
+ "1": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "2": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "If the item doesn't turn up, you're legally entitled to a replacement or refund."
+  ],
+  "k": "near"
+ },
+ "4": {
+  "s": 0,
+  "t": [
+   "If you paid by debit card, contact your bank and say you want to use the 'chargeback' scheme."
+  ],
+  "k": "near"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "If you paid by credit card and the item cost less than £100, you should contact your credit card company and say you want to use the 'chargeback' scheme."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "three metres"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "residential building sites"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "eliminate"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "temporary work platforms"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "safety nets"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "maintenance work"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 2,
+  "t": [
+   "selection"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 2,
+  "t": [
+   "inspection"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "140.98"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "unemployed"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "payslip"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "doctor's letter"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "circumstances"
+  ],
+  "k": "exact"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "gravel"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "nuggets"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "sieve"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "mercury"
+  ],
+  "k": "exact"
+ }
+}

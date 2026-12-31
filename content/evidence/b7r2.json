@@ -1,0 +1,73 @@
+{
+ "1": {
+  "s": 0,
+  "t": [
+   "Records show that only two have collapsed during the past 1400 years."
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "19": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "21": {
+  "s": 1,
+  "t": [
+   "Professor Pretty and his colleagues calculated the externalities of British agriculture for one particular year."
+  ],
+  "k": "near"
+ },
+ "22": {
+  "s": 1,
+  "t": [
+   "food bills"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 1,
+  "t": [
+   "modern intensive farming"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 1,
+  "t": [
+   "organic farming"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 1,
+  "t": [
+   "Greener Food Standard"
+  ],
+  "k": "exact"
+ },
+ "32": {
+  "s": 2,
+  "t": [
+   "When the project began Makete District was virtually totally isolated during the rainy season."
+  ],
+  "k": "near"
+ },
+ "35": {
+  "s": 2,
+  "t": [],
+  "k": "none"
+ },
+ "38": {
+  "s": 2,
+  "t": [
+   "Paths and secondary roads were improved only at the request of communities who were willing to participate in construction and maintenance."
+  ],
+  "k": "near"
+ }
+}

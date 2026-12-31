@@ -1,0 +1,152 @@
+{
+ "7": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "9": {
+  "s": 1,
+  "t": [
+   "Heavy goods vehicles are not permitted at the Park and Ride site at any time."
+  ],
+  "k": "near"
+ },
+ "10": {
+  "s": 1,
+  "t": [
+   "Just park your car and buy your bus ticket from the bus driver, with the correct money if possible."
+  ],
+  "k": "near"
+ },
+ "12": {
+  "s": 1,
+  "t": [
+   "Up to four children under 16 travel free with an adult or concessionary pass holder."
+  ],
+  "k": "near"
+ },
+ "13": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "14": {
+  "s": 1,
+  "t": [
+   "At other times there is no reduction for holders of concessionary bus passes."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "holiday"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "breakout"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "notice"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "summary"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "badge"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "questionnaires"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "promotion"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "questions"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "responsibilities"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "calmly"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "goals"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "progress"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "dedication"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "tundra"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "insects"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "predators"
+  ],
+  "k": "exact"
+ }
+}

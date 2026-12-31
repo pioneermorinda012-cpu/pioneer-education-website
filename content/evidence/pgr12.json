@@ -1,0 +1,134 @@
+{
+ "10": {
+  "s": 1,
+  "t": [
+   "Delay Repay is a train operator scheme to compensate passengers when trains are late, and the train company will pay out even if it was not responsible for the delay."
+  ],
+  "k": "near"
+ },
+ "12": {
+  "s": 1,
+  "t": [],
+  "k": "none"
+ },
+ "13": {
+  "s": 1,
+  "t": [
+   "Companies that do not use Delay Repay and still use the older scheme will not usually pay compensation if the problem is considered to be out of their control."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "Stadium"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "team"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "hygiene"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "storage"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "guaranteed"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 3,
+  "t": [
+   "status"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "debts"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "profits"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "trading"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "internet"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "invoices"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "agent"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "penalty"
+  ],
+  "k": "exact"
+ },
+ "32": {
+  "s": 4,
+  "t": [
+   "Romansh – and by law, their automated intercom announcements are given in the language of whichever canton the bus is currently passing through."
+  ],
+  "k": "near"
+ },
+ "34": {
+  "s": 4,
+  "t": [],
+  "k": "none"
+ },
+ "39": {
+  "s": 4,
+  "t": [],
+  "k": "none"
+ },
+ "40": {
+  "s": 4,
+  "t": [],
+  "k": "none"
+ }
+}

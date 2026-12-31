@@ -1,0 +1,134 @@
+{
+ "1": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "2": {
+  "s": 0,
+  "t": [
+   "It has been noted by teachers that children engaging in active travel arrive at school more alert and ready to learn."
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [
+   "The County Council has a strong commitment to supporting and promoting sustainable school travel."
+  ],
+  "k": "near"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "Over the last 20 years, the number of children being driven to school in England has doubled."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "colleague"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "power cut"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "breathing"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "displacement activity"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "conversation"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "reactions"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 2,
+  "t": [
+   "examples"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 2,
+  "t": [
+   "handouts"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "internships"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "skills"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "cuttings"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "research"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "errors"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [],
+  "k": "none"
+ },
+ "40": {
+  "s": 4,
+  "t": [],
+  "k": "none"
+ }
+}

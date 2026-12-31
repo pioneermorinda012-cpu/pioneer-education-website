@@ -1,0 +1,168 @@
+{
+ "2": {
+  "s": 0,
+  "t": [
+   "In Australia, this means checking that the builder holds a residential building licence."
+  ],
+  "k": "near"
+ },
+ "3": {
+  "s": 0,
+  "t": [],
+  "k": "none"
+ },
+ "4": {
+  "s": 0,
+  "t": [
+   "For instance, the HIA runs a state and national awards programme, with a category that recognises the level of customer service that a builder delivers."
+  ],
+  "k": "near"
+ },
+ "5": {
+  "s": 0,
+  "t": [
+   "Display homes are usually offered by major project builders who work on a large scale and can deliver good quality and value."
+  ],
+  "k": "near"
+ },
+ "6": {
+  "s": 0,
+  "t": [
+   "Ask your builder to use a standard building contract that has been designed to comply with the Domestic Building Contracts Act, and to be fair to both client and builder."
+  ],
+  "k": "near"
+ },
+ "15": {
+  "s": 2,
+  "t": [
+   "festivals"
+  ],
+  "k": "exact"
+ },
+ "16": {
+  "s": 2,
+  "t": [
+   "budget"
+  ],
+  "k": "exact"
+ },
+ "17": {
+  "s": 2,
+  "t": [
+   "partnerships"
+  ],
+  "k": "exact"
+ },
+ "18": {
+  "s": 2,
+  "t": [
+   "diversity"
+  ],
+  "k": "exact"
+ },
+ "19": {
+  "s": 2,
+  "t": [
+   "database"
+  ],
+  "k": "exact"
+ },
+ "20": {
+  "s": 2,
+  "t": [
+   "accounting"
+  ],
+  "k": "exact"
+ },
+ "21": {
+  "s": 3,
+  "t": [
+   "knowledge"
+  ],
+  "k": "exact"
+ },
+ "22": {
+  "s": 3,
+  "t": [
+   "regulations"
+  ],
+  "k": "exact"
+ },
+ "23": {
+  "s": 3,
+  "t": [
+   "responsibilities"
+  ],
+  "k": "exact"
+ },
+ "24": {
+  "s": 3,
+  "t": [
+   "leaflets"
+  ],
+  "k": "exact"
+ },
+ "25": {
+  "s": 3,
+  "t": [
+   "statement"
+  ],
+  "k": "exact"
+ },
+ "26": {
+  "s": 3,
+  "t": [
+   "contractors"
+  ],
+  "k": "exact"
+ },
+ "27": {
+  "s": 3,
+  "t": [
+   "stress"
+  ],
+  "k": "exact"
+ },
+ "28": {
+  "s": 4,
+  "t": [
+   "Scribes noted the everyday activities in ancient Egypt and wrote about everything from grain stocks to tax records."
+  ],
+  "k": "near"
+ },
+ "33": {
+  "s": 4,
+  "t": [
+   "Farmers usually did not own the land they worked."
+  ],
+  "k": "near"
+ },
+ "37": {
+  "s": 4,
+  "t": [
+   "community service"
+  ],
+  "k": "exact"
+ },
+ "38": {
+  "s": 4,
+  "t": [
+   "shifting sand"
+  ],
+  "k": "exact"
+ },
+ "39": {
+  "s": 4,
+  "t": [
+   "copper"
+  ],
+  "k": "exact"
+ },
+ "40": {
+  "s": 4,
+  "t": [
+   "farmers"
+  ],
+  "k": "exact"
+ }
+}
