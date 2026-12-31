@@ -1,0 +1,265 @@
+{
+ "1": {
+  "accept": [
+   "Hardie"
+  ],
+  "display": "Hardie"
+ },
+ "2": {
+  "accept": [
+   "19"
+  ],
+  "display": "19"
+ },
+ "3": {
+  "accept": [
+   "GT8 2LC",
+   "GT82LC"
+  ],
+  "display": "GT8 2LC"
+ },
+ "4": {
+  "accept": [
+   "hairdresser"
+  ],
+  "display": "hairdresser"
+ },
+ "5": {
+  "accept": [
+   "dentist",
+   "dentist's",
+   "dentists"
+  ],
+  "display": "dentist / dentist's"
+ },
+ "6": {
+  "accept": [
+   "lighting"
+  ],
+  "display": "lighting"
+ },
+ "7": {
+  "accept": [
+   "trains",
+   "train"
+  ],
+  "display": "trains"
+ },
+ "8": {
+  "accept": [
+   "safe"
+  ],
+  "display": "safe"
+ },
+ "9": {
+  "accept": [
+   "shower"
+  ],
+  "display": "shower"
+ },
+ "10": {
+  "accept": [
+   "training"
+  ],
+  "display": "training"
+ },
+ "11": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "12": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "13": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "14": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "15": {
+  "accept": [
+   "E"
+  ],
+  "display": "E"
+ },
+ "16": {
+  "accept": [
+   "F"
+  ],
+  "display": "F"
+ },
+ "17": {
+  "accept": [
+   "D"
+  ],
+  "display": "D"
+ },
+ "18": {
+  "accept": [
+   "H"
+  ],
+  "display": "H"
+ },
+ "19": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "20": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "21": {
+  "any": [
+   "B",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 21,
+  "idx": 0,
+  "display": "B and C  (Q21–22, either order)"
+ },
+ "22": {
+  "any": [
+   "B",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 21,
+  "idx": 1,
+  "display": "B and C  (Q21–22, either order)"
+ },
+ "23": {
+  "any": [
+   "B",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 23,
+  "idx": 0,
+  "display": "B and E  (Q23–24, either order)"
+ },
+ "24": {
+  "any": [
+   "B",
+   "E"
+  ],
+  "pick": 2,
+  "lead": 23,
+  "idx": 1,
+  "display": "B and E  (Q23–24, either order)"
+ },
+ "25": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "26": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "27": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "28": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "29": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "30": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "31": {
+  "accept": [
+   "competition"
+  ],
+  "display": "competition"
+ },
+ "32": {
+  "accept": [
+   "global"
+  ],
+  "display": "global"
+ },
+ "33": {
+  "accept": [
+   "demand"
+  ],
+  "display": "demand"
+ },
+ "34": {
+  "accept": [
+   "customers",
+   "customer"
+  ],
+  "display": "customers"
+ },
+ "35": {
+  "accept": [
+   "regulation",
+   "regulations"
+  ],
+  "display": "regulation"
+ },
+ "36": {
+  "accept": [
+   "project"
+  ],
+  "display": "project"
+ },
+ "37": {
+  "accept": [
+   "flexible"
+  ],
+  "display": "flexible"
+ },
+ "38": {
+  "accept": [
+   "leadership"
+  ],
+  "display": "leadership"
+ },
+ "39": {
+  "accept": [
+   "women"
+  ],
+  "display": "women"
+ },
+ "40": {
+  "accept": [
+   "self-employed",
+   "self employed"
+  ],
+  "display": "self-employed"
+ }
+}

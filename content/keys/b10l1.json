@@ -1,0 +1,261 @@
+{
+ "1": {
+  "accept": [
+   "Ardleigh"
+  ],
+  "display": "Ardleigh"
+ },
+ "2": {
+  "accept": [
+   "newspaper"
+  ],
+  "display": "newspaper"
+ },
+ "3": {
+  "accept": [
+   "theme"
+  ],
+  "display": "theme"
+ },
+ "4": {
+  "accept": [
+   "tent"
+  ],
+  "display": "tent"
+ },
+ "5": {
+  "accept": [
+   "castle"
+  ],
+  "display": "castle"
+ },
+ "6": {
+  "accept": [
+   "beach",
+   "beaches"
+  ],
+  "display": "beach / beaches"
+ },
+ "7": {
+  "accept": [
+   "2020"
+  ],
+  "display": "2020"
+ },
+ "8": {
+  "accept": [
+   "flight"
+  ],
+  "display": "flight"
+ },
+ "9": {
+  "accept": [
+   "429"
+  ],
+  "display": "429"
+ },
+ "10": {
+  "accept": [
+   "dinner"
+  ],
+  "display": "dinner"
+ },
+ "11": {
+  "any": [
+   "A",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 11,
+  "idx": 0,
+  "display": "A and C  (Q11–12, either order)"
+ },
+ "12": {
+  "any": [
+   "A",
+   "C"
+  ],
+  "pick": 2,
+  "lead": 11,
+  "idx": 1,
+  "display": "A and C  (Q11–12, either order)"
+ },
+ "13": {
+  "accept": [
+   "health problems",
+   "health problem"
+  ],
+  "display": "health problems"
+ },
+ "14": {
+  "accept": [
+   "safety rules",
+   "safety rule"
+  ],
+  "display": "safety rules"
+ },
+ "15": {
+  "accept": [
+   "plan"
+  ],
+  "display": "plan"
+ },
+ "16": {
+  "accept": [
+   "joining"
+  ],
+  "display": "joining"
+ },
+ "17": {
+  "accept": [
+   "free entry"
+  ],
+  "display": "free entry"
+ },
+ "18": {
+  "accept": [
+   "peak"
+  ],
+  "display": "peak"
+ },
+ "19": {
+  "accept": [
+   "guests",
+   "guest"
+  ],
+  "display": "guests"
+ },
+ "20": {
+  "accept": [
+   "photo card",
+   "photo cards"
+  ],
+  "display": "photo card / photo cards"
+ },
+ "21": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "22": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "23": {
+  "accept": [
+   "B"
+  ],
+  "display": "B"
+ },
+ "24": {
+  "accept": [
+   "A"
+  ],
+  "display": "A"
+ },
+ "25": {
+  "accept": [
+   "C"
+  ],
+  "display": "C"
+ },
+ "26": {
+  "accept": [
+   "presentation"
+  ],
+  "display": "presentation"
+ },
+ "27": {
+  "accept": [
+   "model"
+  ],
+  "display": "model"
+ },
+ "28": {
+  "accept": [
+   "material",
+   "materials"
+  ],
+  "display": "material / materials"
+ },
+ "29": {
+  "accept": [
+   "grant"
+  ],
+  "display": "grant"
+ },
+ "30": {
+  "accept": [
+   "technical"
+  ],
+  "display": "technical"
+ },
+ "31": {
+  "accept": [
+   "gene"
+  ],
+  "display": "gene"
+ },
+ "32": {
+  "accept": [
+   "power",
+   "powers"
+  ],
+  "display": "power / powers"
+ },
+ "33": {
+  "accept": [
+   "strangers",
+   "stranger"
+  ],
+  "display": "strangers"
+ },
+ "34": {
+  "accept": [
+   "erosion"
+  ],
+  "display": "erosion"
+ },
+ "35": {
+  "accept": [
+   "islands",
+   "island"
+  ],
+  "display": "islands"
+ },
+ "36": {
+  "accept": [
+   "roads",
+   "road"
+  ],
+  "display": "roads"
+ },
+ "37": {
+  "accept": [
+   "fishing"
+  ],
+  "display": "fishing"
+ },
+ "38": {
+  "accept": [
+   "reproduction"
+  ],
+  "display": "reproduction"
+ },
+ "39": {
+  "accept": [
+   "method",
+   "methods"
+  ],
+  "display": "method / methods"
+ },
+ "40": {
+  "accept": [
+   "expansion"
+  ],
+  "display": "expansion"
+ }
+}

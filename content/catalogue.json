@@ -2770,5 +2770,33 @@
   "mode": "listening",
   "sections": 4,
   "keyed": true
+ },
+ {
+  "id": "b10l1",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "B10",
+  "label": "Listening Test 1",
+  "order": 11,
+  "name": "B10L1 — Listening Test 1",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
+ },
+ {
+  "id": "b10l2",
+  "skill": "AL",
+  "skillLabel": "Academic Listening",
+  "set": "B10",
+  "label": "Listening Test 2",
+  "order": 12,
+  "name": "B10L2 — Listening Test 2",
+  "minutes": 40,
+  "total": 40,
+  "mode": "listening",
+  "sections": 4,
+  "keyed": true
  }
 ]
