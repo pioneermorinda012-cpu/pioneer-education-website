@@ -56,8 +56,9 @@ export const organizationJsonLd = {
   sameAs: [
     "https://www.instagram.com/ielts_pioneer/",
     "https://play.google.com/store/apps/details?id=com.pioneereducation.lexio",
-    // Add the Facebook page, YouTube channel and Justdial listing here when
-    // you have the exact links.
+    "https://www.facebook.com/ieltspioneer",
+    "https://www.youtube.com/@pioneereducationmorinda",
+    "https://www.justdial.com/Morinda/Pioneer-Spoken-English-IELTS-Opposite-Khalsa-Girls-College-Prem-Nagar/9999P1881-1881-190120063445-G7N5_BZDET",
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
