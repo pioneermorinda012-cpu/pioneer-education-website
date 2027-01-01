@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   // home-screen icon and name (the web app manifest is app/manifest.ts)
   icons: { apple: "/icons/apple-touch-icon.png" },
   appleWebApp: { capable: true, title: "Pioneer", statusBarStyle: "default" },
+  // Proves to Google Search Console that this site is ours. Next renders this
+  // as <meta name="google-site-verification" ...> in the head. Leave it in
+  // place: removing it un-verifies the property.
+  verification: { google: "wmmHJEEeaZsCoMVk8dYXUBtK5EYg0i_pLyAiiA5ZzAE" },
   openGraph: {
     title: "Pioneer Education — IELTS, PTE, Spoken English, German & French",
     description:
