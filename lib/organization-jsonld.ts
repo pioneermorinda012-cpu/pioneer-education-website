@@ -47,12 +47,20 @@ export const organizationJsonLd = {
       closes: "19:00",
     },
   ],
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5.0",
-    reviewCount: "125",
-    bestRating: "5",
-  },
+  /* NO aggregateRating HERE, DELIBERATELY.
+   *
+   * Google's review-snippet rules say a business may not mark up ratings about
+   * itself: "If the entity that's being reviewed controls the reviews about
+   * itself, their pages that use LocalBusiness or any other type of
+   * Organization structured data are ineligible for star review feature."
+   * They also say plainly: "Don't aggregate reviews or ratings from other
+   * websites", which rules out copying the Google Business Profile score here.
+   * Breaking this risks a manual action against the whole site, and it earns
+   * nothing: the real reviews already show in Google Maps and the local pack.
+   *
+   * Link to the Google reviews instead. A link is allowed; markup is not.
+   * https://developers.google.com/search/docs/appearance/structured-data/review-snippet
+   */
   sameAs: [
     "https://www.instagram.com/ielts_pioneer/",
     "https://play.google.com/store/apps/details?id=com.pioneereducation.lexio",
