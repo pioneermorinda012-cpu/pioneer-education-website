@@ -506,7 +506,7 @@ export default function Home() {
   <div className="wrap">
     <div className="section-head">
       <div className="section-eyebrow">From Our Students</div>
-      <h2>5.0★ on Google, from 125+ real reviews.</h2>
+      <h2>5.0★ on Google, from 129+ real reviews.</h2>
     </div>
     <div className="reviews-strip">
       <div className="review-card">

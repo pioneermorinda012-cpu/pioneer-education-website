@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "About Pioneer Education — Morinda, Punjab",
   description:
-    "Pioneer Education Center was founded in 2017 by Narinder Singh in Prem Nagar, Morinda. TEFL-certified, 5.0★ rated, 125+ reviews. IELTS, PTE, Spoken English & German coaching.",
+    "Pioneer Education Center was founded in 2017 by Narinder Singh in Prem Nagar, Morinda. TEFL-certified, 5.0★ rated, 129+ reviews. IELTS, PTE, Spoken English & German coaching.",
 };
 
 export default function AboutPage() {
