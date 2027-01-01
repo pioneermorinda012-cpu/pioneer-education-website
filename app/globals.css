@@ -96,6 +96,10 @@
   .trust-item{display:flex;flex-direction:column;}
   .trust-item .num{font-family:'Fraunces',serif;font-weight:700;font-size:1.6rem;color:var(--navy);}
   .trust-item .lbl{font-size:0.8rem;color:var(--grey);font-weight:500;}
+  /* the two Google figures are links to the listing, so they can be checked */
+  a.trust-link{text-decoration:none;transition:color .15s;}
+  a.trust-link:hover .num{color:var(--coral);}
+  a.trust-link:hover .lbl{color:var(--coral-dark);}
 
   /* ── BOARDING PASS (signature hero element) ── */
   .pass{position:relative;background:var(--navy);border-radius:22px;padding:0;box-shadow:0 30px 60px -20px rgba(17,17,17,0.5);transform:rotate(2deg);}

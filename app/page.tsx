@@ -125,8 +125,13 @@ export default function Home() {
       <div className="trust-row">
         <div className="trust-item"><div className="num">9+</div><div className="lbl">Years Coaching</div></div>
         <div className="trust-item"><div className="num">4</div><div className="lbl">Courses Offered</div></div>
-        <div className="trust-item"><div className="num">125+</div><div className="lbl">Google Reviews</div></div>
-        <div className="trust-item"><div className="num">5.0★</div><div className="lbl">Google Rating</div></div>
+        {/* These two link to the listing itself, so the claim can be checked.
+            A link is allowed; marking the rating up as structured data is not
+            — see the note in lib/organization-jsonld.ts. */}
+        <a className="trust-item trust-link" href="https://www.google.com/maps?cid=10162090763223805559" target="_blank" rel="noopener noreferrer"
+           title="Read our reviews on Google"><div className="num">129+</div><div className="lbl">Google Reviews ↗</div></a>
+        <a className="trust-item trust-link" href="https://www.google.com/maps?cid=10162090763223805559" target="_blank" rel="noopener noreferrer"
+           title="See our rating on Google"><div className="num">5.0★</div><div className="lbl">Google Rating ↗</div></a>
       </div>
     </div>
 

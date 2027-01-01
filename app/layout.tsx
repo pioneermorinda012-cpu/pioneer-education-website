@@ -6,7 +6,7 @@ import MetaPixel from "../components/MetaPixel";
 export const metadata: Metadata = {
   title: "Pioneer Education — IELTS, PTE, Spoken English, German & French | Morinda, Punjab",
   description:
-    "Pioneer Education Center, Prem Nagar, Morinda, Punjab — IELTS, PTE, Spoken English, German & French coaching since 2017, led by Narinder Singh. Rated 5.0 stars from 125+ students. Practice with our Pioneer Education app and real test simulations.",
+    "Pioneer Education Center, Prem Nagar, Morinda, Punjab — IELTS, PTE, Spoken English, German & French coaching since 2017, led by Narinder Singh. Rated 5.0 stars from 129+ students. Practice with our Pioneer Education app and real test simulations.",
   metadataBase: new URL("https://pioneermorinda.com"),
   // home-screen icon and name (the web app manifest is app/manifest.ts)
   icons: { apple: "/icons/apple-touch-icon.png" },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Pioneer Education — IELTS, PTE, Spoken English, German & French",
     description:
-      "IELTS, PTE, Spoken English, German & French coaching in Morinda, Punjab. 5.0★ rating, 125+ reviews. Free demo class available.",
+      "IELTS, PTE, Spoken English, German & French coaching in Morinda, Punjab. 5.0★ rating, 129+ reviews. Free demo class available.",
     url: "https://pioneermorinda.com",
     siteName: "Pioneer Education Center",
     locale: "en_IN",
