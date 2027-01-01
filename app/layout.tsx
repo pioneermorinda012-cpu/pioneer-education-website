@@ -7,7 +7,15 @@ export const metadata: Metadata = {
   title: "Pioneer Education — IELTS, PTE, Spoken English, German & French | Morinda, Punjab",
   description:
     "Pioneer Education Center, Prem Nagar, Morinda, Punjab — IELTS, PTE, Spoken English, German & French coaching since 2017, led by Narinder Singh. Rated 5.0 stars from 129+ students. Practice with our Pioneer Education app and real test simulations.",
-  metadataBase: new URL("https://pioneermorinda.com"),
+  // www, NOT the bare domain. The live site redirects pioneermorinda.com to
+  // www.pioneermorinda.com, and the sitemap, robots.txt and business code all
+  // say www. With the bare domain here, og:url was served as the address that
+  // only redirects, disagreeing with the host Google actually indexes.
+  metadataBase: new URL("https://www.pioneermorinda.com"),
+  // A self-referencing canonical on every page, resolved per route against the
+  // base above. Without it only two pages declared a canonical, leaving Google
+  // to guess for the rest — and a guess can split one page across two hosts.
+  alternates: { canonical: "./" },
   // home-screen icon and name (the web app manifest is app/manifest.ts)
   icons: { apple: "/icons/apple-touch-icon.png" },
   appleWebApp: { capable: true, title: "Pioneer", statusBarStyle: "default" },
@@ -19,7 +27,7 @@ export const metadata: Metadata = {
     title: "Pioneer Education — IELTS, PTE, Spoken English, German & French",
     description:
       "IELTS, PTE, Spoken English, German & French coaching in Morinda, Punjab. 5.0★ rating, 129+ reviews. Free demo class available.",
-    url: "https://pioneermorinda.com",
+    url: "https://www.pioneermorinda.com",
     siteName: "Pioneer Education Center",
     locale: "en_IN",
     type: "website",
