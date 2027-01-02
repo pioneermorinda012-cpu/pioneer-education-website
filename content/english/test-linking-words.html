@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linking Words & Connectors Test</title>
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--ink:#1c2233;--mut:#667;--pri:#4a3fd6;--pri2:#7a6cff;--ok:#12a150;--okbg:#e6f7ee;--bad:#d93a3a;--badbg:#fdeaea;--line:#e2e5f0}
+[data-theme=dark]{--bg:#0f1220;--card:#1a1f33;--ink:#eef0fa;--mut:#9aa3c0;--pri:#8f86ff;--pri2:#6a5cff;--ok:#38d27f;--okbg:#10301f;--bad:#ff6b6b;--badbg:#3a1618;--line:#2b3250}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:8px}
+h1{font-size:1.35rem;margin:0}.sub{color:var(--mut);font-size:.92rem;margin:2px 0 12px}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border-radius:99px;padding:2px 10px;font-size:.75rem;font-weight:700;letter-spacing:.04em}
+button{font:inherit;cursor:pointer}
+.tbtn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:var(--ink)}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.set{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:var(--ink);transition:.15s}
+.set:hover{transform:translateY(-2px);border-color:var(--pri)}
+.set .e{font-size:1.6rem}.set b{display:block;margin:4px 0 2px}.set small{color:var(--mut)}
+.best{margin-top:8px;font-size:.8rem;color:var(--pri);font-weight:600}
+.mix{width:100%;margin:12px 0;padding:14px;border-radius:14px;border:0;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-weight:700;font-size:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:10px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--pri2));width:0;transition:.25s}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font-size:.85rem;margin:8px 0}
+.passage{background:var(--bg);border-left:4px solid var(--pri);padding:12px 14px;border-radius:8px;margin-bottom:14px;font-size:.98rem}
+.stem{font-size:1.15rem;margin:6px 0 14px;font-weight:600}
+.blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--pri);text-align:center;color:var(--pri);font-weight:800;padding:0 4px}
+.hl{background:#ffe9a8;color:#3a2c00;border-radius:4px;padding:0 4px}
+.opts{display:grid;gap:8px}
+.opt{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:11px 14px;border-radius:12px;text-align:left;font-size:1rem}
+.opt:hover:not(:disabled){border-color:var(--pri)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.no{border-color:var(--bad);background:var(--badbg)}
+.exp{margin-top:12px;padding:12px;border-radius:12px;background:var(--bg);font-size:.95rem}
+.next{margin-top:12px;background:var(--pri);color:#fff;border:0;border-radius:12px;padding:10px 20px;font-weight:700}
+.sec{background:transparent;color:var(--pri);border:2px solid var(--pri);margin-left:8px}
+.big{font-size:3rem;font-weight:800;color:var(--pri)}
+.rev{border-top:1px solid var(--line);padding:10px 0;font-size:.93rem}.rev .w{color:var(--bad)}.rev .r{color:var(--ok);font-weight:600}
+.hide{display:none}
+@media print{.tbtn,.next,.mix{display:none}}
+</style></head><body><div class="wrap">
+<header><div><span class="badge">ADVANCED · C1</span><h1>🔗 Linking Words & Connectors Test</h1></div><button class="tbtn" id="th" aria-label="Toggle dark mode">🌓</button></header>
+<p class="sub">Concessions, cause, result, inversion and discourse markers at advanced level.</p>
+<div id="home"><div class="grid" id="sets"></div><button class="mix" id="mix">🎯 Mixed challenge – 20 random questions</button></div>
+<div id="quiz" class="hide"></div>
+</div>
+<script>
+const DATA={"sets": [{"id": "s1", "title": "Contrast & concession", "emoji": "↔️", "intro": "Pick the connector that fits grammar AND meaning.", "passage": null, "qs": [{"s": "___ the fierce opposition, the bill was passed.", "a": "Notwithstanding", "w": ["Whereas", "Provided", "Hence"], "e": "Notwithstanding + noun = despite."}, {"s": "The plan seems flawless; ___, it has never been tested.", "a": "nevertheless", "w": ["therefore", "moreover", "likewise"], "e": "Nevertheless introduces a contrast with the previous clause."}, {"s": "___ hard he tried, he could not open the safe.", "a": "However", "w": ["Whoever", "Whatever", "Whenever"], "e": "However + adjective/adverb = no matter how."}, {"s": "Prices rose sharply, ___ wages stagnated.", "a": "whereas", "w": ["unless", "lest", "hence"], "e": "Whereas contrasts two facts."}, {"s": "___ you say, I am still not convinced.", "a": "Whatever", "w": ["Whenever", "Wherever", "Whoever"], "e": "Whatever = no matter what."}, {"s": "The results, ___ preliminary, are encouraging.", "a": "albeit", "w": ["whereas", "whereby", "hence"], "e": "Albeit = although (it is) – used before an adjective/phrase."}, {"s": "He accepted the post in ___ of the low salary.", "a": "spite", "w": ["case", "view", "need"], "e": "In spite of = despite."}, {"s": "___ as I admire her, I cannot support her proposal.", "a": "Much", "w": ["Many", "Very", "Quite"], "e": "'Much as' = although very much."}, {"s": "___ that the weather improves, the match will go ahead.", "a": "Provided", "w": ["Despite", "Whereas", "Unless"], "e": "Provided (that) = on condition that."}, {"s": "It was a bold move, ___ it paid off.", "a": "and yet", "w": ["for", "nor", "lest"], "e": "And yet = but nevertheless."}, {"s": "I'll lend you the money ___ you repay it by Friday.", "a": "on condition that", "w": ["even though", "as though", "in case"], "e": "On condition that = only if."}, {"s": "Take a coat ___ it gets cold later.", "a": "in case", "w": ["if only", "so long as", "unless"], "e": "In case = as a precaution because something might happen."}]}, {"id": "s2", "title": "Cause, result, addition & purpose", "emoji": "➡️", "intro": "Choose the linker that completes the sentence correctly.", "passage": null, "qs": [{"s": "The factory closed; ___, hundreds lost their jobs.", "a": "consequently", "w": ["despite", "whereas", "lest"], "e": "Consequently = as a result."}, {"s": "___ to the storm, all flights were cancelled.", "a": "Owing", "w": ["Because", "Since", "Although"], "e": "'Owing to' + noun phrase."}, {"s": "She spoke slowly ___ everyone could follow.", "a": "so that", "w": ["such that", "in that", "for that"], "e": "So that = purpose."}, {"s": "He locked the door ___ avoid being disturbed.", "a": "so as to", "w": ["in order that", "so that", "lest"], "e": "So as to + infinitive."}, {"s": "Not only ___ tired, she was also starving.", "a": "was she", "w": ["she was", "she is", "did she"], "e": "After 'Not only' at the start we invert subject and verb."}, {"s": "The scheme is costly. ___, it is unlikely to succeed.", "a": "Furthermore", "w": ["Conversely", "Instead", "Otherwise"], "e": "Furthermore adds a further negative point."}, {"s": "Back up your files; ___, you may lose everything.", "a": "otherwise", "w": ["moreover", "hence", "whereas"], "e": "Otherwise = if you don't."}, {"s": "The experiment was repeated, ___ confirming the earlier results.", "a": "thereby", "w": ["whereas", "unless", "nonetheless"], "e": "Thereby + -ing = by that means."}, {"s": "No sooner had we sat down ___ the lights went out.", "a": "than", "w": ["when", "then", "that"], "e": "No sooner … than."}, {"s": "Hardly had he arrived ___ the phone rang.", "a": "when", "w": ["if", "as", "then"], "e": "Hardly … when (formal/standard)."}, {"s": "___ than complain, she decided to act.", "a": "Rather", "w": ["Better", "Instead", "Other"], "e": "Rather than + base verb."}, {"s": "She works long hours; ___, she finds time to volunteer.", "a": "even so", "w": ["in other words", "that is", "for instance"], "e": "Even so = despite that."}]}, {"id": "s3", "title": "Discourse markers & formal structures", "emoji": "🧭", "intro": "Select the marker that makes the text cohesive.", "passage": null, "qs": [{"s": "Some people thrive under pressure; ___, others crumble.", "a": "by contrast", "w": ["as a result", "in addition", "similarly"], "e": "By contrast signals a difference."}, {"s": "The proposal has merit. ___, it needs refinement.", "a": "That said", "w": ["Hence", "Likewise", "Thus"], "e": "That said = however."}, {"s": "___ speaking, the findings are reliable.", "a": "Broadly", "w": ["Widely", "Thickly", "Heavily"], "e": "Broadly speaking = in general."}, {"s": "He resigned; ___, he was forced out.", "a": "or rather", "w": ["so that", "whereas", "lest"], "e": "Or rather corrects a previous statement."}, {"s": "___ all, we should remember who funded this research.", "a": "Above", "w": ["Over", "Beyond", "Upon"], "e": "Above all = most importantly."}, {"s": "It saves money; ___, it reduces quality.", "a": "on the other hand", "w": ["on the contrary", "in contrast with", "by the way"], "e": "On the other hand adds a contrasting point."}, {"s": "I'm not against the idea. ___, I think it's excellent.", "a": "On the contrary", "w": ["Rather than", "Even though", "Whereas"], "e": "On the contrary = the opposite is true."}, {"s": "As far ___ I know, the deadline is Friday.", "a": "as", "w": ["that", "so", "long"], "e": "As far as I know."}, {"s": "To begin ___, let me define the term.", "a": "with", "w": ["by", "from", "on"], "e": "To begin with."}, {"s": "___ the whole, the trip was a success.", "a": "On", "w": ["In", "At", "By"], "e": "On the whole = generally."}, {"s": "By no ___ is the case closed.", "a": "means", "w": ["way", "chance", "point"], "e": "'By no means' at the start of a sentence triggers inversion."}, {"s": "___ for his help, we would have failed.", "a": "But", "w": ["Besides", "Instead", "Despite"], "e": "But for = if it had not been for."}]}]};
+const KEY="pe-test-linking-words";
+let store={};try{store=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+try{const t=localStorage.getItem("pe-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+document.getElementById("th").onclick=()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;try{localStorage.setItem("pe-theme",d)}catch(e){}};
+const $=id=>document.getElementById(id);
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function fmt(s,fill){s=esc(s).replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>');return s.replace(/___/g,'<span class="blank">'+(fill?esc(fill):"&nbsp;&nbsp;&nbsp;&nbsp;")+'</span>')}
+function home(){$("quiz").classList.add("hide");$("home").classList.remove("hide");
+ $("sets").innerHTML=DATA.sets.map((s,i)=>`<button class="set" data-i="${i}"><span class="e">${s.emoji}</span><b>${esc(s.title)}</b><small>${esc(s.intro)}</small><div class="best">${store[s.id]!=null?"Best: "+store[s.id]+"/"+s.qs.length:"Not tried · "+s.qs.length+" questions"}</div></button>`).join("");
+ document.querySelectorAll(".set").forEach(b=>b.onclick=()=>start(DATA.sets[+b.dataset.i]));
+ $("mix").style.display=DATA.sets.some(s=>!s.passage)?"":"none";}
+$("mix").onclick=()=>{const all=[];DATA.sets.forEach(s=>{if(!s.passage)s.qs.forEach(q=>all.push(q))});start({id:"mix",title:"Mixed challenge",qs:sh(all).slice(0,20),intro:""},true)};
+function start(set,isMix){let qs=sh(set.qs.map(q=>q)); if(set.passage) qs=set.qs.slice();
+ const st={set,qs,i:0,score:0,wrong:[],mix:isMix};run(st)}
+function run(st){$("home").classList.add("hide");const q=st.qs[st.i],V=$("quiz");V.classList.remove("hide");
+ if(st.i>=st.qs.length){return finish(st)}
+ const opts=sh([q.a].concat(q.w));
+ V.innerHTML=`<div class="meta"><span>${esc(st.set.title)}</span><span>${st.i+1} / ${st.qs.length} · ✔ ${st.score}</span></div><div class="bar"><i style="width:${st.i/st.qs.length*100}%"></i></div>
+ <div class="card">${st.set.passage?`<div class="passage">${st.set.passage}</div>`:""}${st.set.intro&&!st.mix?`<div class="sub">${esc(st.set.intro)}</div>`:""}<div class="stem">${fmt(q.s)}</div><div class="opts">${opts.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div><button class="next sec" id="quit" style="margin-left:0;background:transparent">← Back</button>`;
+ $("quit").onclick=home;
+ V.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.v===q.a;V.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.v===q.a)x.classList.add("ok")});
+  if(ok)st.score++;else{b.classList.add("no");st.wrong.push(q)}
+  const sb=V.querySelector(".stem");if(!st.set.passage)sb.innerHTML=fmt(q.s,q.a);
+  $("fb").innerHTML=`<div class="exp">${ok?"✅ <b>Correct.</b>":"❌ <b>Not quite.</b> Answer: <b>"+esc(q.a)+"</b>."} ${esc(q.e)}</div><button class="next" id="nx">${st.i+1<st.qs.length?"Next →":"See result"}</button>`;
+  $("nx").onclick=()=>{st.i++;run(st)}; $("nx").focus();});}
+function finish(st){const n=st.qs.length,p=Math.round(st.score/n*100);
+ if(st.set.id!=="mix"&&st.set.id!=="retry"&&(store[st.set.id]==null||st.score>store[st.set.id])){store[st.set.id]=st.score;save()}
+ const band=p>=90?"🏆 Outstanding – C2-ready":p>=75?"🌟 Advanced – strong C1":p>=55?"👍 Upper-intermediate – keep pushing":"📘 Review the explanations and retry";
+ $("quiz").innerHTML=`<div class="card" style="text-align:center"><div class="big">${st.score}/${n}</div><div style="font-size:1.2rem;font-weight:700">${p}% — ${band}</div>
+ <div style="margin-top:14px"><button class="next" id="again">Try again</button><button class="next sec" id="hm">All sets</button>${st.wrong.length&&!st.set.passage?'<button class="next sec" id="rt">Retry mistakes</button>':""}</div></div>
+ ${st.wrong.length?`<div class="card"><b>Review your mistakes</b>${st.wrong.map(q=>`<div class="rev"><div>${fmt(q.s,q.a)}</div><div><span class="r">✔ ${esc(q.a)}</span> — ${esc(q.e)}</div></div>`).join("")}</div>`:""}`;
+ $("again").onclick=()=>st.set.id==="mix"?$("mix").onclick():start(st.set);$("hm").onclick=home;
+ if($("rt"))$("rt").onclick=()=>start({id:"retry",title:"Retry mistakes",qs:st.wrong,intro:""},true);}
+home();
+</script></body></html>

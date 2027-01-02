@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crime & Law Vocabulary Test</title>
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--ink:#1c2233;--mut:#667;--pri:#4a3fd6;--pri2:#7a6cff;--ok:#12a150;--okbg:#e6f7ee;--bad:#d93a3a;--badbg:#fdeaea;--line:#e2e5f0}
+[data-theme=dark]{--bg:#0f1220;--card:#1a1f33;--ink:#eef0fa;--mut:#9aa3c0;--pri:#8f86ff;--pri2:#6a5cff;--ok:#38d27f;--okbg:#10301f;--bad:#ff6b6b;--badbg:#3a1618;--line:#2b3250}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:8px}
+h1{font-size:1.35rem;margin:0}.sub{color:var(--mut);font-size:.92rem;margin:2px 0 12px}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border-radius:99px;padding:2px 10px;font-size:.75rem;font-weight:700;letter-spacing:.04em}
+button{font:inherit;cursor:pointer}
+.tbtn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:var(--ink)}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.set{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:var(--ink);transition:.15s}
+.set:hover{transform:translateY(-2px);border-color:var(--pri)}
+.set .e{font-size:1.6rem}.set b{display:block;margin:4px 0 2px}.set small{color:var(--mut)}
+.best{margin-top:8px;font-size:.8rem;color:var(--pri);font-weight:600}
+.mix{width:100%;margin:12px 0;padding:14px;border-radius:14px;border:0;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-weight:700;font-size:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:10px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--pri2));width:0;transition:.25s}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font-size:.85rem;margin:8px 0}
+.passage{background:var(--bg);border-left:4px solid var(--pri);padding:12px 14px;border-radius:8px;margin-bottom:14px;font-size:.98rem}
+.stem{font-size:1.15rem;margin:6px 0 14px;font-weight:600}
+.blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--pri);text-align:center;color:var(--pri);font-weight:800;padding:0 4px}
+.hl{background:#ffe9a8;color:#3a2c00;border-radius:4px;padding:0 4px}
+.opts{display:grid;gap:8px}
+.opt{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:11px 14px;border-radius:12px;text-align:left;font-size:1rem}
+.opt:hover:not(:disabled){border-color:var(--pri)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.no{border-color:var(--bad);background:var(--badbg)}
+.exp{margin-top:12px;padding:12px;border-radius:12px;background:var(--bg);font-size:.95rem}
+.next{margin-top:12px;background:var(--pri);color:#fff;border:0;border-radius:12px;padding:10px 20px;font-weight:700}
+.sec{background:transparent;color:var(--pri);border:2px solid var(--pri);margin-left:8px}
+.big{font-size:3rem;font-weight:800;color:var(--pri)}
+.rev{border-top:1px solid var(--line);padding:10px 0;font-size:.93rem}.rev .w{color:var(--bad)}.rev .r{color:var(--ok);font-weight:600}
+.hide{display:none}
+@media print{.tbtn,.next,.mix{display:none}}
+</style></head><body><div class="wrap">
+<header><div><span class="badge">ADVANCED · C1</span><h1>⚖️ Crime & Law Vocabulary Test</h1></div><button class="tbtn" id="th" aria-label="Toggle dark mode">🌓</button></header>
+<p class="sub">Courts, crimes, police and punishment vocabulary.</p>
+<div id="home"><div class="grid" id="sets"></div><button class="mix" id="mix">🎯 Mixed challenge – 20 random questions</button></div>
+<div id="quiz" class="hide"></div>
+</div>
+<script>
+const DATA={"sets": [{"id": "s1", "title": "Courts & trials", "emoji": "⚖️", "intro": "Choose the correct legal word.", "passage": null, "qs": [{"s": "If the jury ___ the defendant, he walks free.", "a": "acquits", "w": ["convicts", "prosecutes", "sentences"], "e": "Acquit = declare not guilty."}, {"s": "The ___ presents the case against the accused.", "a": "prosecution", "w": ["defence", "jury", "witness"], "e": "Prosecution = the side that brings the charges."}, {"s": "A person accused of a crime is the ___.", "a": "defendant", "w": ["plaintiff", "claimant", "victim"], "e": "Defendant = accused in court."}, {"s": "The judge ___ him to ten years in prison.", "a": "sentenced", "w": ["convicted", "charged", "accused"], "e": "Sentence = officially decide the punishment."}, {"s": "The suspect was ___ with armed robbery.", "a": "charged", "w": ["accused", "blamed", "suspected"], "e": "'Charged with' is the fixed pattern."}, {"s": "After a ___ jury, the case must be retried.", "a": "hung", "w": ["hanged", "hanging", "hunged"], "e": "Hung jury = jury cannot reach a verdict."}, {"s": "The ___ must be proved beyond reasonable doubt.", "a": "guilt", "w": ["guilty", "guiltiness", "guiltless"], "e": "Noun: guilt."}, {"s": "A person who sees a crime happen is a ___.", "a": "witness", "w": ["suspect", "victim", "culprit"], "e": "Witness = someone who sees."}, {"s": "The accused entered a ___ of not guilty.", "a": "plea", "w": ["plead", "pleat", "please"], "e": "Plea = formal statement in court."}, {"s": "An ___ is a formal request for a higher court to review a verdict.", "a": "appeal", "w": ["appeasement", "apparel", "appraisal"], "e": "Appeal."}, {"s": "The court ordered him to pay ___ to the victim.", "a": "compensation", "w": ["compensate", "compassion", "competence"], "e": "Compensation = money for loss/harm."}, {"s": "The ___ is the group of citizens who decide the verdict.", "a": "jury", "w": ["judge", "bailiff", "clerk"], "e": "Jury."}]}, {"id": "s2", "title": "Crimes & criminals", "emoji": "🕵️", "intro": "Match the crime or criminal to the definition.", "passage": null, "qs": [{"s": "A person who steals from shops is a ___.", "a": "shoplifter", "w": ["burglar", "pickpocket", "fraudster"], "e": "Shoplifter."}, {"s": "___ is breaking into a building to steal.", "a": "Burglary", "w": ["Robbery", "Fraud", "Arson"], "e": "Burglary = breaking in. Robbery = stealing using force."}, {"s": "Setting fire to property deliberately is ___.", "a": "arson", "w": ["assault", "forgery", "bribery"], "e": "Arson."}, {"s": "Giving money to an official to get favours is ___.", "a": "bribery", "w": ["blackmail", "smuggling", "perjury"], "e": "Bribery."}, {"s": "Lying under oath in court is called ___.", "a": "perjury", "w": ["forgery", "libel", "treason"], "e": "Perjury."}, {"s": "A ___ offender commits crimes again and again.", "a": "repeat", "w": ["rapid", "rotary", "reverse"], "e": "Repeat offender."}, {"s": "___ is illegally bringing goods across a border.", "a": "Smuggling", "w": ["Poaching", "Hijacking", "Vandalism"], "e": "Smuggling."}, {"s": "Spray-painting walls is a form of ___.", "a": "vandalism", "w": ["forgery", "arson", "trespass"], "e": "Vandalism = deliberate damage."}, {"s": "He was caught red-___ with the stolen goods.", "a": "handed", "w": ["footed", "eyed", "faced"], "e": "Caught red-handed."}, {"s": "The ___ was released on bail until the trial.", "a": "suspect", "w": ["victim", "witness", "juror"], "e": "Suspect = person believed to be guilty."}, {"s": "Stealing someone's personal details is called identity ___.", "a": "theft", "w": ["burglary", "robbery", "piracy"], "e": "Identity theft."}, {"s": "To ___ a crime means to do it.", "a": "commit", "w": ["conduct", "accomplish", "deliver"], "e": "Commit a crime."}]}, {"id": "s3", "title": "Police, punishment & phrases", "emoji": "👮", "intro": "Verbs, phrases and punishments.", "passage": null, "qs": [{"s": "The police ___ the suspect at his home.", "a": "arrested", "w": ["acquitted", "appealed", "adjourned"], "e": "Arrest = take into custody."}, {"s": "Officers ___ a thorough search of the premises.", "a": "carried out", "w": ["carried on", "carried off", "carried away"], "e": "Carry out = perform."}, {"s": "The thief ___ with the jewels.", "a": "made off", "w": ["made up", "made out", "made over"], "e": "Make off with = escape with stolen goods."}, {"s": "The robbers were armed ___ the teeth.", "a": "to", "w": ["in", "at", "by"], "e": "Armed to the teeth = fully armed."}, {"s": "He was released on ___ pending trial.", "a": "bail", "w": ["fine", "parole", "probation"], "e": "Bail = temporary release before trial."}, {"s": "After serving half his sentence, he was released on ___.", "a": "parole", "w": ["bail", "remand", "trial"], "e": "Parole = early release for good behaviour."}, {"s": "Prisoners awaiting trial are held on ___.", "a": "remand", "w": ["parole", "probation", "appeal"], "e": "On remand."}, {"s": "A ___ is a minor crime like littering.", "a": "misdemeanour", "w": ["felony", "treason", "homicide"], "e": "Misdemeanour = minor offence."}, {"s": "The law was ___ in 2015.", "a": "enacted", "w": ["exacted", "exalted", "extracted"], "e": "Enact = pass a law."}, {"s": "The company was ___ for tax evasion.", "a": "prosecuted", "w": ["persecuted", "executed", "pursued"], "e": "Prosecute = take legal action against."}, {"s": "The ___ penalty has been abolished in most European countries.", "a": "death", "w": ["dead", "deadly", "deathly"], "e": "Death penalty."}, {"s": "He ___ his innocence throughout the trial.", "a": "maintained", "w": ["mentioned", "mounted", "managed"], "e": "Maintain = continue to state."}]}]};
+const KEY="pe-test-vocabulary-crime-law";
+let store={};try{store=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+try{const t=localStorage.getItem("pe-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+document.getElementById("th").onclick=()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;try{localStorage.setItem("pe-theme",d)}catch(e){}};
+const $=id=>document.getElementById(id);
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function fmt(s,fill){s=esc(s).replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>');return s.replace(/___/g,'<span class="blank">'+(fill?esc(fill):"&nbsp;&nbsp;&nbsp;&nbsp;")+'</span>')}
+function home(){$("quiz").classList.add("hide");$("home").classList.remove("hide");
+ $("sets").innerHTML=DATA.sets.map((s,i)=>`<button class="set" data-i="${i}"><span class="e">${s.emoji}</span><b>${esc(s.title)}</b><small>${esc(s.intro)}</small><div class="best">${store[s.id]!=null?"Best: "+store[s.id]+"/"+s.qs.length:"Not tried · "+s.qs.length+" questions"}</div></button>`).join("");
+ document.querySelectorAll(".set").forEach(b=>b.onclick=()=>start(DATA.sets[+b.dataset.i]));
+ $("mix").style.display=DATA.sets.some(s=>!s.passage)?"":"none";}
+$("mix").onclick=()=>{const all=[];DATA.sets.forEach(s=>{if(!s.passage)s.qs.forEach(q=>all.push(q))});start({id:"mix",title:"Mixed challenge",qs:sh(all).slice(0,20),intro:""},true)};
+function start(set,isMix){let qs=sh(set.qs.map(q=>q)); if(set.passage) qs=set.qs.slice();
+ const st={set,qs,i:0,score:0,wrong:[],mix:isMix};run(st)}
+function run(st){$("home").classList.add("hide");const q=st.qs[st.i],V=$("quiz");V.classList.remove("hide");
+ if(st.i>=st.qs.length){return finish(st)}
+ const opts=sh([q.a].concat(q.w));
+ V.innerHTML=`<div class="meta"><span>${esc(st.set.title)}</span><span>${st.i+1} / ${st.qs.length} · ✔ ${st.score}</span></div><div class="bar"><i style="width:${st.i/st.qs.length*100}%"></i></div>
+ <div class="card">${st.set.passage?`<div class="passage">${st.set.passage}</div>`:""}${st.set.intro&&!st.mix?`<div class="sub">${esc(st.set.intro)}</div>`:""}<div class="stem">${fmt(q.s)}</div><div class="opts">${opts.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div><button class="next sec" id="quit" style="margin-left:0;background:transparent">← Back</button>`;
+ $("quit").onclick=home;
+ V.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.v===q.a;V.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.v===q.a)x.classList.add("ok")});
+  if(ok)st.score++;else{b.classList.add("no");st.wrong.push(q)}
+  const sb=V.querySelector(".stem");if(!st.set.passage)sb.innerHTML=fmt(q.s,q.a);
+  $("fb").innerHTML=`<div class="exp">${ok?"✅ <b>Correct.</b>":"❌ <b>Not quite.</b> Answer: <b>"+esc(q.a)+"</b>."} ${esc(q.e)}</div><button class="next" id="nx">${st.i+1<st.qs.length?"Next →":"See result"}</button>`;
+  $("nx").onclick=()=>{st.i++;run(st)}; $("nx").focus();});}
+function finish(st){const n=st.qs.length,p=Math.round(st.score/n*100);
+ if(st.set.id!=="mix"&&st.set.id!=="retry"&&(store[st.set.id]==null||st.score>store[st.set.id])){store[st.set.id]=st.score;save()}
+ const band=p>=90?"🏆 Outstanding – C2-ready":p>=75?"🌟 Advanced – strong C1":p>=55?"👍 Upper-intermediate – keep pushing":"📘 Review the explanations and retry";
+ $("quiz").innerHTML=`<div class="card" style="text-align:center"><div class="big">${st.score}/${n}</div><div style="font-size:1.2rem;font-weight:700">${p}% — ${band}</div>
+ <div style="margin-top:14px"><button class="next" id="again">Try again</button><button class="next sec" id="hm">All sets</button>${st.wrong.length&&!st.set.passage?'<button class="next sec" id="rt">Retry mistakes</button>':""}</div></div>
+ ${st.wrong.length?`<div class="card"><b>Review your mistakes</b>${st.wrong.map(q=>`<div class="rev"><div>${fmt(q.s,q.a)}</div><div><span class="r">✔ ${esc(q.a)}</span> — ${esc(q.e)}</div></div>`).join("")}</div>`:""}`;
+ $("again").onclick=()=>st.set.id==="mix"?$("mix").onclick():start(st.set);$("hm").onclick=home;
+ if($("rt"))$("rt").onclick=()=>start({id:"retry",title:"Retry mistakes",qs:st.wrong,intro:""},true);}
+home();
+</script></body></html>

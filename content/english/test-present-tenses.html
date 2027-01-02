@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Present Tenses Test</title>
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--ink:#1c2233;--mut:#667;--pri:#4a3fd6;--pri2:#7a6cff;--ok:#12a150;--okbg:#e6f7ee;--bad:#d93a3a;--badbg:#fdeaea;--line:#e2e5f0}
+[data-theme=dark]{--bg:#0f1220;--card:#1a1f33;--ink:#eef0fa;--mut:#9aa3c0;--pri:#8f86ff;--pri2:#6a5cff;--ok:#38d27f;--okbg:#10301f;--bad:#ff6b6b;--badbg:#3a1618;--line:#2b3250}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:820px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;gap:10px;justify-content:space-between;margin-bottom:8px}
+h1{font-size:1.35rem;margin:0}.sub{color:var(--mut);font-size:.92rem;margin:2px 0 12px}
+.badge{display:inline-block;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;border-radius:99px;padding:2px 10px;font-size:.75rem;font-weight:700;letter-spacing:.04em}
+button{font:inherit;cursor:pointer}
+.tbtn{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:var(--ink)}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.set{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:left;color:var(--ink);transition:.15s}
+.set:hover{transform:translateY(-2px);border-color:var(--pri)}
+.set .e{font-size:1.6rem}.set b{display:block;margin:4px 0 2px}.set small{color:var(--mut)}
+.best{margin-top:8px;font-size:.8rem;color:var(--pri);font-weight:600}
+.mix{width:100%;margin:12px 0;padding:14px;border-radius:14px;border:0;background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;font-weight:700;font-size:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:10px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--pri2));width:0;transition:.25s}
+.meta{display:flex;justify-content:space-between;color:var(--mut);font-size:.85rem;margin:8px 0}
+.passage{background:var(--bg);border-left:4px solid var(--pri);padding:12px 14px;border-radius:8px;margin-bottom:14px;font-size:.98rem}
+.stem{font-size:1.15rem;margin:6px 0 14px;font-weight:600}
+.blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--pri);text-align:center;color:var(--pri);font-weight:800;padding:0 4px}
+.hl{background:#ffe9a8;color:#3a2c00;border-radius:4px;padding:0 4px}
+.opts{display:grid;gap:8px}
+.opt{border:2px solid var(--line);background:var(--card);color:var(--ink);padding:11px 14px;border-radius:12px;text-align:left;font-size:1rem}
+.opt:hover:not(:disabled){border-color:var(--pri)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.no{border-color:var(--bad);background:var(--badbg)}
+.exp{margin-top:12px;padding:12px;border-radius:12px;background:var(--bg);font-size:.95rem}
+.next{margin-top:12px;background:var(--pri);color:#fff;border:0;border-radius:12px;padding:10px 20px;font-weight:700}
+.sec{background:transparent;color:var(--pri);border:2px solid var(--pri);margin-left:8px}
+.big{font-size:3rem;font-weight:800;color:var(--pri)}
+.rev{border-top:1px solid var(--line);padding:10px 0;font-size:.93rem}.rev .w{color:var(--bad)}.rev .r{color:var(--ok);font-weight:600}
+.hide{display:none}
+@media print{.tbtn,.next,.mix{display:none}}
+</style></head><body><div class="wrap">
+<header><div><span class="badge">ADVANCED · C1</span><h1>⏱️ Present Tenses Test</h1></div><button class="tbtn" id="th" aria-label="Toggle dark mode">🌓</button></header>
+<p class="sub">Present simple, continuous, perfect and perfect continuous.</p>
+<div id="home"><div class="grid" id="sets"></div><button class="mix" id="mix">🎯 Mixed challenge – 20 random questions</button></div>
+<div id="quiz" class="hide"></div>
+</div>
+<script>
+const DATA={"sets": [{"id": "s1", "title": "Present simple vs continuous", "emoji": "⏱️", "intro": "Choose the correct present tense.", "passage": null, "qs": [{"s": "Don't disturb him; he ___ for his exam.", "a": "is revising", "w": ["revises", "revised", "has revised"], "e": "Action happening now."}, {"s": "Water ___ at 100 degrees Celsius.", "a": "boils", "w": ["is boiling", "boiled", "has boiled"], "e": "General truth → present simple."}, {"s": "She ___ to the gym every morning.", "a": "goes", "w": ["is going", "go", "has gone"], "e": "Routine → present simple."}, {"s": "Look! The baby ___ his first steps!", "a": "is taking", "w": ["takes", "took", "take"], "e": "Happening now."}, {"s": "I ___ what you mean.", "a": "understand", "w": ["am understanding", "understood", "was understanding"], "e": "State verbs are not used in the continuous."}, {"s": "At the moment more people ___ remotely than ever.", "a": "are working", "w": ["work", "worked", "have worked"], "e": "'At the moment' → continuous."}, {"s": "He ___ me for money all the time — it drives me mad!", "a": "is always asking", "w": ["asks always", "always has asked", "did always ask"], "e": "Present continuous + always = annoying habit."}, {"s": "The train ___ at 7.45 tomorrow.", "a": "leaves", "w": ["leaving", "left", "has left"], "e": "Timetable → present simple."}, {"s": "This soup ___ delicious.", "a": "tastes", "w": ["is tasting", "taste", "has tasted"], "e": "Sense verbs of state use simple."}, {"s": "I ___ you're right.", "a": "think", "w": ["am thinking", "thought", "have thought"], "e": "'Think' = opinion → simple."}, {"s": "What ___ for a living?", "a": "do you do", "w": ["are you doing", "you do", "did you do"], "e": "Asking about a job → present simple."}, {"s": "She ___ the piano, so don't go in.", "a": "is practising", "w": ["practises", "practised", "has practise"], "e": "Happening now."}]}, {"id": "s2", "title": "Present perfect simple & continuous", "emoji": "🔁", "intro": "Choose the correct form.", "passage": null, "qs": [{"s": "I ___ here since 2019.", "a": "have lived", "w": ["live", "am living", "lived"], "e": "'Since' → present perfect."}, {"s": "She is tired because she ___ all morning.", "a": "has been running", "w": ["has run", "is running", "ran"], "e": "Recent activity with visible result."}, {"s": "___ ever tried sushi?", "a": "Have you", "w": ["Did you", "Are you", "Do you"], "e": "Experience → present perfect."}, {"s": "He ___ the report yet.", "a": "hasn't finished", "w": ["didn't finished", "isn't finishing", "hadn't finish"], "e": "'Yet' → present perfect."}, {"s": "How long ___ English?", "a": "have you been learning", "w": ["do you learn", "did you learn", "are you learn"], "e": "Duration up to now."}, {"s": "I ___ my keys; can you help me look?", "a": "have lost", "w": ["am losing", "was losing", "lose"], "e": "Present result of a past action."}, {"s": "They ___ married for twenty years.", "a": "have been", "w": ["are", "were", "have being"], "e": "State verb + for → present perfect simple."}, {"s": "It ___ since breakfast.", "a": "has been raining", "w": ["is raining", "rains", "rained"], "e": "Continuous action since a point in time."}, {"s": "This is the best film I ___.", "a": "have ever seen", "w": ["ever saw", "am ever seeing", "had ever seen"], "e": "After a superlative → present perfect."}, {"s": "I ___ him since last summer.", "a": "haven't seen", "w": ["didn't see", "don't see", "am not seeing"], "e": "'Since' → present perfect."}, {"s": "She ___ three emails this morning (it is still morning).", "a": "has sent", "w": ["sent", "had sent", "is sending"], "e": "Unfinished time period."}, {"s": "Prices ___ sharply over the past decade.", "a": "have risen", "w": ["rose", "are rising", "had risen"], "e": "'Over the past decade' → present perfect."}]}]};
+const KEY="pe-test-present-tenses";
+let store={};try{store=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+try{const t=localStorage.getItem("pe-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}
+document.getElementById("th").onclick=()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;try{localStorage.setItem("pe-theme",d)}catch(e){}};
+const $=id=>document.getElementById(id);
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+function fmt(s,fill){s=esc(s).replace(/\*([^*]+)\*/g,'<span class="hl">$1</span>');return s.replace(/___/g,'<span class="blank">'+(fill?esc(fill):"&nbsp;&nbsp;&nbsp;&nbsp;")+'</span>')}
+function home(){$("quiz").classList.add("hide");$("home").classList.remove("hide");
+ $("sets").innerHTML=DATA.sets.map((s,i)=>`<button class="set" data-i="${i}"><span class="e">${s.emoji}</span><b>${esc(s.title)}</b><small>${esc(s.intro)}</small><div class="best">${store[s.id]!=null?"Best: "+store[s.id]+"/"+s.qs.length:"Not tried · "+s.qs.length+" questions"}</div></button>`).join("");
+ document.querySelectorAll(".set").forEach(b=>b.onclick=()=>start(DATA.sets[+b.dataset.i]));
+ $("mix").style.display=DATA.sets.some(s=>!s.passage)?"":"none";}
+$("mix").onclick=()=>{const all=[];DATA.sets.forEach(s=>{if(!s.passage)s.qs.forEach(q=>all.push(q))});start({id:"mix",title:"Mixed challenge",qs:sh(all).slice(0,20),intro:""},true)};
+function start(set,isMix){let qs=sh(set.qs.map(q=>q)); if(set.passage) qs=set.qs.slice();
+ const st={set,qs,i:0,score:0,wrong:[],mix:isMix};run(st)}
+function run(st){$("home").classList.add("hide");const q=st.qs[st.i],V=$("quiz");V.classList.remove("hide");
+ if(st.i>=st.qs.length){return finish(st)}
+ const opts=sh([q.a].concat(q.w));
+ V.innerHTML=`<div class="meta"><span>${esc(st.set.title)}</span><span>${st.i+1} / ${st.qs.length} · ✔ ${st.score}</span></div><div class="bar"><i style="width:${st.i/st.qs.length*100}%"></i></div>
+ <div class="card">${st.set.passage?`<div class="passage">${st.set.passage}</div>`:""}${st.set.intro&&!st.mix?`<div class="sub">${esc(st.set.intro)}</div>`:""}<div class="stem">${fmt(q.s)}</div><div class="opts">${opts.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div><button class="next sec" id="quit" style="margin-left:0;background:transparent">← Back</button>`;
+ $("quit").onclick=home;
+ V.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.v===q.a;V.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.v===q.a)x.classList.add("ok")});
+  if(ok)st.score++;else{b.classList.add("no");st.wrong.push(q)}
+  const sb=V.querySelector(".stem");if(!st.set.passage)sb.innerHTML=fmt(q.s,q.a);
+  $("fb").innerHTML=`<div class="exp">${ok?"✅ <b>Correct.</b>":"❌ <b>Not quite.</b> Answer: <b>"+esc(q.a)+"</b>."} ${esc(q.e)}</div><button class="next" id="nx">${st.i+1<st.qs.length?"Next →":"See result"}</button>`;
+  $("nx").onclick=()=>{st.i++;run(st)}; $("nx").focus();});}
+function finish(st){const n=st.qs.length,p=Math.round(st.score/n*100);
+ if(st.set.id!=="mix"&&st.set.id!=="retry"&&(store[st.set.id]==null||st.score>store[st.set.id])){store[st.set.id]=st.score;save()}
+ const band=p>=90?"🏆 Outstanding – C2-ready":p>=75?"🌟 Advanced – strong C1":p>=55?"👍 Upper-intermediate – keep pushing":"📘 Review the explanations and retry";
+ $("quiz").innerHTML=`<div class="card" style="text-align:center"><div class="big">${st.score}/${n}</div><div style="font-size:1.2rem;font-weight:700">${p}% — ${band}</div>
+ <div style="margin-top:14px"><button class="next" id="again">Try again</button><button class="next sec" id="hm">All sets</button>${st.wrong.length&&!st.set.passage?'<button class="next sec" id="rt">Retry mistakes</button>':""}</div></div>
+ ${st.wrong.length?`<div class="card"><b>Review your mistakes</b>${st.wrong.map(q=>`<div class="rev"><div>${fmt(q.s,q.a)}</div><div><span class="r">✔ ${esc(q.a)}</span> — ${esc(q.e)}</div></div>`).join("")}</div>`:""}`;
+ $("again").onclick=()=>st.set.id==="mix"?$("mix").onclick():start(st.set);$("hm").onclick=home;
+ if($("rt"))$("rt").onclick=()=>start({id:"retry",title:"Retry mistakes",qs:st.wrong,intro:""},true);}
+home();
+</script></body></html>
