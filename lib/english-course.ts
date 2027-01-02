@@ -861,6 +861,139 @@ export const COURSE: CourseStage[] = [
    }
   ]
  }
+ ,
+ {
+  "title": "Stage 6 · Tenses",
+  "level": "A1–B2",
+  "units": [
+   {
+    "key": "tenses-present",
+    "title": "Present Tenses",
+    "lessons": [
+     {
+      "id": "tenses-present-simple",
+      "title": "Present Simple",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-present-continuous",
+      "title": "Present Continuous",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-present-perfect",
+      "title": "Present Perfect",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-present-perfect-continuous",
+      "title": "Present Perfect Continuous",
+      "test": false,
+      "questions": 20
+     }
+    ]
+   },
+   {
+    "key": "tenses-past",
+    "title": "Past Tenses",
+    "lessons": [
+     {
+      "id": "tenses-past-simple",
+      "title": "Past Simple",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-past-continuous",
+      "title": "Past Continuous",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-past-perfect",
+      "title": "Past Perfect",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-past-perfect-continuous",
+      "title": "Past Perfect Continuous",
+      "test": false,
+      "questions": 20
+     }
+    ]
+   },
+   {
+    "key": "tenses-future",
+    "title": "Future Tenses",
+    "lessons": [
+     {
+      "id": "tenses-future-simple",
+      "title": "Future Simple (will / going to)",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-future-continuous",
+      "title": "Future Continuous",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-future-perfect",
+      "title": "Future Perfect",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-future-perfect-continuous",
+      "title": "Future Perfect Continuous",
+      "test": false,
+      "questions": 20
+     }
+    ]
+   },
+   {
+    "key": "tenses-compare",
+    "title": "Tenses Compared",
+    "lessons": [
+     {
+      "id": "tenses-simple-vs-continuous",
+      "title": "Simple vs Continuous",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-past-simple-vs-present-perfect",
+      "title": "Past Simple vs Present Perfect",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-tenses-revision",
+      "title": "Tenses Mixed Revision",
+      "test": false,
+      "questions": 20
+     },
+     {
+      "id": "tenses-present-tenses",
+      "title": "Big Test: Present Tenses",
+      "test": true,
+      "questions": 24
+     },
+     {
+      "id": "tenses-all-tenses",
+      "title": "Big Test: All Tenses",
+      "test": true,
+      "questions": 36
+     }
+    ]
+   }
+  ]
+ }
 ];
 
 /** YouTube link per lesson id. Empty: the lesson shows no video. */
@@ -881,6 +1014,16 @@ export const VIDEOS: Record<string, string> = {
   "future-2": "https://youtu.be/tew3In_jPVI", // Future Simple
   "future-6": "https://youtu.be/-Qw38RT1FsA", // Future Continuous
   "usedto-1": "https://youtu.be/K3hAACBvsU4", // Used to
+  "tenses-present-simple": "https://youtu.be/-YfAPgsJmtg", // Tenses
+  "tenses-present-continuous": "https://youtu.be/VLj7OXvqJ68", // Tenses
+  "tenses-present-perfect": "https://youtu.be/8R4z9JrU3IA", // Tenses
+  "tenses-present-perfect-continuous": "https://youtu.be/CTOMBSybGRI", // Tenses
+  "tenses-past-simple": "https://youtu.be/D1MtbZIETZc", // Tenses
+  "tenses-past-continuous": "https://youtu.be/EItNi6bex00", // Tenses
+  "tenses-past-perfect": "https://youtu.be/eClxV0s_SIA", // Tenses
+  "tenses-past-perfect-continuous": "https://youtu.be/_Ke1_8RyTxk", // Tenses
+  "tenses-future-simple": "https://youtu.be/tew3In_jPVI", // Tenses
+  "tenses-future-continuous": "https://youtu.be/-Qw38RT1FsA", // Tenses
 };
 
 /** Every lesson in learning order, with where it sits. */
