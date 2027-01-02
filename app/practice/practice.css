@@ -792,3 +792,66 @@ html:has(.pr-qnav){scroll-padding-top:80px;scroll-padding-bottom:80px}
   padding: 11px 13px; border-radius: 10px; border: 1.5px solid var(--grey-light);
   background: var(--paper); color: var(--navy); resize: vertical; }
 .pr-form textarea.pr-textarea:focus { outline: none; border-color: var(--coral); }
+
+/* ── review: split and one-at-a-time views ──────────────────────────────────
+ *
+ * Students told us the old layout — passage in a box ABOVE the questions —
+ * meant scrolling up, scrolling inside the box, then scrolling back down for
+ * every question. These two rules fix that at the two screen sizes it matters.
+ */
+
+/* The explanation beside the view buttons is the first thing to go when the
+   row gets tight: the buttons say enough on their own. */
+@media (max-width: 760px) { .rv-view-why { display: none; } }
+
+/* ── laptop: two columns, each with its own scrollbar ──
+ * Not position:sticky — .pr-rows above sets overflow:hidden, which silently
+ * stops sticky working. Two scroll panes do the job without depending on an
+ * ancestor's overflow, and they are what the real computer-delivered IELTS
+ * test does, so the review now rehearses the screen of the actual exam. */
+@media (min-width: 900px) {
+  .rv-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 18px; align-items: start; }
+  .rv-split-passage { border: 1px solid var(--grey-light); border-radius: 12px;
+    background: var(--paper); overflow: hidden; display: flex; flex-direction: column;
+    max-height: calc(100vh - 150px); }
+  .rv-split-passage-body { overflow-y: auto; padding: 4px 14px 14px;
+    overscroll-behavior: contain; }
+  .rv-split-qs { max-height: calc(100vh - 150px); overflow-y: auto; padding-right: 4px;
+    overscroll-behavior: contain; }
+  /* The fold button is for the phone panel; on a laptop both columns fit. */
+  .rv-split-passage .rv-fold { display: none; }
+}
+
+/* ── phone and small tablet: the passage is pinned to the bottom ──
+ * Two columns will not fit, so instead of scrolling away the passage sits on
+ * top of the page at the bottom of the screen, always one glance away. It can
+ * be folded down to its title bar when a long question needs the room. */
+@media (max-width: 899px) {
+  .rv-split-passage { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: var(--paper); border-top: 2px solid var(--coral);
+    box-shadow: 0 -10px 26px rgba(0, 0, 0, 0.16); display: flex; flex-direction: column;
+    max-height: 46vh; }
+  .rv-split-passage-body { overflow-y: auto; padding: 0 15px 15px;
+    overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  /* Folded: only the title bar shows, so the questions get the whole screen. */
+  .rv-split-passage.is-shut { max-height: none; }
+  .rv-split-passage.is-shut .rv-split-passage-body { display: none; }
+  /* Room at the end of the questions so the pinned panel never covers the last
+     one — the reason half-hidden final questions are a classic phone bug. */
+  .rv-split-qs { padding-bottom: 50vh; }
+  .rv-split-passage.is-shut ~ .rv-split-qs { padding-bottom: 90px; }
+}
+
+.rv-split-passage-head { display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; border-bottom: 1px solid var(--gold-light); flex-shrink: 0; }
+.rv-split-passage-head > b { flex: 1; min-width: 0; }
+.rv-fold { border: 1.5px solid var(--grey-light); background: var(--paper);
+  color: var(--navy); border-radius: 8px; padding: 5px 11px; cursor: pointer;
+  font-family: inherit; font-weight: 700; font-size: 0.74rem; min-height: 34px;
+  flex-shrink: 0; }
+.rv-fold:hover { border-color: var(--coral); color: var(--coral-dark); }
+
+@media (prefers-reduced-motion: reduce) {
+  .rv-split-passage-body, .rv-split-qs { scroll-behavior: auto; }
+}

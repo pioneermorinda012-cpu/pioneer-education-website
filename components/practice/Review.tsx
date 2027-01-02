@@ -134,6 +134,15 @@ const flat = (p: NonNullable<Test["sections"][number]["passage"]>) =>
   p.paras.map((x) => (typeof x === "object" ? x.t : x)).join("\n")
     .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").toLowerCase();
 
+/* ---------- how the review is laid out ---------- */
+type View = "stack" | "split" | "one";
+const VIEW_KEY = "pec:review-view";
+const VIEWS: [View, string, string][] = [
+  ["split", "⬍ Split", "Passage beside the questions, each scrolling on its own — like the real computer test"],
+  ["one", "① One at a time", "One question with its lines right there — nothing to scroll between"],
+  ["stack", "▤ Stacked", "The passage above the questions, as before"],
+];
+
 export default function ReviewPanel({
   test, questions, Passage, transcript,
 }: {
@@ -152,6 +161,32 @@ export default function ReviewPanel({
 }) {
   const [openPassage, setOpenPassage] = useState<number | null>(null);
   const [only, setOnly] = useState<"all" | "wrong">("wrong");
+
+  /* How the review is laid out. Students told us the stacked view — passage in
+   * a box ABOVE the questions — meant scrolling up, scrolling inside the box,
+   * and scrolling back down for every single question. So they can choose:
+   *
+   *   split  the passage beside the questions, each scrolling on its own. This
+   *          is how the real computer-delivered IELTS test looks, so the review
+   *          now rehearses the screen they will sit in front of on test day.
+   *   one    one question at a time with the lines that prove it right there,
+   *          so there is nothing to scroll between at all.
+   *   stack  what the review always did. Kept, because on a small phone one
+   *          column of everything is still the easiest thing to read.
+   *
+   * The choice is remembered, so a student who prefers one of them is not
+   * re-picking it after every paper. */
+  const [view, setView] = useState<View>("stack");
+  useEffect(() => {
+    try {
+      const v = window.localStorage.getItem(VIEW_KEY);
+      if (v === "split" || v === "one" || v === "stack") setView(v);
+    } catch { /* private browsing blocks storage; the default view is fine */ }
+  }, []);
+  const chooseView = (v: View) => {
+    setView(v);
+    try { window.localStorage.setItem(VIEW_KEY, v); } catch { /* not worth failing over */ }
+  };
   /* Every sentence an explanation has quoted so far, tagged with the question
    * it answers. They build up rather than replacing each other: once a student
    * has been through a passage, the whole thing is marked up like a teacher's
@@ -207,6 +242,7 @@ export default function ReviewPanel({
   }, [rows, idx, test.sections]);
 
   const wrongCount = rows.filter((q) => !q.correct).length;
+  const hasPassage = test.sections.some((s) => s.passage);
 
   /* Where each answer sits in its passage, worked out from the answer itself.
    * Done once when the review opens, so a student who opens a passage sees it
@@ -317,6 +353,29 @@ export default function ReviewPanel({
         </div>
       </div>
 
+      {/* Only a paper with a passage can be split or shown one-at-a-time with
+          its lines: a listening paper quotes the recording under each question
+          already, so there is nothing to put beside it. */}
+      {hasPassage && (
+        <div className="rv-views" style={{ display: "flex", gap: 7, flexWrap: "wrap", marginBottom: 14 }}>
+          {VIEWS.map(([v, lbl, why]) => (
+            <button key={v} type="button" onClick={() => chooseView(v)} title={why}
+              aria-pressed={view === v}
+              style={{ padding: "7px 12px", cursor: "pointer", fontFamily: "inherit", minHeight: 38,
+                fontWeight: 700, fontSize: "0.78rem", borderRadius: 9,
+                border: `1.5px solid ${view === v ? "var(--coral)" : "var(--grey-light)"}`,
+                background: view === v ? "var(--coral-light)" : "var(--paper)",
+                color: view === v ? "var(--coral-dark)" : "var(--navy)" }}>
+              {lbl}
+            </button>
+          ))}
+          <span className="rv-view-why" style={{ fontSize: "0.76rem", color: "var(--grey)",
+            alignSelf: "center", lineHeight: 1.5 }}>
+            {VIEWS.find(([v]) => v === view)?.[2]}
+          </span>
+        </div>
+      )}
+
       {transcript && audioSrc && (
         <div style={{ background: "var(--coral-light)", border: "1px solid #F3D9C2", borderRadius: 12,
           padding: 12, marginBottom: 16 }}>
@@ -334,7 +393,20 @@ export default function ReviewPanel({
         </p>
       )}
 
-      {bySection.map((sec, si) => {
+      {hasPassage && view === "one" && (
+        <FocusedReview rows={rows.filter((q) => only === "all" || !q.correct)}
+          idx={idx} test={test} testId={test.id} answerAt={answerAt}
+          onPlay={audioSrc ? playAt : undefined} />
+      )}
+
+      {hasPassage && view === "split" && (
+        <SplitReview bySection={bySection} test={test} idx={idx} only={only}
+          Passage={Passage} authoredFor={authoredFor} highlightsFor={highlightsFor}
+          paraMarksFor={paraMarksFor} answerAt={answerAt} goToEvidence={goToEvidence}
+          showQuote={showQuote} onPlay={audioSrc ? playAt : undefined} />
+      )}
+
+      {(view === "stack" || !hasPassage) && bySection.map((sec, si) => {
         const items = sec.items.filter((q) => only === "all" || !q.correct);
         const passage = test.sections[si].passage;
         if (!items.length) return null;
@@ -415,6 +487,220 @@ export default function ReviewPanel({
     </div>
   );
 }
+
+/* ---------- SPLIT: the passage beside the questions ----------
+ *
+ * One part at a time, exactly as the real computer-delivered IELTS test shows
+ * it — Passage 1 and its questions, then Passage 2, and so on. Showing all
+ * three passages at once would put the wrong text beside the questions being
+ * read, which is the very problem this view exists to solve.
+ *
+ * On a laptop the two sit side by side, each with its own scrollbar, so the
+ * passage does not move while the student works down the questions. On a phone
+ * there is no room for two columns, so the passage becomes a panel pinned to
+ * the bottom of the screen that can be pulled up or folded away — still always
+ * reachable, still never scrolling off.
+ */
+function SplitReview({
+  bySection, test, idx, only, Passage, authoredFor, highlightsFor, paraMarksFor,
+  answerAt, goToEvidence, showQuote, onPlay,
+}: {
+  bySection: { label: string; items: MarkedQuestion[] }[];
+  test: Test;
+  idx: Record<string, ReviewEntry>;
+  only: "all" | "wrong";
+  Passage: (p: {
+    passage: NonNullable<Test["sections"][number]["passage"]>;
+    media: Record<string, string>;
+    highlights?: { quote: string; label: string }[];
+    paraMarks?: Record<string, string[]>;
+    evidence?: EvMark[];
+  }) => React.ReactElement;
+  authoredFor: (si: number) => EvMark[];
+  highlightsFor: (si: number) => { label: string; quote: string }[];
+  paraMarksFor: (si: number) => Record<string, string[]>;
+  answerAt: Record<string, number>;
+  goToEvidence: (si: number, label: string) => void;
+  showQuote: (si: number, label: string, quote: string | null, open?: boolean) => void;
+  onPlay?: (t: number) => void;
+}) {
+  // Sections that still have something to show under the current filter.
+  const live = bySection
+    .map((sec, si) => ({ sec, si, items: sec.items.filter((q) => only === "all" || !q.correct) }))
+    .filter((x) => x.items.length);
+
+  const [part, setPart] = useState(0);
+  // The filter can empty the part a student was on; fall back rather than
+  // leaving them staring at a blank column.
+  const cur = live[Math.min(part, live.length - 1)];
+  // A folded panel on the phone, so a long question can be read without the
+  // passage covering half of it.
+  const [shut, setShut] = useState(false);
+
+  if (!cur) return null;
+  const passage = test.sections[cur.si].passage;
+
+  return (
+    <div>
+      {live.length > 1 && (
+        <div style={{ display: "flex", gap: 7, flexWrap: "wrap", marginBottom: 12 }}>
+          {live.map((x, i) => (
+            <button key={x.sec.label} type="button" onClick={() => setPart(i)}
+              style={{ padding: "7px 13px", cursor: "pointer", fontFamily: "inherit", minHeight: 38,
+                fontWeight: 700, fontSize: "0.78rem", borderRadius: 9,
+                border: `1.5px solid ${cur.si === x.si ? "var(--coral)" : "var(--grey-light)"}`,
+                background: cur.si === x.si ? "var(--coral)" : "var(--paper)",
+                color: cur.si === x.si ? "#fff" : "var(--navy)" }}>
+              {x.sec.label}
+              <span style={{ opacity: 0.75, fontWeight: 600 }}> · {x.items.length}</span>
+            </button>
+          ))}
+        </div>
+      )}
+
+      <div className="rv-split">
+        {passage && (
+          <div className={`rv-split-passage${shut ? " is-shut" : ""}`}>
+            <div className="rv-split-passage-head">
+              <b style={{ fontFamily: "'Fraunces',serif", color: "var(--coral-dark)", fontSize: "0.9rem" }}>
+                📖 {passage.title}
+              </b>
+              <button type="button" className="rv-fold" onClick={() => setShut((s) => !s)}
+                aria-expanded={!shut}>
+                {shut ? "▲ Show passage" : "▼ Hide"}
+              </button>
+            </div>
+            <div className="rv-split-passage-body">
+              <Passage passage={passage} media={test.mediaUrls}
+                evidence={authoredFor(cur.si)} highlights={highlightsFor(cur.si)}
+                paraMarks={paraMarksFor(cur.si)} />
+            </div>
+          </div>
+        )}
+
+        <div className="rv-split-qs">
+          {cur.items.map((q) => {
+            const e = idx[q.n];
+            const label = e ? rangeLabel(e.covers) : q.n;
+            const at = (e?.covers ?? [Number(q.n)]).map((c) => answerAt[String(c)]).find((x) => x != null);
+            return (
+              <ReviewRow key={q.n} q={q} entry={e} testId={test.id}
+                onPlay={at != null && onPlay ? () => onPlay(at) : undefined}
+                onLocate={q.ev?.t?.length && passage ? () => { setShut(false); goToEvidence(cur.si, label); } : undefined}
+                near={q.ev?.k === "near"} noLine={q.ev?.k === "none"}
+                onQuote={(quote) => showQuote(cur.si, label, quote, false)} />
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ---------- ONE AT A TIME: the question and its proof, nothing else ----------
+ *
+ * For the student who finds any scrolling between question and passage hard —
+ * on a phone above all. The lines the paper points at are quoted directly under
+ * the question, so the answer and the evidence for it are on screen together.
+ * Arrow keys move through the questions, because a student going over forty of
+ * them should not have to reach for the mouse forty times.
+ */
+function FocusedReview({
+  rows, idx, test, testId, answerAt, onPlay,
+}: {
+  rows: MarkedQuestion[];
+  idx: Record<string, ReviewEntry>;
+  test: Test;
+  testId: string;
+  answerAt: Record<string, number>;
+  onPlay?: (t: number) => void;
+}) {
+  const [i, setI] = useState(0);
+  const at0 = Math.min(i, Math.max(0, rows.length - 1));
+  const go = (d: number) => setI((x) => Math.max(0, Math.min(rows.length - 1, x + d)));
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const el = document.activeElement;
+      // not while someone is typing in a box
+      if (el && /^(input|textarea|select)$/i.test(el.tagName)) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [rows.length]);
+
+  if (!rows.length) return null;
+  const q = rows[at0];
+  const e = idx[q.n];
+  const label = e ? rangeLabel(e.covers) : q.n;
+  const si = e?.si ?? 0;
+  const at = (e?.covers ?? [Number(q.n)]).map((c) => answerAt[String(c)]).find((x) => x != null);
+  const lines = q.ev?.t ?? [];
+  const sectionLabel = test.sections[si]?.label ?? "";
+
+  return (
+    <div>
+      <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap", marginBottom: 10 }}>
+        <span style={{ fontWeight: 800, color: "var(--navy)", fontSize: "0.86rem" }}>
+          {at0 + 1} of {rows.length}
+          {sectionLabel && <span style={{ color: "var(--grey)", fontWeight: 600 }}> · {sectionLabel}</span>}
+        </span>
+        <span style={{ flex: 1 }} />
+        {/* A row of dots is a map of the paper: green where it went right, red
+            where it did not, and any of them a tap away. */}
+        <div style={{ display: "flex", gap: 3, flexWrap: "wrap", maxWidth: 360, justifyContent: "flex-end" }}>
+          {rows.map((r, n) => (
+            <button key={r.n} type="button" onClick={() => setI(n)}
+              title={`Question ${idx[r.n] ? rangeLabel(idx[r.n].covers) : r.n}`}
+              style={{ width: 13, height: 13, borderRadius: 4, cursor: "pointer", padding: 0,
+                border: n === at0 ? "2px solid var(--navy)" : "1px solid transparent",
+                background: r.correct ? "#8FD3AE" : "#F0A69A" }} />
+          ))}
+        </div>
+      </div>
+
+      <div style={{ border: "1px solid var(--grey-light)", borderRadius: 14, background: "var(--paper)",
+        borderTop: `5px solid ${q.correct ? "#0F7A4D" : "#C2452F"}`, padding: "15px 16px" }}>
+        <ReviewRow q={q} entry={e} testId={testId}
+          onPlay={at != null && onPlay ? () => onPlay(at) : undefined}
+          near={q.ev?.k === "near"} noLine={q.ev?.k === "none"}
+          heard={!test.sections[si]?.passage && lines.length ? lines : undefined} />
+
+        {/* The whole point of this view: the proof is here, not up the page. */}
+        {test.sections[si]?.passage && lines.length > 0 && (
+          <blockquote style={{ margin: "12px 0 0", fontSize: "0.88rem", lineHeight: 1.75,
+            background: q.correct ? "#ECFAF1" : "#FDF1EF", borderRadius: 10, padding: "11px 14px",
+            color: "var(--navy)", borderLeft: `4px solid ${q.correct ? "#0F7A4D" : "#C2452F"}` }}>
+            <b style={{ display: "block", fontSize: "0.74rem", marginBottom: 5, color: "var(--grey)",
+              textTransform: "uppercase", letterSpacing: "0.04em" }}>
+              {q.ev?.k === "near" ? "Closest line in the passage" : "In the passage"}
+            </b>
+            {lines.map((line, n) => <span key={n} style={{ display: "block", marginBottom: 4 }}>“{line}”</span>)}
+          </blockquote>
+        )}
+      </div>
+
+      <div style={{ display: "flex", gap: 10, marginTop: 14, alignItems: "center" }}>
+        <button type="button" onClick={() => go(-1)} disabled={at0 === 0}
+          style={navBtn(at0 === 0)}>← Previous</button>
+        <span style={{ flex: 1, textAlign: "center", fontSize: "0.74rem", color: "var(--grey)" }}>
+          arrow keys work too
+        </span>
+        <button type="button" onClick={() => go(1)} disabled={at0 >= rows.length - 1}
+          style={navBtn(at0 >= rows.length - 1)}>Next →</button>
+      </div>
+    </div>
+  );
+}
+
+const navBtn = (off: boolean): React.CSSProperties => ({
+  border: "1.5px solid var(--coral)", borderRadius: 10, padding: "10px 18px",
+  background: off ? "var(--cream)" : "var(--coral)", color: off ? "var(--grey)" : "#fff",
+  fontFamily: "inherit", fontWeight: 700, fontSize: "0.84rem", minHeight: 44,
+  cursor: off ? "default" : "pointer", opacity: off ? 0.55 : 1,
+});
 
 /* ---------- one question in the review ---------- */
 function ReviewRow({
