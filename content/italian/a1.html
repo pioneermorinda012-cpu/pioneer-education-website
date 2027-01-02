@@ -44,11 +44,14 @@ const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.r
 let voice=null;const TL="it",LANG="it-IT";let au=null;
 function pickVoice(){try{voice=(speechSynthesis.getVoices()||[]).find(v=>new RegExp("^"+TL,"i").test(v.lang))||null}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
-function devSay(t){try{const u=new SpeechSynthesisUtterance(t);if(voice){u.voice=voice;u.lang=voice.lang}else u.lang=LANG;u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function toast(m){let d=document.getElementById("ttoast");if(!d){d=document.createElement("div");d.id="ttoast";d.style.cssText="position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:12px;font-size:.9rem;z-index:99;max-width:90%;text-align:center";document.body.appendChild(d)}d.textContent=m;d.style.display="block";clearTimeout(d._t);d._t=setTimeout(()=>d.style.display="none",3500)}
+function devSay(t){try{const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
 function say(t){t=String(t).replace(/\(.*?\)/g,"").trim();if(!t)return;
+ pickVoice();
  if(voice){devSay(t);return}
- try{if(au){au.pause()}au=new Audio("https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl="+TL+"&q="+encodeURIComponent(t));
-  const pr=au.play();if(pr&&pr.catch)pr.catch(()=>devSay(t));au.onerror=()=>devSay(t)}catch(e){devSay(t)}}
+ try{if(au){au.pause()}au=new Audio("https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl="+TL+"&q="+encodeURIComponent(t));au.referrerPolicy="no-referrer";
+  const bad=()=>toast("Italian voice not available on this device. Install an Italian voice in your phone's text-to-speech settings, or connect to the internet.");
+  const pr=au.play();if(pr&&pr.catch)pr.catch(bad);au.onerror=bad}catch(e){}}
 window.say=say;
 // normalise cards: {g,r,e,note,kind,wg,wr,we}
 function cards(u){const out=[];
@@ -80,11 +83,11 @@ function unit(id,tab){tab=tab||"learn";const u=UNITS.find(x=>x.id===id);
  document.getElementById("t3").onclick=()=>quiz(sh(qsFor(u)).slice(0,20),id,u.title);
  const B=document.getElementById("body"),cs=cards(u);
  if(tab==="learn"){B.innerHTML=`<div class="note">${u.intro}</div><div class="cards">`+cs.map(c=>{const main=c.g,rom=c.r,ex=c.k==="L"?(c.wg?`<span>${c.wg}</span> ${esc(c.wr)} – ${esc(c.we)}`:""):esc(c.e)+(c.note?` <i>(${esc(c.note)})</i>`:"");
-   return `<div class="c"><div><div class="g gr">${main}</div><div class="r">${esc(rom)}</div><div class="e">${ex}</div></div><button class="sp" data-s="${esc(c.k==="L"&&c.wg?c.wg:c.g)}" aria-label="Listen">🔊</button></div>`}).join("")+`</div><div class="card">${u.grammar}</div><button class="big" id="go">Practise this unit →</button>`;
+   return `<div class="c"><div><div class="g gr">${main}</div><div class="r">${esc(rom)}</div><div class="e">${ex}</div></div><div style="display:flex;flex-direction:column;gap:6px;align-items:center"><button class="sp" data-s="${esc(c.k==="L"?c.r:c.g)}" aria-label="Listen to the letter name">🔊</button>${c.k==="L"&&c.wg?`<button class="sp" data-s="${esc(c.wg)}" aria-label="Listen to the example word" style="font-size:.7rem;width:auto;height:auto;padding:4px 8px;border-radius:10px">word 🔊</button>`:""}</div></div>`}).join("")+`</div><div class="card">${u.grammar}</div><button class="big" id="go">Practise this unit →</button>`;
   B.querySelectorAll(".sp").forEach(b=>b.onclick=()=>say(b.dataset.s));document.getElementById("go").onclick=()=>document.getElementById("t3").click()}
  else{let i=0,flipped=false,order=sh(cs);
-  const draw=()=>{const c=order[i];B.innerHTML=`<div class="sub">Card ${i+1} of ${order.length}. Tap the card to flip.</div><div class="card flip" id="fc">${flipped?`<div class="r" style="font-size:1.4rem">${esc(c.r)}</div><div>${c.k==="L"?(c.wg?'<span>'+c.wg+"</span> "+esc(c.wr)+" – "+esc(c.we):""):esc(c.e)}</div>`:`<div class="g gr">${c.g}</div>`}</div><div style="text-align:center"><button class="next s" id="lp">🔊 Listen</button><button class="next" id="nx">Next →</button></div>`;
-   document.getElementById("fc").onclick=()=>{flipped=!flipped;draw()};document.getElementById("lp").onclick=()=>say(c.k==="L"&&c.wg?c.wg:c.g);document.getElementById("nx").onclick=()=>{i=(i+1)%order.length;flipped=false;draw()}};draw()}
+  const draw=()=>{const c=order[i];B.innerHTML=`<div class="sub">Card ${i+1} of ${order.length}. Tap the card to flip.</div><div class="card flip" id="fc">${flipped?`<div class="r" style="font-size:1.4rem">${esc(c.r)}</div><div>${c.k==="L"?(c.wg?'<span>'+c.wg+"</span> "+esc(c.wr)+" – "+esc(c.we):""):esc(c.e)}</div>`:`<div class="g gr">${c.g}</div>`}</div><div style="text-align:center"><button class="next s" id="lp">🔊 ${c.k==="L"?"Letter":"Listen"}</button>${c.k==="L"&&c.wg?'<button class="next s" id="lw">🔊 Word</button>':""}<button class="next" id="nx">Next →</button></div>`;
+   document.getElementById("fc").onclick=()=>{flipped=!flipped;draw()};document.getElementById("lp").onclick=()=>say(c.k==="L"?c.r:c.g);const lw=document.getElementById("lw");if(lw)lw.onclick=()=>say(c.wg);document.getElementById("nx").onclick=()=>{i=(i+1)%order.length;flipped=false;draw()}};draw()}
  window.scrollTo(0,0)}
 function quiz(qs,id,title){let i=0,sc=0,wr=[];
  function step(){if(i>=qs.length)return fin();const q=qs[i],o=sh([q.a].concat(q.w));
