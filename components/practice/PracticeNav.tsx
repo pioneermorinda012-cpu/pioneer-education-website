@@ -37,6 +37,7 @@ export default function PracticeNav({ active, session }: { active: string; sessi
     { href: "/practice/german", code: "GERMAN", label: "German", need: ["german"] as Area[] },
     { href: "/practice/french", code: "FRENCH", label: "French", need: ["french"] as Area[] },
     { href: "/practice/italian", code: "ITALIAN", label: "Italian", need: ["italian"] as Area[] },
+    { href: "/practice/punjabi", code: "PUNJABI", label: "Punjabi", need: ["punjabi"] as Area[] },
   ].filter((m) => can(m.need));
 
   // one module only and nothing to switch to: no menu at all

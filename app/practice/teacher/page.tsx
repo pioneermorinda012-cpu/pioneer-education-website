@@ -30,6 +30,7 @@ const AREAS = [
   { key: "german", label: "German" },
   { key: "french", label: "French" },
   { key: "italian", label: "Italian" },
+  { key: "punjabi", label: "Punjabi" },
 ] as const;
 const areaLabel = (k: string) => AREAS.find((a) => a.key === k)?.label ?? k;
 /* Students by course, for the filter above both student lists. A student on
@@ -42,6 +43,7 @@ const GROUPS = [
   { key: "german", label: "German", areas: ["german"] },
   { key: "french", label: "French", areas: ["french"] },
   { key: "italian", label: "Italian", areas: ["italian"] },
+  { key: "punjabi", label: "Punjabi", areas: ["punjabi"] },
 ] as const;
 type Group = "all" | "none" | (typeof GROUPS)[number]["key"];
 
@@ -942,7 +944,7 @@ export default function TeacherPage() {
                   <div style={{ gridColumn: "1 / -1" }}>
                     <label>Send to</label>
                     <div className="pr-chips">
-                      {[["all", "All students"], ["ielts", "IELTS"], ["pte", "PTE"], ["english", "English"], ["german", "German"], ["french", "French"], ["italian", "Italian"]].map(([k, l]) => (
+                      {[["all", "All students"], ["ielts", "IELTS"], ["pte", "PTE"], ["english", "English"], ["german", "German"], ["french", "French"], ["italian", "Italian"], ["punjabi", "Punjabi"]].map(([k, l]) => (
                         <button key={k} type="button" className={pushForm.group === k ? "on" : undefined}
                                 onClick={() => setPushForm({ ...pushForm, group: k })}>
                           {l} <b>{push.byGroup?.[k] ?? 0}</b>

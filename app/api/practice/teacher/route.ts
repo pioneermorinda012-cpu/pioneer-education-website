@@ -68,6 +68,7 @@ const PUSH_GROUPS = [
   { key: "german", areas: ["german"] },
   { key: "french", areas: ["french"] },
   { key: "italian", areas: ["italian"] },
+  { key: "punjabi", areas: ["punjabi"] },
 ];
 function inGroup(areas: string[] | null, group: string): boolean {
   const g = PUSH_GROUPS.find((x) => x.key === group);
