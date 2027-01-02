@@ -70,6 +70,13 @@ export const ENGLISH: EnglishItem[] = [
     blurb: "Ten units on will, going to, the present forms and future time clauses — 154 marked items, with the reason behind every answer and a thirty-question test.",
     tags: ["Grammar", "All levels"],
   },
+  {
+    id: "power-vocabulary",
+    file: "power-vocabulary.html",
+    title: "30-Day Power Vocabulary",
+    blurb: "240 advanced words over 30 days \u2014 meaning, German equivalent and example for each, with 16 practice questions a day and a 30-question final challenge.",
+    tags: ["Vocabulary", "B2\u2013C2"],
+  },
 ];
 
 export const englishItem = (id: string) => ENGLISH.find((p) => p.id === id) ?? null;

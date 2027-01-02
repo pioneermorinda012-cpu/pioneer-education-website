@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { requireStudent } from "@/lib/guard";
-import { ENGLISH, TENSE_VIDEOS } from "@/lib/english";
-import VideoNote from "@/components/practice/VideoNote";
+import { ENGLISH } from "@/lib/english";
 import { COURSE_LESSONS } from "@/lib/english-course";
 import PracticeNav from "@/components/practice/PracticeNav";
 
@@ -49,16 +48,6 @@ export default async function EnglishLibrary() {
               </Link>
             </div>
           </div>
-        ))}
-      </div>
-
-      <h2 style={{ fontFamily: "'Fraunces', serif", margin: "30px 0 6px" }}>Tenses: video lessons</h2>
-      <p style={{ color: "var(--grey)", fontSize: "0.9rem", margin: "0 0 10px" }}>
-        One short video for each tense. Each video also appears inside the trainer unit that teaches that tense.
-      </p>
-      <div style={{ display: "grid", gap: 10 }}>
-        {TENSE_VIDEOS.map((v) => (
-          <VideoNote key={v.url} url={v.url} label="▶ Watch"><b>{v.title}</b></VideoNote>
         ))}
       </div>
     </div>
