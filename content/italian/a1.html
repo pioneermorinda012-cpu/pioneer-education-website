@@ -45,13 +45,14 @@ let voice=null;const TL="it",LANG="it-IT";let au=null;
 function pickVoice(){try{voice=(speechSynthesis.getVoices()||[]).find(v=>new RegExp("^"+TL,"i").test(v.lang))||null}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
 function toast(m){let d=document.getElementById("ttoast");if(!d){d=document.createElement("div");d.id="ttoast";d.style.cssText="position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:12px;font-size:.9rem;z-index:99;max-width:90%;text-align:center";document.body.appendChild(d)}d.textContent=m;d.style.display="block";clearTimeout(d._t);d._t=setTimeout(()=>d.style.display="none",3500)}
-function devSay(t){try{const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function devSay(t){try{const u=new SpeechSynthesisUtterance(t);if(voice){u.voice=voice;u.lang=voice.lang}else u.lang=LANG;u.rate=.8;if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();speechSynthesis.speak(u);if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}}
+const IOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 function say(t){t=String(t).replace(/\(.*?\)/g,"").trim();if(!t)return;
  pickVoice();
- if(voice){devSay(t);return}
+ if(voice||IOS){devSay(t);if(IOS)setTimeout(()=>{if(!speechSynthesis.speaking)toast("No sound? Turn off silent mode (switch on the side of the iPhone) and raise the volume.")},1200);return}
+ const bad=()=>toast("Italian voice not available on this device. Install an Italian voice in your phone's text-to-speech settings, or connect to the internet.");
  try{if(au){au.pause()}au=new Audio("https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl="+TL+"&q="+encodeURIComponent(t));au.referrerPolicy="no-referrer";
-  const bad=()=>toast("Italian voice not available on this device. Install an Italian voice in your phone's text-to-speech settings, or connect to the internet.");
-  const pr=au.play();if(pr&&pr.catch)pr.catch(bad);au.onerror=bad}catch(e){}}
+  const a=au;const pr=a.play();if(pr&&pr.catch)pr.catch(bad);a.onerror=bad;setTimeout(()=>{if(a.currentTime===0&&a.paused)bad()},3000)}catch(e){bad()}}
 window.say=say;
 // normalise cards: {g,r,e,note,kind,wg,wr,we}
 function cards(u){const out=[];
@@ -71,7 +72,7 @@ function qsFor(u){const cs=cards(u),qs=[];
    qs.push({p:'Which Italian word is pronounced “'+c.r+'”?',a:c.g,w:pool(W,"g",c.g,3),gr:1,e:c.g+" is read “"+c.r+"” and means "+c.e+"."})});
  return qs.filter(q=>q.w.length>=2)}
 function home(){const done=UNITS.filter(u=>st[u.id]!=null).length;
- A.innerHTML=`<div class="bar"><i style="width:${done/UNITS.length*100}%"></i></div><div class="sub">${done} of ${UNITS.length} units practised · 🔊 Sound needs an internet connection</div>
+ A.innerHTML=`<div class="bar"><i style="width:${done/UNITS.length*100}%"></i></div><div class="sub">${done} of ${UNITS.length} units practised · 🔊 Tap 🔊 to hear Italian · iPhone: turn off silent mode</div>
  <div class="grid">${UNITS.map(u=>`<button class="u" data-id="${u.id}"><div class="n">${u.level.toUpperCase()}</div><div class="e">${u.emoji}</div><b>${esc(u.title)}</b><small>${st[u.id]!=null?"Best "+st[u.id]+"%":""}</small></button>`).join("")}</div>
  <button class="big" id="fin">🏁 Final test: 25 mixed questions</button>`;
  document.querySelectorAll(".u").forEach(b=>b.onclick=()=>unit(b.dataset.id));
