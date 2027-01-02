@@ -804,13 +804,27 @@ html:has(.pr-qnav){scroll-padding-top:80px;scroll-padding-bottom:80px}
    row gets tight: the buttons say enough on their own. */
 @media (max-width: 760px) { .rv-view-why { display: none; } }
 
+/* The review's own width. It was an inline maxWidth of 900px on the wrapper,
+   which no stylesheet could override - so it lives here instead, and the split
+   view can widen it. Doubled up as .wrap.rv-wrap to outrank .wrap's own 1180. */
+.wrap.rv-wrap { max-width: 900px; }
+
+/* Split view has two columns to fit, so it takes the width the screen has
+   rather than the width one column of prose wants. Narrow reading measures are
+   good for a single column and wrong for two - at 900px each column was barely
+   400px, about six words a line, which is harder to read, not easier.
+   Capped at 1680 so the passage never becomes an unreadably long line. */
+@media (min-width: 1280px) {
+  .wrap.rv-wrap:has(.rv-split) { max-width: min(1680px, calc(100vw - 56px)); }
+}
+
 /* ── laptop: two columns, each with its own scrollbar ──
  * Not position:sticky — .pr-rows above sets overflow:hidden, which silently
  * stops sticky working. Two scroll panes do the job without depending on an
  * ancestor's overflow, and they are what the real computer-delivered IELTS
  * test does, so the review now rehearses the screen of the actual exam. */
 @media (min-width: 900px) {
-  .rv-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  .rv-split { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
     gap: 18px; align-items: start; }
   .rv-split-passage { border: 1px solid var(--grey-light); border-radius: 12px;
     background: var(--paper); overflow: hidden; display: flex; flex-direction: column;

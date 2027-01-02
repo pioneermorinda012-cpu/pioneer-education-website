@@ -1935,7 +1935,7 @@ function Results({ test, result, name }: { test: Test; result: Marked; name: str
   };
 
   return (
-    <div className="wrap" data-track={track} style={{ maxWidth: 900, paddingTop: 30, paddingBottom: 60 }}>
+    <div className="wrap rv-wrap" data-track={track} style={{ paddingTop: 30, paddingBottom: 60 }}>
       <div className="pr-rows" style={{ padding: 28, textAlign: "center" }}>
         <div style={{ width: 132, height: 132, borderRadius: "50%", border: "5px double var(--coral)",
           margin: "0 auto 18px", display: "flex", flexDirection: "column", alignItems: "center",

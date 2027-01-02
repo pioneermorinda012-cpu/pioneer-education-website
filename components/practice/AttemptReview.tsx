@@ -18,7 +18,7 @@ export default function AttemptReview({
 }) {
   const track = test.catalogue.skillLabel.startsWith("General") ? "gt" : "ac";
   return (
-    <div className="wrap" data-track={track} style={{ maxWidth: 900, paddingBottom: 60 }}>
+    <div className="wrap rv-wrap" data-track={track} style={{ paddingBottom: 60 }}>
       <div className="pr-head">
         <h1>{test.catalogue.skillLabel} — {test.catalogue.label}</h1>
         <span className="meta">
