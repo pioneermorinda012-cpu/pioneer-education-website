@@ -17,7 +17,7 @@ export const ITALIAN: ItalianItem[] = [
     id: "a1",
     file: "a1.html",
     title: "Pioneer Italian A1 \u2014 Italian A1 Trainer",
-    blurb: "Italian from the first letter: the alphabet and special sounds, greetings and introductions, numbers 1\u201320 and family. Pronunciation guides, flashcards, practice and a final test.",
+    blurb: "The full Italian A1 course: 24 units from the alphabet and sounds to verbs, numbers, time, food, town, health and hobbies. Pronunciation guides, grammar tables, flashcards, exercises, reading practice and a 40-question final test.",
     tags: ["Beginner", "A1"],
   },
 ];
