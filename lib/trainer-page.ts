@@ -14,6 +14,7 @@
 import { ENGLISH } from "@/lib/english";
 import { GERMAN } from "@/lib/german";
 import { FRENCH } from "@/lib/french";
+import { ITALIAN } from "@/lib/italian";
 import { PTE } from "@/lib/pte";
 import { LABS } from "@/lib/labs";
 import { COURSE_TRAINER } from "@/lib/english-course";
@@ -25,6 +26,7 @@ export const TRAINERS = new Set<string>([
   ...ENGLISH.map((x) => `english/${x.id}`),
   ...GERMAN.map((x) => `german/${x.id}`),
   ...FRENCH.map((x) => `french/${x.id}`),
+  ...ITALIAN.map((x) => `italian/${x.id}`),
   ...PTE.map((x) => `pte/${x.id}`),
   ...LABS.map((x) => `lab/${x.id}`),
   COURSE_TRAINER,

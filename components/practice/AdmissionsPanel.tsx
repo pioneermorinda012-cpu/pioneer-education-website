@@ -22,7 +22,7 @@ type Adm = {
 const AREAS = [
   { key: "academic", label: "IELTS Academic" }, { key: "gt", label: "IELTS GT" },
   { key: "english", label: "English" }, { key: "pte", label: "PTE" },
-  { key: "german", label: "German" }, { key: "french", label: "French" },
+  { key: "german", label: "German" }, { key: "french", label: "French" }, { key: "italian", label: "Italian" },
 ];
 
 /* the same guess as lib/access.ts areasForCourse, for the ticks shown first */
@@ -31,6 +31,7 @@ function guessAreas(course: string | null): string[] {
   if (/pte/i.test(c)) return ["pte"];
   if (/german|deutsch/i.test(c)) return ["german"];
   if (/french|fran[cç]ais/i.test(c)) return ["french"];
+  if (/italian|italiano/i.test(c)) return ["italian"];
   if (/english|spoken/i.test(c)) return ["english"];
   if (/ielts/i.test(c)) return ["academic", "gt"];
   return [];

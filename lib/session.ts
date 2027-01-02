@@ -19,7 +19,7 @@ export type Session = {
    *  OWNER_CODE is set) — sees full admission forms (lib/admissions.ts) */
   owner?: boolean;
   /** modules this login opens (lib/access.ts); absent means everything */
-  access?: ("academic" | "gt" | "english" | "pte" | "german" | "french")[];
+  access?: ("academic" | "gt" | "english" | "pte" | "german" | "french" | "italian")[];
   /** individually released papers (lib/access.ts LOCKED_SETS); absent means
    *  none of them — the opposite default from `access`, deliberately */
   papers?: string[];

@@ -89,10 +89,10 @@ export function cleanSettings(x: unknown): RenewalSettings {
 
 /** Course names a student would recognise: IELTS rather than "IELTS Academic, IELTS GT". */
 const COURSE: Record<Area, string> = {
-  academic: "IELTS", gt: "IELTS", english: "Spoken English", pte: "PTE", german: "German", french: "French",
+  academic: "IELTS", gt: "IELTS", english: "Spoken English", pte: "PTE", german: "German", french: "French", italian: "Italian",
 };
 const SLUG: Record<Area, string> = {
-  academic: "ielts", gt: "ielts", english: "spoken-english", pte: "pte", german: "german", french: "french",
+  academic: "ielts", gt: "ielts", english: "spoken-english", pte: "pte", german: "german", french: "french", italian: "italian",
 };
 export const courseName = (areas: Area[]) => [...new Set(areas.map((a) => COURSE[a]))].join(" and ");
 export const courseSlug = (areas: Area[]) => (areas[0] ? SLUG[areas[0]] : "ielts");

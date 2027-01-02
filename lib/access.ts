@@ -20,7 +20,7 @@
 import type { Session } from "@/lib/session";
 import type { SkillCode } from "@/lib/catalogue";
 
-export type Area = "academic" | "gt" | "english" | "pte" | "german" | "french";
+export type Area = "academic" | "gt" | "english" | "pte" | "german" | "french" | "italian";
 
 export const AREAS: { key: Area; label: string; home: string }[] = [
   { key: "academic", label: "IELTS Academic", home: "/practice?skill=AR" },
@@ -29,6 +29,7 @@ export const AREAS: { key: Area; label: string; home: string }[] = [
   { key: "pte", label: "PTE", home: "/practice/pte" },
   { key: "german", label: "German", home: "/practice/german" },
   { key: "french", label: "French", home: "/practice/french" },
+  { key: "italian", label: "Italian", home: "/practice/italian" },
 ];
 
 /** Listening is the same paper for Academic and GT, so both open it. */
@@ -297,6 +298,7 @@ export function areasForCourse(slug: string): Area[] {
   if (/pte/i.test(slug)) return ["pte"];
   if (/german|deutsch/i.test(slug)) return ["german"];
   if (/french|fran[cç]ais/i.test(slug)) return ["french"];
+  if (/italian|italiano/i.test(slug)) return ["italian"];
   if (/english|spoken/i.test(slug)) return ["english"];
   if (/ielts/i.test(slug)) return ["academic", "gt"];
   return [];
