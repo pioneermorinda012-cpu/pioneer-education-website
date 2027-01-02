@@ -15,6 +15,13 @@ export type EnglishItem = {
 
 export const ENGLISH: EnglishItem[] = [
   {
+    id: "tenses-course",
+    file: "tenses-course.html",
+    title: "Tenses Course \u2014 video lessons and practice",
+    blurb: "17 lessons in four stages, from Present Simple to mixed exam revision. Each lesson has its video lesson and its own practice test, 300+ questions with the reason behind every answer.",
+    tags: ["Grammar", "Tenses", "All levels"],
+  },
+  {
     id: "a1",
     file: "a1.html",
     title: "English A1 Trainer",
